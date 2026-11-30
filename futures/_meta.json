@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-30",
+    "weekday": "周一",
+    "contracts": [
+      {
+        "code": "IF",
+        "name": "沪深300",
+        "close": 4114.32,
+        "change": 1.2616,
+        "bias": "中性偏多",
+        "risk_level": "中"
+      },
+      {
+        "code": "IH",
+        "name": "上证50",
+        "close": 2850.91,
+        "change": 0.5726,
+        "bias": "中性",
+        "risk_level": "低"
+      },
+      {
+        "code": "IC",
+        "name": "中证500",
+        "close": 6572.73,
+        "change": 4.1038,
+        "bias": "中性偏多",
+        "risk_level": "中高"
+      },
+      {
+        "code": "IM",
+        "name": "中证1000",
+        "close": 6265.01,
+        "change": 4.7151,
+        "bias": "中性",
+        "risk_level": "高"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "weekday": "周五",
     "contracts": [
