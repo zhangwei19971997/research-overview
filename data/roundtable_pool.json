@@ -1,28 +1,28 @@
 {
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-03",
  "window": {
   "from": "2026-08-04",
-  "to": "2026-12-01"
+  "to": "2026-12-02"
  },
  "universe": "全数据每期Top3并集",
- "periods": 87,
- "nominal_size": 259,
- "unique_size": 175,
- "event_size": 259,
+ "periods": 88,
+ "nominal_size": 262,
+ "unique_size": 177,
+ "event_size": 262,
  "stocks": [
   {
    "code": "688489",
    "name": "三未信安",
-   "top3": 1,
-   "avg": 78.23,
+   "top3": 2,
+   "avg": 77.72,
    "max": 78.23,
    "first": "2026-12-01",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "last_rank": 2,
-   "theme": "AI安全与后量子密码、后量子密码与量子科技",
+   "theme": "AI安全与后量子密码、后量子密码与量子科技/网络安全、AI安全/网络安全/密码",
    "entry_rank": 2,
-   "entry_score": 78.23,
-   "entry_date": "2026-12-01",
+   "entry_score": 77.21,
+   "entry_date": "2026-12-02",
    "base_open": null,
    "day2_open": null,
    "day4_close": null,
@@ -37,8 +37,98 @@
    "win_day6": null,
    "win_day21": null,
    "cumulative_return_pct": 0.0,
-   "peak_return_pct": 1.73,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-12-01）基准，截至 2026-12-01 累计 +0.0%，区间最高 +1.7%。"
+   "peak_return_pct": 5.37,
+   "post_entry_comment": "入池后小幅回落：入池日（2026-12-02）基准，截至 2026-12-02 累计 +0.0%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-12-02）。"
+  },
+  {
+   "code": "603595",
+   "name": "东尼电子",
+   "top3": 1,
+   "avg": 71.55,
+   "max": 71.55,
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "last_rank": 3,
+   "theme": "无线充电",
+   "entry_rank": 3,
+   "entry_score": 71.55,
+   "entry_date": "2026-12-02",
+   "base_open": null,
+   "day2_open": null,
+   "day4_close": null,
+   "day6_close": null,
+   "day21_close": null,
+   "ret_day2": null,
+   "ret_day4": null,
+   "ret_day6": null,
+   "ret_day21": null,
+   "win_day2": null,
+   "win_day4": null,
+   "win_day6": null,
+   "win_day21": null,
+   "cumulative_return_pct": 0.0,
+   "peak_return_pct": 0.0,
+   "post_entry_comment": "入池后小幅回落：入池日（2026-12-02）基准，截至 2026-12-02 累计 +0.0%，区间最高 +0.0%。"
+  },
+  {
+   "code": "603373",
+   "name": "安邦护卫",
+   "top3": 1,
+   "avg": 83.42,
+   "max": 83.42,
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "last_rank": 1,
+   "theme": "机器人",
+   "entry_rank": 1,
+   "entry_score": 83.42,
+   "entry_date": "2026-12-02",
+   "base_open": null,
+   "day2_open": null,
+   "day4_close": null,
+   "day6_close": null,
+   "day21_close": null,
+   "ret_day2": null,
+   "ret_day4": null,
+   "ret_day6": null,
+   "ret_day21": null,
+   "win_day2": null,
+   "win_day4": null,
+   "win_day6": null,
+   "win_day21": null,
+   "cumulative_return_pct": 0.0,
+   "peak_return_pct": 4.41,
+   "post_entry_comment": "入池后小幅回落：入池日（2026-12-02）基准，截至 2026-12-02 累计 +0.0%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-12-02）。"
+  },
+  {
+   "code": "688489",
+   "name": "三未信安",
+   "top3": 2,
+   "avg": 77.72,
+   "max": 78.23,
+   "first": "2026-12-01",
+   "last": "2026-12-02",
+   "last_rank": 2,
+   "theme": "AI安全与后量子密码、后量子密码与量子科技/网络安全、AI安全/网络安全/密码",
+   "entry_rank": 2,
+   "entry_score": 78.23,
+   "entry_date": "2026-12-01",
+   "base_open": 30.21,
+   "day2_open": 30.21,
+   "day4_close": null,
+   "day6_close": null,
+   "day21_close": null,
+   "ret_day2": 14.04,
+   "ret_day4": null,
+   "ret_day6": null,
+   "ret_day21": null,
+   "win_day2": true,
+   "win_day4": null,
+   "win_day6": null,
+   "win_day21": null,
+   "cumulative_return_pct": 8.33,
+   "peak_return_pct": 14.15,
+   "post_entry_comment": "入池后稳步走强：入池日（2026-12-01）基准，截至 2026-12-02 累计 +8.3%，区间最高 +14.2%，区间内曾冲高至 +14.2%（2026-12-02）。"
   },
   {
    "code": "002164",
@@ -53,22 +143,22 @@
    "entry_rank": 3,
    "entry_score": 73.98,
    "entry_date": "2026-12-01",
-   "base_open": null,
-   "day2_open": null,
+   "base_open": 26.0,
+   "day2_open": 26.0,
    "day4_close": null,
    "day6_close": null,
    "day21_close": null,
-   "ret_day2": null,
+   "ret_day2": -1.54,
    "ret_day4": null,
    "ret_day6": null,
    "ret_day21": null,
-   "win_day2": null,
+   "win_day2": false,
    "win_day4": null,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": 0.0,
+   "cumulative_return_pct": -1.77,
    "peak_return_pct": 4.83,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-12-01）基准，截至 2026-12-01 累计 +0.0%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-12-01）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-12-01）基准，截至 2026-12-02 累计 -1.8%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-12-01）。"
   },
   {
    "code": "000889",
@@ -83,22 +173,22 @@
    "entry_rank": 1,
    "entry_score": 78.75,
    "entry_date": "2026-12-01",
-   "base_open": null,
-   "day2_open": null,
+   "base_open": 5.2,
+   "day2_open": 5.2,
    "day4_close": null,
    "day6_close": null,
    "day21_close": null,
-   "ret_day2": null,
+   "ret_day2": -3.46,
    "ret_day4": null,
    "ret_day6": null,
    "ret_day21": null,
-   "win_day2": null,
+   "win_day2": false,
    "win_day4": null,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": 0.0,
-   "peak_return_pct": 6.34,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-12-01）基准，截至 2026-12-01 累计 +0.0%，区间最高 +6.3%，区间内曾冲高至 +6.3%（2026-12-01）。"
+   "cumulative_return_pct": 2.66,
+   "peak_return_pct": 10.02,
+   "post_entry_comment": "入池后温和上行：入池日（2026-12-01）基准，截至 2026-12-02 累计 +2.7%，区间最高 +10.0%，区间内曾冲高至 +10.0%（2026-12-02）。"
   },
   {
    "code": "300604",
@@ -126,9 +216,9 @@
    "win_day4": null,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -4.24,
-   "peak_return_pct": 0.0,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-30）基准，截至 2026-12-01 累计 -4.2%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-11-30）。"
+   "cumulative_return_pct": 1.17,
+   "peak_return_pct": 4.29,
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-30）基准，截至 2026-12-02 累计 +1.2%，区间最高 +4.3%，区间内曾冲高至 +4.3%（2026-12-02）。"
   },
   {
    "code": "300556",
@@ -156,9 +246,9 @@
    "win_day4": null,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -12.32,
+   "cumulative_return_pct": -12.28,
    "peak_return_pct": 0.0,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-30）基准，截至 2026-12-01 累计 -12.3%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-11-30）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-30）基准，截至 2026-12-02 累计 -12.3%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-11-30）。"
   },
   {
    "code": "300416",
@@ -186,9 +276,9 @@
    "win_day4": null,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -4.09,
+   "cumulative_return_pct": -2.35,
    "peak_return_pct": 4.39,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-30）基准，截至 2026-12-01 累计 -4.1%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-11-30）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-30）基准，截至 2026-12-02 累计 -2.3%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-11-30）。"
   },
   {
    "code": "688203",
@@ -205,20 +295,20 @@
    "entry_date": "2026-11-27",
    "base_open": 15.88,
    "day2_open": 15.88,
-   "day4_close": null,
+   "day4_close": 18.09,
    "day6_close": null,
    "day21_close": null,
    "ret_day2": 18.77,
-   "ret_day4": null,
+   "ret_day4": 13.92,
    "ret_day6": null,
    "ret_day21": null,
    "win_day2": true,
-   "win_day4": null,
+   "win_day4": true,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": 14.5,
+   "cumulative_return_pct": 15.08,
    "peak_return_pct": 19.97,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-11-27）基准，截至 2026-12-01 累计 +14.5%，区间最高 +20.0%，区间内曾冲高至 +20.0%（2026-11-30）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-27）基准，截至 2026-12-02 累计 +15.1%，区间最高 +20.0%，区间内曾冲高至 +20.0%（2026-11-30）。"
   },
   {
    "code": "600814",
@@ -235,20 +325,20 @@
    "entry_date": "2026-11-27",
    "base_open": 9.33,
    "day2_open": 9.33,
-   "day4_close": null,
+   "day4_close": 8.8,
    "day6_close": null,
    "day21_close": null,
    "ret_day2": 7.72,
-   "ret_day4": null,
+   "ret_day4": -5.68,
    "ret_day6": null,
    "ret_day21": null,
    "win_day2": true,
-   "win_day4": null,
+   "win_day4": false,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -5.04,
+   "cumulative_return_pct": -7.66,
    "peak_return_pct": 9.13,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-27）基准，截至 2026-12-01 累计 -5.0%，区间最高 +9.1%，区间内曾冲高至 +9.1%（2026-11-30）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-27）基准，截至 2026-12-02 累计 -7.7%，区间最高 +9.1%，区间内曾冲高至 +9.1%（2026-11-30）。"
   },
   {
    "code": "600722",
@@ -265,20 +355,20 @@
    "entry_date": "2026-11-27",
    "base_open": 14.66,
    "day2_open": 14.66,
-   "day4_close": null,
+   "day4_close": 14.35,
    "day6_close": null,
    "day21_close": null,
    "ret_day2": 8.19,
-   "ret_day4": null,
+   "ret_day4": -2.11,
    "ret_day6": null,
    "ret_day21": null,
    "win_day2": true,
-   "win_day4": null,
+   "win_day4": false,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -5.8,
+   "cumulative_return_pct": -5.34,
    "peak_return_pct": 8.77,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-27）基准，截至 2026-12-01 累计 -5.8%，区间最高 +8.8%，区间内曾冲高至 +8.8%（2026-11-30）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-27）基准，截至 2026-12-02 累计 -5.3%，区间最高 +8.8%，区间内曾冲高至 +8.8%（2026-11-30）。"
   },
   {
    "code": "605488",
@@ -306,9 +396,9 @@
    "win_day4": true,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": 7.01,
+   "cumulative_return_pct": 4.34,
    "peak_return_pct": 15.09,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-26）基准，截至 2026-12-01 累计 +7.0%，区间最高 +15.1%，区间内曾冲高至 +15.1%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-26）基准，截至 2026-12-02 累计 +4.3%，区间最高 +15.1%，区间内曾冲高至 +15.1%（2026-11-30）。"
   },
   {
    "code": "600814",
@@ -336,9 +426,9 @@
    "win_day4": false,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": -1.52,
+   "cumulative_return_pct": -4.24,
    "peak_return_pct": 13.17,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-26）基准，截至 2026-12-01 累计 -1.5%，区间最高 +13.2%，区间内曾冲高至 +13.2%（2026-11-30）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-26）基准，截至 2026-12-02 累计 -4.2%，区间最高 +13.2%，区间内曾冲高至 +13.2%（2026-11-30）。"
   },
   {
    "code": "002708",
@@ -366,9 +456,9 @@
    "win_day4": true,
    "win_day6": null,
    "win_day21": null,
-   "cumulative_return_pct": 29.49,
+   "cumulative_return_pct": 26.1,
    "peak_return_pct": 33.15,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-11-26）基准，截至 2026-12-01 累计 +29.5%，区间最高 +33.1%，区间内曾冲高至 +33.1%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-11-26）基准，截至 2026-12-02 累计 +26.1%，区间最高 +33.1%，区间内曾冲高至 +33.1%（2026-12-01）。"
   },
   {
    "code": "603233",
@@ -386,19 +476,19 @@
    "base_open": 21.2,
    "day2_open": 21.2,
    "day4_close": 21.07,
-   "day6_close": null,
+   "day6_close": 21.07,
    "day21_close": null,
    "ret_day2": -1.32,
    "ret_day4": -0.61,
-   "ret_day6": null,
+   "ret_day6": -0.61,
    "ret_day21": null,
    "win_day2": false,
    "win_day4": false,
-   "win_day6": null,
+   "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -1.27,
+   "cumulative_return_pct": -0.85,
    "peak_return_pct": 1.6,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-25）基准，截至 2026-12-01 累计 -1.3%，区间最高 +1.6%。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-25）基准，截至 2026-12-02 累计 -0.8%，区间最高 +1.6%。"
   },
   {
    "code": "300556",
@@ -416,19 +506,19 @@
    "base_open": 19.73,
    "day2_open": 19.73,
    "day4_close": 25.16,
-   "day6_close": null,
+   "day6_close": 22.07,
    "day21_close": null,
    "ret_day2": -1.72,
    "ret_day4": 27.52,
-   "ret_day6": null,
+   "ret_day6": 11.86,
    "ret_day21": null,
    "win_day2": false,
    "win_day4": true,
-   "win_day6": null,
+   "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 11.53,
+   "cumulative_return_pct": 11.58,
    "peak_return_pct": 27.2,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-11-25）基准，截至 2026-12-01 累计 +11.5%，区间最高 +27.2%，区间内曾冲高至 +27.2%（2026-11-30）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-25）基准，截至 2026-12-02 累计 +11.6%，区间最高 +27.2%，区间内曾冲高至 +27.2%（2026-11-30）。"
   },
   {
    "code": "002727",
@@ -446,19 +536,19 @@
    "base_open": 13.46,
    "day2_open": 13.46,
    "day4_close": 13.6,
-   "day6_close": null,
+   "day6_close": 13.3,
    "day21_close": null,
    "ret_day2": -1.56,
    "ret_day4": 1.04,
-   "ret_day6": null,
+   "ret_day6": -1.19,
    "ret_day21": null,
    "win_day2": false,
    "win_day4": true,
-   "win_day6": null,
+   "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -1.47,
+   "cumulative_return_pct": -2.21,
    "peak_return_pct": 3.82,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-25）基准，截至 2026-12-01 累计 -1.5%，区间最高 +3.8%，区间内曾冲高至 +3.8%（2026-11-25）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-25）基准，截至 2026-12-02 累计 -2.2%，区间最高 +3.8%，区间内曾冲高至 +3.8%（2026-11-25）。"
   },
   {
    "code": "300007",
@@ -486,9 +576,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 3.43,
+   "cumulative_return_pct": 4.46,
    "peak_return_pct": 13.69,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-24）基准，截至 2026-12-01 累计 +3.4%，区间最高 +13.7%，区间内曾冲高至 +13.7%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-24）基准，截至 2026-12-02 累计 +4.5%，区间最高 +13.7%，区间内曾冲高至 +13.7%（2026-11-30）。"
   },
   {
    "code": "002452",
@@ -516,9 +606,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 0.62,
+   "cumulative_return_pct": 1.59,
    "peak_return_pct": 4.68,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-24）基准，截至 2026-12-01 累计 +0.6%，区间最高 +4.7%，区间内曾冲高至 +4.7%（2026-12-01）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-24）基准，截至 2026-12-02 累计 +1.6%，区间最高 +4.7%，区间内曾冲高至 +4.7%（2026-12-01）。"
   },
   {
    "code": "000700",
@@ -546,9 +636,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 6.87,
+   "cumulative_return_pct": 8.52,
    "peak_return_pct": 12.59,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-24）基准，截至 2026-12-01 累计 +6.9%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-12-01）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-24）基准，截至 2026-12-02 累计 +8.5%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-12-01）。"
   },
   {
    "code": "603466",
@@ -576,9 +666,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 5.04,
+   "cumulative_return_pct": 7.68,
    "peak_return_pct": 16.07,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-23）基准，截至 2026-12-01 累计 +5.0%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-23）基准，截至 2026-12-02 累计 +7.7%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-11-30）。"
   },
   {
    "code": "301606",
@@ -606,9 +696,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": -2.89,
+   "cumulative_return_pct": -4.39,
    "peak_return_pct": 1.94,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-23）基准，截至 2026-12-01 累计 -2.9%，区间最高 +1.9%，区间内曾冲高至 +1.9%（2026-11-30）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-23）基准，截至 2026-12-02 累计 -4.4%，区间最高 +1.9%，区间内曾冲高至 +1.9%（2026-11-30）。"
   },
   {
    "code": "300426",
@@ -636,9 +726,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 0.94,
+   "cumulative_return_pct": -1.15,
    "peak_return_pct": 11.32,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-23）基准，截至 2026-12-01 累计 +0.9%，区间最高 +11.3%，区间内曾冲高至 +11.3%（2026-11-24）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-23）基准，截至 2026-12-02 累计 -1.2%，区间最高 +11.3%，区间内曾冲高至 +11.3%（2026-11-24）。"
   },
   {
    "code": "600312",
@@ -666,9 +756,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 2.83,
+   "cumulative_return_pct": 2.74,
    "peak_return_pct": 9.13,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-20）基准，截至 2026-12-01 累计 +2.8%，区间最高 +9.1%，区间内曾冲高至 +9.1%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-20）基准，截至 2026-12-02 累计 +2.7%，区间最高 +9.1%，区间内曾冲高至 +9.1%（2026-11-30）。"
   },
   {
    "code": "300628",
@@ -696,9 +786,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 0.37,
+   "cumulative_return_pct": 1.49,
    "peak_return_pct": 8.41,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-20）基准，截至 2026-12-01 累计 +0.4%，区间最高 +8.4%，区间内曾冲高至 +8.4%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-20）基准，截至 2026-12-02 累计 +1.5%，区间最高 +8.4%，区间内曾冲高至 +8.4%（2026-11-30）。"
   },
   {
    "code": "003816",
@@ -726,9 +816,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -0.83,
+   "cumulative_return_pct": -3.33,
    "peak_return_pct": 0.42,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-20）基准，截至 2026-12-01 累计 -0.8%，区间最高 +0.4%。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-20）基准，截至 2026-12-02 累计 -3.3%，区间最高 +0.4%，区间内曾冲高至 +0.4%（2026-11-20）。"
   },
   {
    "code": "603766",
@@ -756,9 +846,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 1.29,
+   "cumulative_return_pct": -0.8,
    "peak_return_pct": 2.52,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-19）基准，截至 2026-12-01 累计 +1.3%，区间最高 +2.5%。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-19）基准，截至 2026-12-02 累计 -0.8%，区间最高 +2.5%，区间内曾冲高至 +2.5%（2026-12-01）。"
   },
   {
    "code": "600863",
@@ -786,9 +876,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -3.89,
+   "cumulative_return_pct": -3.18,
    "peak_return_pct": 4.95,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-19）基准，截至 2026-12-01 累计 -3.9%，区间最高 +4.9%，区间内曾冲高至 +4.9%（2026-11-19）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-19）基准，截至 2026-12-02 累计 -3.2%，区间最高 +4.9%，区间内曾冲高至 +4.9%（2026-11-19）。"
   },
   {
    "code": "000100",
@@ -818,7 +908,7 @@
    "win_day21": null,
    "cumulative_return_pct": 0.0,
    "peak_return_pct": 5.41,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-19）基准，截至 2026-12-01 累计 +0.0%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-11-26）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-19）基准，截至 2026-12-02 累计 +0.0%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-11-26）。"
   },
   {
    "code": "603600",
@@ -846,9 +936,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -5.22,
+   "cumulative_return_pct": -5.46,
    "peak_return_pct": 2.24,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-18）基准，截至 2026-12-01 累计 -5.2%，区间最高 +2.2%，区间内曾冲高至 +2.2%（2026-11-18）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-18）基准，截至 2026-12-02 累计 -5.5%，区间最高 +2.2%，区间内曾冲高至 +2.2%（2026-11-18）。"
   },
   {
    "code": "301606",
@@ -876,9 +966,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -0.17,
+   "cumulative_return_pct": -1.71,
    "peak_return_pct": 4.79,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-18）基准，截至 2026-12-01 累计 -0.2%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-11-30）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-18）基准，截至 2026-12-02 累计 -1.7%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-11-30）。"
   },
   {
    "code": "002959",
@@ -906,9 +996,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -14.81,
+   "cumulative_return_pct": -13.61,
    "peak_return_pct": 5.71,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-18）基准，截至 2026-12-01 累计 -14.8%，区间最高 +5.7%，区间内曾冲高至 +5.7%（2026-11-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-18）基准，截至 2026-12-02 累计 -13.6%，区间最高 +5.7%，区间内曾冲高至 +5.7%（2026-11-18）。"
   },
   {
    "code": "600467",
@@ -936,9 +1026,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 36.73,
+   "cumulative_return_pct": 42.18,
    "peak_return_pct": 54.18,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-11-17）基准，截至 2026-12-01 累计 +36.7%，区间最高 +54.2%，区间内曾冲高至 +54.2%（2026-11-27）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-11-17）基准，截至 2026-12-02 累计 +42.2%，区间最高 +54.2%，区间内曾冲高至 +54.2%（2026-11-27）。"
   },
   {
    "code": "300824",
@@ -966,9 +1056,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -6.51,
+   "cumulative_return_pct": -7.01,
    "peak_return_pct": 12.02,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-17）基准，截至 2026-12-01 累计 -6.5%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-18）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-17）基准，截至 2026-12-02 累计 -7.0%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-18）。"
   },
   {
    "code": "002959",
@@ -996,9 +1086,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -11.35,
+   "cumulative_return_pct": -10.1,
    "peak_return_pct": 10.0,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-17）基准，截至 2026-12-01 累计 -11.4%，区间最高 +10.0%，区间内曾冲高至 +10.0%（2026-11-18）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-17）基准，截至 2026-12-02 累计 -10.1%，区间最高 +10.0%，区间内曾冲高至 +10.0%（2026-11-18）。"
   },
   {
    "code": "600312",
@@ -1026,9 +1116,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 2.69,
+   "cumulative_return_pct": 2.6,
    "peak_return_pct": 8.98,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-16）基准，截至 2026-12-01 累计 +2.7%，区间最高 +9.0%，区间内曾冲高至 +9.0%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-16）基准，截至 2026-12-02 累计 +2.6%，区间最高 +9.0%，区间内曾冲高至 +9.0%（2026-11-30）。"
   },
   {
    "code": "300770",
@@ -1056,9 +1146,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -5.42,
+   "cumulative_return_pct": -4.77,
    "peak_return_pct": 2.12,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-16）基准，截至 2026-12-01 累计 -5.4%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-11-16）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-16）基准，截至 2026-12-02 累计 -4.8%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-11-16）。"
   },
   {
    "code": "002748",
@@ -1086,9 +1176,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -15.63,
+   "cumulative_return_pct": -14.97,
    "peak_return_pct": 2.2,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-16）基准，截至 2026-12-01 累计 -15.6%，区间最高 +2.2%，区间内曾冲高至 +2.2%（2026-11-17）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-16）基准，截至 2026-12-02 累计 -15.0%，区间最高 +2.2%，区间内曾冲高至 +2.2%（2026-11-17）。"
   },
   {
    "code": "688135",
@@ -1116,9 +1206,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -10.75,
+   "cumulative_return_pct": -5.81,
    "peak_return_pct": 5.52,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-13）基准，截至 2026-12-01 累计 -10.8%，区间最高 +5.5%，区间内曾冲高至 +5.5%（2026-11-13）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-13）基准，截至 2026-12-02 累计 -5.8%，区间最高 +5.5%，区间内曾冲高至 +5.5%（2026-11-13）。"
   },
   {
    "code": "603666",
@@ -1146,9 +1236,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -4.1,
+   "cumulative_return_pct": -0.35,
    "peak_return_pct": 8.19,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-13）基准，截至 2026-12-01 累计 -4.1%，区间最高 +8.2%，区间内曾冲高至 +8.2%（2026-11-30）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-13）基准，截至 2026-12-02 累计 -0.3%，区间最高 +8.2%，区间内曾冲高至 +8.2%（2026-11-30）。"
   },
   {
    "code": "000026",
@@ -1176,9 +1266,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 7.52,
-   "peak_return_pct": 8.78,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-13）基准，截至 2026-12-01 累计 +7.5%，区间最高 +8.8%。"
+   "cumulative_return_pct": 11.42,
+   "peak_return_pct": 18.29,
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-13）基准，截至 2026-12-02 累计 +11.4%，区间最高 +18.3%，区间内曾冲高至 +18.3%（2026-12-02）。"
   },
   {
    "code": "688552",
@@ -1206,9 +1296,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -17.61,
+   "cumulative_return_pct": -17.36,
    "peak_return_pct": 5.22,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-12）基准，截至 2026-12-01 累计 -17.6%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-11-12）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-12）基准，截至 2026-12-02 累计 -17.4%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-11-12）。"
   },
   {
    "code": "600316",
@@ -1236,9 +1326,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -19.72,
+   "cumulative_return_pct": -19.52,
    "peak_return_pct": 3.25,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-12）基准，截至 2026-12-01 累计 -19.7%，区间最高 +3.2%，区间内曾冲高至 +3.2%（2026-11-12）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-12）基准，截至 2026-12-02 累计 -19.5%，区间最高 +3.2%，区间内曾冲高至 +3.2%（2026-11-12）。"
   },
   {
    "code": "300829",
@@ -1266,9 +1356,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 34.04,
+   "cumulative_return_pct": 32.63,
    "peak_return_pct": 40.5,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-11-12）基准，截至 2026-12-01 累计 +34.0%，区间最高 +40.5%，区间内曾冲高至 +40.5%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-11-12）基准，截至 2026-12-02 累计 +32.6%，区间最高 +40.5%，区间内曾冲高至 +40.5%（2026-12-01）。"
   },
   {
    "code": "688787",
@@ -1296,9 +1386,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -25.13,
+   "cumulative_return_pct": -24.38,
    "peak_return_pct": 0.2,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-11）基准，截至 2026-12-01 累计 -25.1%，区间最高 +0.2%，区间内曾冲高至 +0.2%（2026-11-11）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-11）基准，截至 2026-12-02 累计 -24.4%，区间最高 +0.2%，区间内曾冲高至 +0.2%（2026-11-11）。"
   },
   {
    "code": "605118",
@@ -1326,9 +1416,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -32.87,
+   "cumulative_return_pct": -31.92,
    "peak_return_pct": 6.59,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-11）基准，截至 2026-12-01 累计 -32.9%，区间最高 +6.6%，区间内曾冲高至 +6.6%（2026-11-12）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-11）基准，截至 2026-12-02 累计 -31.9%，区间最高 +6.6%，区间内曾冲高至 +6.6%（2026-11-12）。"
   },
   {
    "code": "002428",
@@ -1356,9 +1446,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -5.85,
+   "cumulative_return_pct": -3.12,
    "peak_return_pct": 3.67,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-11）基准，截至 2026-12-01 累计 -5.8%，区间最高 +3.7%，区间内曾冲高至 +3.7%（2026-11-12）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-11）基准，截至 2026-12-02 累计 -3.1%，区间最高 +3.7%，区间内曾冲高至 +3.7%（2026-11-12）。"
   },
   {
    "code": "688018",
@@ -1386,9 +1476,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -6.61,
+   "cumulative_return_pct": -6.27,
    "peak_return_pct": 4.37,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-10）基准，截至 2026-12-01 累计 -6.6%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-11-10）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-10）基准，截至 2026-12-02 累计 -6.3%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-11-10）。"
   },
   {
    "code": "603893",
@@ -1416,9 +1506,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -0.9,
+   "cumulative_return_pct": -0.09,
    "peak_return_pct": 4.84,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-10）基准，截至 2026-12-01 累计 -0.9%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-12-01）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-10）基准，截至 2026-12-02 累计 -0.1%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-12-01）。"
   },
   {
    "code": "603286",
@@ -1446,9 +1536,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -9.49,
+   "cumulative_return_pct": -6.17,
    "peak_return_pct": 6.63,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-10）基准，截至 2026-12-01 累计 -9.5%，区间最高 +6.6%，区间内曾冲高至 +6.6%（2026-11-11）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-10）基准，截至 2026-12-02 累计 -6.2%，区间最高 +6.6%，区间内曾冲高至 +6.6%（2026-11-11）。"
   },
   {
    "code": "600540",
@@ -1476,9 +1566,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -17.94,
+   "cumulative_return_pct": -15.93,
    "peak_return_pct": 1.61,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-09）基准，截至 2026-12-01 累计 -17.9%，区间最高 +1.6%，区间内曾冲高至 +1.6%（2026-11-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-09）基准，截至 2026-12-02 累计 -15.9%，区间最高 +1.6%，区间内曾冲高至 +1.6%（2026-11-09）。"
   },
   {
    "code": "600371",
@@ -1506,9 +1596,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -6.37,
+   "cumulative_return_pct": -4.96,
    "peak_return_pct": 1.33,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-09）基准，截至 2026-12-01 累计 -6.4%，区间最高 +1.3%，区间内曾冲高至 +1.3%（2026-11-10）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-09）基准，截至 2026-12-02 累计 -5.0%，区间最高 +1.3%，区间内曾冲高至 +1.3%（2026-11-10）。"
   },
   {
    "code": "000525",
@@ -1536,9 +1626,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -14.67,
+   "cumulative_return_pct": -6.16,
    "peak_return_pct": 6.34,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-09）基准，截至 2026-12-01 累计 -14.7%，区间最高 +6.3%，区间内曾冲高至 +6.3%（2026-11-10）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-09）基准，截至 2026-12-02 累计 -6.2%，区间最高 +6.3%，区间内曾冲高至 +6.3%（2026-11-10）。"
   },
   {
    "code": "603893",
@@ -1566,9 +1656,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 8.66,
+   "cumulative_return_pct": 9.55,
    "peak_return_pct": 14.95,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-11-06）基准，截至 2026-12-01 累计 +8.7%，区间最高 +15.0%，区间内曾冲高至 +15.0%（2026-12-01）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-06）基准，截至 2026-12-02 累计 +9.6%，区间最高 +15.0%，区间内曾冲高至 +15.0%（2026-12-01）。"
   },
   {
    "code": "301313",
@@ -1596,9 +1686,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 30.17,
-   "peak_return_pct": 41.59,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-11-06）基准，截至 2026-12-01 累计 +30.2%，区间最高 +41.6%，区间内曾冲高至 +41.6%（2026-11-30）。"
+   "cumulative_return_pct": 40.28,
+   "peak_return_pct": 42.16,
+   "post_entry_comment": "入池后强势上攻：入池日（2026-11-06）基准，截至 2026-12-02 累计 +40.3%，区间最高 +42.2%。"
   },
   {
    "code": "002929",
@@ -1626,9 +1716,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -14.28,
+   "cumulative_return_pct": -10.77,
    "peak_return_pct": 7.38,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-06）基准，截至 2026-12-01 累计 -14.3%，区间最高 +7.4%，区间内曾冲高至 +7.4%（2026-11-09）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-06）基准，截至 2026-12-02 累计 -10.8%，区间最高 +7.4%，区间内曾冲高至 +7.4%（2026-11-09）。"
   },
   {
    "code": "688018",
@@ -1656,9 +1746,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": 0.02,
+   "cumulative_return_pct": 0.38,
    "peak_return_pct": 11.78,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-05）基准，截至 2026-12-01 累计 +0.0%，区间最高 +11.8%，区间内曾冲高至 +11.8%（2026-11-10）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-05）基准，截至 2026-12-02 累计 +0.4%，区间最高 +11.8%，区间内曾冲高至 +11.8%（2026-11-10）。"
   },
   {
    "code": "603990",
@@ -1686,9 +1776,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": -7.01,
+   "cumulative_return_pct": -5.82,
    "peak_return_pct": 12.03,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-05）基准，截至 2026-12-01 累计 -7.0%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-12）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-05）基准，截至 2026-12-02 累计 -5.8%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-12）。"
   },
   {
    "code": "300788",
@@ -1716,9 +1806,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": -7.19,
+   "cumulative_return_pct": -7.74,
    "peak_return_pct": 13.37,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-05）基准，截至 2026-12-01 累计 -7.2%，区间最高 +13.4%，区间内曾冲高至 +13.4%（2026-11-11）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-05）基准，截至 2026-12-02 累计 -7.7%，区间最高 +13.4%，区间内曾冲高至 +13.4%（2026-11-11）。"
   },
   {
    "code": "688018",
@@ -1737,18 +1827,18 @@
    "day2_open": 151.0,
    "day4_close": 162.89,
    "day6_close": 175.32,
-   "day21_close": null,
+   "day21_close": 165.1,
    "ret_day2": 8.92,
    "ret_day4": 7.87,
    "ret_day6": 16.11,
-   "ret_day21": null,
+   "ret_day21": 9.34,
    "win_day2": true,
    "win_day4": true,
    "win_day6": true,
-   "win_day21": null,
-   "cumulative_return_pct": 5.95,
+   "win_day21": true,
+   "cumulative_return_pct": 6.34,
    "peak_return_pct": 18.41,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-04）基准，截至 2026-12-01 累计 +6.0%，区间最高 +18.4%，区间内曾冲高至 +18.4%（2026-11-10）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-04）基准，截至 2026-12-02 累计 +6.3%，区间最高 +18.4%，区间内曾冲高至 +18.4%（2026-11-10）。"
   },
   {
    "code": "300788",
@@ -1767,18 +1857,18 @@
    "day2_open": 35.53,
    "day4_close": 33.03,
    "day6_close": 38.68,
-   "day21_close": null,
+   "day21_close": 33.12,
    "ret_day2": 1.04,
    "ret_day4": -7.04,
    "ret_day6": 8.87,
-   "ret_day21": null,
+   "ret_day21": -6.78,
    "win_day2": true,
    "win_day4": false,
    "win_day6": true,
-   "win_day21": null,
-   "cumulative_return_pct": -7.6,
+   "win_day21": false,
+   "cumulative_return_pct": -8.15,
    "peak_return_pct": 12.87,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-11-04）基准，截至 2026-12-01 累计 -7.6%，区间最高 +12.9%，区间内曾冲高至 +12.9%（2026-11-11）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-04）基准，截至 2026-12-02 累计 -8.2%，区间最高 +12.9%，区间内曾冲高至 +12.9%（2026-11-11）。"
   },
   {
    "code": "300508",
@@ -1797,18 +1887,18 @@
    "day2_open": 44.0,
    "day4_close": 44.19,
    "day6_close": 50.73,
-   "day21_close": null,
+   "day21_close": 47.33,
    "ret_day2": 9.23,
    "ret_day4": 0.43,
    "ret_day6": 15.3,
-   "ret_day21": null,
+   "ret_day21": 7.57,
    "win_day2": true,
    "win_day4": true,
    "win_day6": true,
-   "win_day21": null,
-   "cumulative_return_pct": 4.75,
+   "win_day21": true,
+   "cumulative_return_pct": 2.09,
    "peak_return_pct": 16.22,
-   "post_entry_comment": "入池后温和上行：入池日（2026-11-04）基准，截至 2026-12-01 累计 +4.7%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-11-13）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-04）基准，截至 2026-12-02 累计 +2.1%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-11-13）。"
   },
   {
    "code": "601668",
@@ -1836,9 +1926,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -2.33,
+   "cumulative_return_pct": -2.75,
    "peak_return_pct": 1.06,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-03）基准，截至 2026-12-01 累计 -2.3%，区间最高 +1.1%，区间内曾冲高至 +1.1%（2026-11-04）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-11-03）基准，截至 2026-12-02 累计 -2.7%，区间最高 +1.1%，区间内曾冲高至 +1.1%（2026-11-04）。"
   },
   {
    "code": "302132",
@@ -1866,9 +1956,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -12.95,
+   "cumulative_return_pct": -12.13,
    "peak_return_pct": 4.74,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-03）基准，截至 2026-12-01 累计 -12.9%，区间最高 +4.7%，区间内曾冲高至 +4.7%（2026-11-03）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-11-03）基准，截至 2026-12-02 累计 -12.1%，区间最高 +4.7%，区间内曾冲高至 +4.7%（2026-11-03）。"
   },
   {
    "code": "300508",
@@ -1896,9 +1986,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 16.9,
+   "cumulative_return_pct": 13.94,
    "peak_return_pct": 29.71,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-11-03）基准，截至 2026-12-01 累计 +16.9%，区间最高 +29.7%，区间内曾冲高至 +29.7%（2026-11-13）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-11-03）基准，截至 2026-12-02 累计 +13.9%，区间最高 +29.7%，区间内曾冲高至 +29.7%（2026-11-13）。"
   },
   {
    "code": "603198",
@@ -1926,9 +2016,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -12.22,
+   "cumulative_return_pct": -8.55,
    "peak_return_pct": 0.8,
-   "post_entry_comment": "入池后深度回调：入池日（2026-11-02）基准，截至 2026-12-01 累计 -12.2%，区间最高 +0.8%，区间内曾冲高至 +0.8%（2026-11-02）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-11-02）基准，截至 2026-12-02 累计 -8.6%，区间最高 +0.8%，区间内曾冲高至 +0.8%（2026-11-02）。"
   },
   {
    "code": "600419",
@@ -1956,9 +2046,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -0.53,
+   "cumulative_return_pct": 0.85,
    "peak_return_pct": 7.3,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-11-02）基准，截至 2026-12-01 累计 -0.5%，区间最高 +7.3%，区间内曾冲高至 +7.3%（2026-11-09）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-11-02）基准，截至 2026-12-02 累计 +0.8%，区间最高 +7.3%，区间内曾冲高至 +7.3%（2026-11-09）。"
   },
   {
    "code": "002708",
@@ -1986,9 +2076,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 46.64,
+   "cumulative_return_pct": 42.79,
    "peak_return_pct": 50.78,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-11-02）基准，截至 2026-12-01 累计 +46.6%，区间最高 +50.8%，区间内曾冲高至 +50.8%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-11-02）基准，截至 2026-12-02 累计 +42.8%，区间最高 +50.8%，区间内曾冲高至 +50.8%（2026-12-01）。"
   },
   {
    "code": "601658",
@@ -2016,9 +2106,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 0.87,
+   "cumulative_return_pct": 1.4,
    "peak_return_pct": 5.41,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-01 累计 +0.9%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-11-26）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-02 累计 +1.4%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-11-26）。"
   },
   {
    "code": "601288",
@@ -2046,9 +2136,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 2.81,
+   "cumulative_return_pct": 2.54,
    "peak_return_pct": 7.75,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-01 累计 +2.8%，区间最高 +7.8%，区间内曾冲高至 +7.8%（2026-11-27）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-02 累计 +2.5%，区间最高 +7.8%，区间内曾冲高至 +7.8%（2026-11-27）。"
   },
   {
    "code": "000333",
@@ -2076,9 +2166,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 4.29,
+   "cumulative_return_pct": 3.48,
    "peak_return_pct": 7.68,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-01 累计 +4.3%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-11-20）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-30）基准，截至 2026-12-02 累计 +3.5%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-11-20）。"
   },
   {
    "code": "600757",
@@ -2106,9 +2196,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -4.65,
+   "cumulative_return_pct": -5.58,
    "peak_return_pct": 8.14,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-10-29）基准，截至 2026-12-01 累计 -4.7%，区间最高 +8.1%，区间内曾冲高至 +8.1%（2026-11-06）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-29）基准，截至 2026-12-02 累计 -5.6%，区间最高 +8.1%，区间内曾冲高至 +8.1%（2026-11-06）。"
   },
   {
    "code": "301218",
@@ -2136,9 +2226,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 16.13,
+   "cumulative_return_pct": 14.05,
    "peak_return_pct": 52.67,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-29）基准，截至 2026-12-01 累计 +16.1%，区间最高 +52.7%，区间内曾冲高至 +52.7%（2026-11-16）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-10-29）基准，截至 2026-12-02 累计 +14.1%，区间最高 +52.7%，区间内曾冲高至 +52.7%（2026-11-16）。"
   },
   {
    "code": "002708",
@@ -2166,9 +2256,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 44.6,
+   "cumulative_return_pct": 40.81,
    "peak_return_pct": 48.68,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-10-29）基准，截至 2026-12-01 累计 +44.6%，区间最高 +48.7%，区间内曾冲高至 +48.7%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-29）基准，截至 2026-12-02 累计 +40.8%，区间最高 +48.7%，区间内曾冲高至 +48.7%（2026-12-01）。"
   },
   {
    "code": "603626",
@@ -2196,9 +2286,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 5.64,
+   "cumulative_return_pct": 4.17,
    "peak_return_pct": 16.1,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-28）基准，截至 2026-12-01 累计 +5.6%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-11-11）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-28）基准，截至 2026-12-02 累计 +4.2%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-11-11）。"
   },
   {
    "code": "600838",
@@ -2213,22 +2303,22 @@
    "entry_rank": 1,
    "entry_score": 56.8,
    "entry_date": "2026-10-28",
-   "base_open": 14.2,
-   "day2_open": 14.2,
-   "day4_close": 11.75,
-   "day6_close": 11.3,
-   "day21_close": 8.75,
-   "ret_day2": -4.01,
-   "ret_day4": -17.25,
-   "ret_day6": -20.42,
-   "ret_day21": -38.38,
+   "base_open": 14.18,
+   "day2_open": 14.18,
+   "day4_close": 11.73,
+   "day6_close": 11.28,
+   "day21_close": 8.73,
+   "ret_day2": -4.02,
+   "ret_day4": -17.28,
+   "ret_day6": -20.45,
+   "ret_day21": -38.43,
    "win_day2": false,
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -38.38,
-   "peak_return_pct": 6.43,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-28）基准，截至 2026-12-01 累计 -38.4%，区间最高 +6.4%，区间内曾冲高至 +6.4%（2026-10-29）。"
+   "cumulative_return_pct": -35.22,
+   "peak_return_pct": 6.44,
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-28）基准，截至 2026-12-02 累计 -35.2%，区间最高 +6.4%，区间内曾冲高至 +6.4%（2026-10-29）。"
   },
   {
    "code": "301529",
@@ -2256,9 +2346,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 13.21,
+   "cumulative_return_pct": 9.54,
    "peak_return_pct": 16.32,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-28）基准，截至 2026-12-01 累计 +13.2%，区间最高 +16.3%，区间内曾冲高至 +16.3%（2026-12-01）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-10-28）基准，截至 2026-12-02 累计 +9.5%，区间最高 +16.3%，区间内曾冲高至 +16.3%（2026-12-01）。"
   },
   {
    "code": "603565",
@@ -2286,9 +2376,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": 1.43,
+   "cumulative_return_pct": 0.64,
    "peak_return_pct": 4.53,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-27）基准，截至 2026-12-01 累计 +1.4%，区间最高 +4.5%，区间内曾冲高至 +4.5%（2026-11-04）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-27）基准，截至 2026-12-02 累计 +0.6%，区间最高 +4.5%，区间内曾冲高至 +4.5%（2026-11-04）。"
   },
   {
    "code": "603337",
@@ -2316,9 +2406,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -10.11,
+   "cumulative_return_pct": -9.84,
    "peak_return_pct": 20.7,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-10-27）基准，截至 2026-12-01 累计 -10.1%，区间最高 +20.7%，区间内曾冲高至 +20.7%（2026-10-29）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-27）基准，截至 2026-12-02 累计 -9.8%，区间最高 +20.7%，区间内曾冲高至 +20.7%（2026-10-29）。"
   },
   {
    "code": "002293",
@@ -2346,9 +2436,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 5.44,
+   "cumulative_return_pct": 4.18,
    "peak_return_pct": 12.47,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-27）基准，截至 2026-12-01 累计 +5.4%，区间最高 +12.5%，区间内曾冲高至 +12.5%（2026-11-19）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-27）基准，截至 2026-12-02 累计 +4.2%，区间最高 +12.5%，区间内曾冲高至 +12.5%（2026-11-19）。"
   },
   {
    "code": "688071",
@@ -2376,9 +2466,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -27.93,
+   "cumulative_return_pct": -31.78,
    "peak_return_pct": 16.67,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-26）基准，截至 2026-12-02 累计 -27.9%，区间最高 +16.7%，区间内曾冲高至 +16.7%（2026-10-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-26）基准，截至 2026-12-03 累计 -31.8%，区间最高 +16.7%，区间内曾冲高至 +16.7%（2026-10-28）。"
   },
   {
    "code": "603600",
@@ -2406,9 +2496,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 2.32,
+   "cumulative_return_pct": 2.06,
    "peak_return_pct": 10.37,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-26）基准，截至 2026-12-01 累计 +2.3%，区间最高 +10.4%，区间内曾冲高至 +10.4%（2026-11-18）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-26）基准，截至 2026-12-02 累计 +2.1%，区间最高 +10.4%，区间内曾冲高至 +10.4%（2026-11-18）。"
   },
   {
    "code": "300307",
@@ -2436,9 +2526,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -7.15,
+   "cumulative_return_pct": -7.68,
    "peak_return_pct": 16.44,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-10-26）基准，截至 2026-12-01 累计 -7.2%，区间最高 +16.4%，区间内曾冲高至 +16.4%（2026-10-28）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-26）基准，截至 2026-12-02 累计 -7.7%，区间最高 +16.4%，区间内曾冲高至 +16.4%（2026-10-28）。"
   },
   {
    "code": "603626",
@@ -2466,9 +2556,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": 10.86,
+   "cumulative_return_pct": 9.31,
    "peak_return_pct": 21.83,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-23）基准，截至 2026-12-01 累计 +10.9%，区间最高 +21.8%，区间内曾冲高至 +21.8%（2026-11-11）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-10-23）基准，截至 2026-12-02 累计 +9.3%，区间最高 +21.8%，区间内曾冲高至 +21.8%（2026-11-11）。"
   },
   {
    "code": "603009",
@@ -2496,9 +2586,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 9.83,
-   "peak_return_pct": 10.53,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-23）基准，截至 2026-12-01 累计 +9.8%，区间最高 +10.5%。"
+   "cumulative_return_pct": 12.98,
+   "peak_return_pct": 14.11,
+   "post_entry_comment": "入池后稳步走强：入池日（2026-10-23）基准，截至 2026-12-02 累计 +13.0%，区间最高 +14.1%。"
   },
   {
    "code": "300454",
@@ -2526,9 +2616,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -14.24,
+   "cumulative_return_pct": -7.95,
    "peak_return_pct": 2.15,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-23）基准，截至 2026-12-01 累计 -14.2%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-10-26）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-23）基准，截至 2026-12-02 累计 -7.9%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-10-26）。"
   },
   {
    "code": "605488",
@@ -2556,9 +2646,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 60.12,
+   "cumulative_return_pct": 56.11,
    "peak_return_pct": 84.52,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-10-22）基准，截至 2026-12-01 累计 +60.1%，区间最高 +84.5%，区间内曾冲高至 +84.5%（2026-11-12）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-22）基准，截至 2026-12-02 累计 +56.1%，区间最高 +84.5%，区间内曾冲高至 +84.5%（2026-11-12）。"
   },
   {
    "code": "300031",
@@ -2586,9 +2676,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -23.4,
+   "cumulative_return_pct": -23.28,
    "peak_return_pct": 15.62,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-22）基准，截至 2026-12-01 累计 -23.4%，区间最高 +15.6%，区间内曾冲高至 +15.6%（2026-10-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-22）基准，截至 2026-12-02 累计 -23.3%，区间最高 +15.6%，区间内曾冲高至 +15.6%（2026-10-23）。"
   },
   {
    "code": "002929",
@@ -2616,9 +2706,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -4.85,
+   "cumulative_return_pct": -0.97,
    "peak_return_pct": 19.19,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-10-22）基准，截至 2026-12-01 累计 -4.9%，区间最高 +19.2%，区间内曾冲高至 +19.2%（2026-11-09）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-10-22）基准，截至 2026-12-02 累计 -1.0%，区间最高 +19.2%，区间内曾冲高至 +19.2%（2026-11-09）。"
   },
   {
    "code": "600148",
@@ -2646,9 +2736,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -27.83,
+   "cumulative_return_pct": -26.94,
    "peak_return_pct": 8.42,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-01 累计 -27.8%，区间最高 +8.4%，区间内曾冲高至 +8.4%（2026-10-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-02 累计 -26.9%，区间最高 +8.4%，区间内曾冲高至 +8.4%（2026-10-21）。"
   },
   {
    "code": "300244",
@@ -2676,9 +2766,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -19.02,
+   "cumulative_return_pct": -18.23,
    "peak_return_pct": 2.66,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-01 累计 -19.0%，区间最高 +2.7%，区间内曾冲高至 +2.7%（2026-10-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-02 累计 -18.2%，区间最高 +2.7%，区间内曾冲高至 +2.7%（2026-10-21）。"
   },
   {
    "code": "000788",
@@ -2708,7 +2798,7 @@
    "win_day21": false,
    "cumulative_return_pct": -20.21,
    "peak_return_pct": 4.79,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-01 累计 -20.2%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-10-26）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-21）基准，截至 2026-12-02 累计 -20.2%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-10-26）。"
   },
   {
    "code": "688071",
@@ -2736,9 +2826,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -4.01,
+   "cumulative_return_pct": -9.15,
    "peak_return_pct": 55.39,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-10-20）基准，截至 2026-12-02 累计 -4.0%，区间最高 +55.4%，区间内曾冲高至 +55.4%（2026-10-28）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-20）基准，截至 2026-12-03 累计 -9.1%，区间最高 +55.4%，区间内曾冲高至 +55.4%（2026-10-28）。"
   },
   {
    "code": "600267",
@@ -2766,9 +2856,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -5.8,
+   "cumulative_return_pct": -5.5,
    "peak_return_pct": 10.63,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-10-20）基准，截至 2026-12-01 累计 -5.8%，区间最高 +10.6%，区间内曾冲高至 +10.6%（2026-10-26）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-20）基准，截至 2026-12-02 累计 -5.5%，区间最高 +10.6%，区间内曾冲高至 +10.6%（2026-10-26）。"
   },
   {
    "code": "301529",
@@ -2796,9 +2886,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 32.66,
+   "cumulative_return_pct": 28.36,
    "peak_return_pct": 36.3,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-10-20）基准，截至 2026-12-01 累计 +32.7%，区间最高 +36.3%，区间内曾冲高至 +36.3%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-20）基准，截至 2026-12-02 累计 +28.4%，区间最高 +36.3%，区间内曾冲高至 +36.3%（2026-12-01）。"
   },
   {
    "code": "300990",
@@ -2826,9 +2916,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -21.19,
+   "cumulative_return_pct": -20.13,
    "peak_return_pct": 1.45,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-19）基准，截至 2026-12-01 累计 -21.2%，区间最高 +1.4%，区间内曾冲高至 +1.4%（2026-10-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-19）基准，截至 2026-12-02 累计 -20.1%，区间最高 +1.4%，区间内曾冲高至 +1.4%（2026-10-19）。"
   },
   {
    "code": "300852",
@@ -2856,9 +2946,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -24.69,
+   "cumulative_return_pct": -24.1,
    "peak_return_pct": 0.0,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-19）基准，截至 2026-12-01 累计 -24.7%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-10-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-19）基准，截至 2026-12-02 累计 -24.1%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-10-19）。"
   },
   {
    "code": "300747",
@@ -2886,9 +2976,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -9.54,
+   "cumulative_return_pct": -9.35,
    "peak_return_pct": 9.25,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-10-19）基准，截至 2026-12-01 累计 -9.5%，区间最高 +9.3%，区间内曾冲高至 +9.3%（2026-11-12）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-10-19）基准，截至 2026-12-02 累计 -9.3%，区间最高 +9.3%，区间内曾冲高至 +9.3%（2026-11-12）。"
   },
   {
    "code": "603198",
@@ -2916,9 +3006,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 6.5,
+   "cumulative_return_pct": 10.95,
    "peak_return_pct": 22.3,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-16）基准，截至 2026-12-01 累计 +6.5%，区间最高 +22.3%，区间内曾冲高至 +22.3%（2026-11-02）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-10-16）基准，截至 2026-12-02 累计 +11.0%，区间最高 +22.3%，区间内曾冲高至 +22.3%（2026-11-02）。"
   },
   {
    "code": "600391",
@@ -2946,9 +3036,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -17.67,
+   "cumulative_return_pct": -17.53,
    "peak_return_pct": 9.78,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-16）基准，截至 2026-12-01 累计 -17.7%，区间最高 +9.8%，区间内曾冲高至 +9.8%（2026-10-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-16）基准，截至 2026-12-02 累计 -17.5%，区间最高 +9.8%，区间内曾冲高至 +9.8%（2026-10-19）。"
   },
   {
    "code": "300747",
@@ -2976,9 +3066,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -4.76,
+   "cumulative_return_pct": -4.56,
    "peak_return_pct": 15.03,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-10-16）基准，截至 2026-12-01 累计 -4.8%，区间最高 +15.0%，区间内曾冲高至 +15.0%（2026-11-12）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-10-16）基准，截至 2026-12-02 累计 -4.6%，区间最高 +15.0%，区间内曾冲高至 +15.0%（2026-11-12）。"
   },
   {
    "code": "601811",
@@ -3006,9 +3096,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -41.64,
+   "cumulative_return_pct": -40.89,
    "peak_return_pct": 10.07,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-01 累计 -41.6%，区间最高 +10.1%，区间内曾冲高至 +10.1%（2026-10-16）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-02 累计 -40.9%，区间最高 +10.1%，区间内曾冲高至 +10.1%（2026-10-16）。"
   },
   {
    "code": "002343",
@@ -3036,9 +3126,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -22.33,
+   "cumulative_return_pct": -22.45,
    "peak_return_pct": 22.22,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-01 累计 -22.3%，区间最高 +22.2%，区间内曾冲高至 +22.2%（2026-10-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-02 累计 -22.4%，区间最高 +22.2%，区间内曾冲高至 +22.2%（2026-10-23）。"
   },
   {
    "code": "002292",
@@ -3066,9 +3156,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -16.1,
+   "cumulative_return_pct": -15.44,
    "peak_return_pct": 12.05,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-01 累计 -16.1%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-12）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-15）基准，截至 2026-12-02 累计 -15.4%，区间最高 +12.0%，区间内曾冲高至 +12.0%（2026-11-12）。"
   },
   {
    "code": "603565",
@@ -3096,9 +3186,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 0.47,
+   "cumulative_return_pct": -0.31,
    "peak_return_pct": 3.54,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-14）基准，截至 2026-12-01 累计 +0.5%，区间最高 +3.5%，区间内曾冲高至 +3.5%（2026-11-04）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-10-14）基准，截至 2026-12-02 累计 -0.3%，区间最高 +3.5%，区间内曾冲高至 +3.5%（2026-11-04）。"
   },
   {
    "code": "603067",
@@ -3126,9 +3216,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -49.65,
+   "cumulative_return_pct": -48.46,
    "peak_return_pct": 2.03,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-14）基准，截至 2026-12-01 累计 -49.6%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-10-14）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-14）基准，截至 2026-12-02 累计 -48.5%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-10-14）。"
   },
   {
    "code": "300234",
@@ -3156,9 +3246,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -1.47,
+   "cumulative_return_pct": -2.24,
    "peak_return_pct": 8.02,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-10-14）基准，截至 2026-12-01 累计 -1.5%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-11-12）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-10-14）基准，截至 2026-12-02 累计 -2.2%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-11-12）。"
   },
   {
    "code": "600573",
@@ -3186,9 +3276,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -16.94,
+   "cumulative_return_pct": -15.61,
    "peak_return_pct": 10.46,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-01 累计 -16.9%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-10-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-02 累计 -15.6%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-10-15）。"
   },
   {
    "code": "600026",
@@ -3216,9 +3306,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -21.99,
+   "cumulative_return_pct": -22.3,
    "peak_return_pct": 4.1,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-01 累计 -22.0%，区间最高 +4.1%，区间内曾冲高至 +4.1%（2026-10-14）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-02 累计 -22.3%，区间最高 +4.1%，区间内曾冲高至 +4.1%（2026-10-14）。"
   },
   {
    "code": "301041",
@@ -3246,9 +3336,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -26.18,
+   "cumulative_return_pct": -24.79,
    "peak_return_pct": 5.83,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-01 累计 -26.2%，区间最高 +5.8%，区间内曾冲高至 +5.8%（2026-10-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-13）基准，截至 2026-12-02 累计 -24.8%，区间最高 +5.8%，区间内曾冲高至 +5.8%（2026-10-15）。"
   },
   {
    "code": "688185",
@@ -3276,9 +3366,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -33.99,
+   "cumulative_return_pct": -33.27,
    "peak_return_pct": 15.61,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-12）基准，截至 2026-12-01 累计 -34.0%，区间最高 +15.6%，区间内曾冲高至 +15.6%（2026-10-12）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-12）基准，截至 2026-12-02 累计 -33.3%，区间最高 +15.6%，区间内曾冲高至 +15.6%（2026-10-12）。"
   },
   {
    "code": "601988",
@@ -3306,9 +3396,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 2.73,
+   "cumulative_return_pct": 4.16,
    "peak_return_pct": 8.61,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-12）基准，截至 2026-12-01 累计 +2.7%，区间最高 +8.6%，区间内曾冲高至 +8.6%（2026-11-20）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-12）基准，截至 2026-12-02 累计 +4.2%，区间最高 +8.6%，区间内曾冲高至 +8.6%（2026-11-20）。"
   },
   {
    "code": "300369",
@@ -3336,9 +3426,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 9.61,
-   "peak_return_pct": 18.96,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-12）基准，截至 2026-12-01 累计 +9.6%，区间最高 +19.0%，区间内曾冲高至 +19.0%（2026-12-01）。"
+   "cumulative_return_pct": 28.03,
+   "peak_return_pct": 31.54,
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-12）基准，截至 2026-12-02 累计 +28.0%，区间最高 +31.5%，区间内曾冲高至 +31.5%（2026-12-02）。"
   },
   {
    "code": "301273",
@@ -3366,9 +3456,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 4.66,
+   "cumulative_return_pct": 4.79,
    "peak_return_pct": 22.42,
-   "post_entry_comment": "入池后温和上行：入池日（2026-10-09）基准，截至 2026-12-01 累计 +4.7%，区间最高 +22.4%，区间内曾冲高至 +22.4%（2026-10-27）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-10-09）基准，截至 2026-12-02 累计 +4.8%，区间最高 +22.4%，区间内曾冲高至 +22.4%（2026-10-27）。"
   },
   {
    "code": "300454",
@@ -3396,9 +3486,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -9.44,
+   "cumulative_return_pct": -2.79,
    "peak_return_pct": 7.87,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-10-09）基准，截至 2026-12-01 累计 -9.4%，区间最高 +7.9%，区间内曾冲高至 +7.9%（2026-10-26）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-10-09）基准，截至 2026-12-02 累计 -2.8%，区间最高 +7.9%，区间内曾冲高至 +7.9%（2026-10-26）。"
   },
   {
    "code": "300369",
@@ -3426,9 +3516,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 16.97,
-   "peak_return_pct": 26.94,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-10-09）基准，截至 2026-12-01 累计 +17.0%，区间最高 +26.9%，区间内曾冲高至 +26.9%（2026-12-01）。"
+   "cumulative_return_pct": 36.63,
+   "peak_return_pct": 40.36,
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-09）基准，截至 2026-12-02 累计 +36.6%，区间最高 +40.4%，区间内曾冲高至 +40.4%（2026-12-02）。"
   },
   {
    "code": "688018",
@@ -3456,9 +3546,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 39.82,
+   "cumulative_return_pct": 40.33,
    "peak_return_pct": 56.27,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-10-08）基准，截至 2026-12-01 累计 +39.8%，区间最高 +56.3%，区间内曾冲高至 +56.3%（2026-11-10）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-10-08）基准，截至 2026-12-02 累计 +40.3%，区间最高 +56.3%，区间内曾冲高至 +56.3%（2026-11-10）。"
   },
   {
    "code": "603186",
@@ -3486,9 +3576,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -32.41,
+   "cumulative_return_pct": -29.59,
    "peak_return_pct": 3.9,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-08）基准，截至 2026-12-01 累计 -32.4%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-10-08）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-08）基准，截至 2026-12-02 累计 -29.6%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-10-08）。"
   },
   {
    "code": "601872",
@@ -3516,9 +3606,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -25.98,
+   "cumulative_return_pct": -26.21,
    "peak_return_pct": 2.83,
-   "post_entry_comment": "入池后深度回调：入池日（2026-10-08）基准，截至 2026-12-01 累计 -26.0%，区间最高 +2.8%，区间内曾冲高至 +2.8%（2026-10-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-10-08）基准，截至 2026-12-02 累计 -26.2%，区间最高 +2.8%，区间内曾冲高至 +2.8%（2026-10-09）。"
   },
   {
    "code": "601872",
@@ -3546,9 +3636,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -19.03,
+   "cumulative_return_pct": -19.28,
    "peak_return_pct": 12.49,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -19.0%，区间最高 +12.5%，区间内曾冲高至 +12.5%（2026-10-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -19.3%，区间最高 +12.5%，区间内曾冲高至 +12.5%（2026-10-09）。"
   },
   {
    "code": "600150",
@@ -3576,9 +3666,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -8.04,
+   "cumulative_return_pct": -8.99,
    "peak_return_pct": 6.03,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-01 累计 -8.0%，区间最高 +6.0%，区间内曾冲高至 +6.0%（2026-10-08）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-02 累计 -9.0%，区间最高 +6.0%，区间内曾冲高至 +6.0%（2026-10-08）。"
   },
   {
    "code": "301486",
@@ -3606,9 +3696,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -20.48,
+   "cumulative_return_pct": -18.93,
    "peak_return_pct": 19.54,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -20.5%，区间最高 +19.5%，区间内曾冲高至 +19.5%（2026-10-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -18.9%，区间最高 +19.5%，区间内曾冲高至 +19.5%（2026-10-09）。"
   },
   {
    "code": "688203",
@@ -3636,9 +3726,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -5.01,
+   "cumulative_return_pct": -4.54,
    "peak_return_pct": 13.14,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-01 累计 -5.0%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-10-12）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-09-30）基准，截至 2026-12-02 累计 -4.5%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-10-12）。"
   },
   {
    "code": "600183",
@@ -3666,9 +3756,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -42.92,
+   "cumulative_return_pct": -40.1,
    "peak_return_pct": 7.73,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -42.9%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-10-08）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -40.1%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-10-08）。"
   },
   {
    "code": "301008",
@@ -3696,9 +3786,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -31.51,
+   "cumulative_return_pct": -31.28,
    "peak_return_pct": 7.46,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -31.5%，区间最高 +7.5%，区间内曾冲高至 +7.5%（2026-09-30）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -31.3%，区间最高 +7.5%，区间内曾冲高至 +7.5%（2026-09-30）。"
   },
   {
    "code": "603259",
@@ -3726,9 +3816,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -9.77,
+   "cumulative_return_pct": -10.48,
    "peak_return_pct": 1.59,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-01 累计 -9.8%，区间最高 +1.6%，区间内曾冲高至 +1.6%（2026-10-08）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-02 累计 -10.5%，区间最高 +1.6%，区间内曾冲高至 +1.6%（2026-10-08）。"
   },
   {
    "code": "603186",
@@ -3756,9 +3846,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -28.73,
+   "cumulative_return_pct": -25.75,
    "peak_return_pct": 9.56,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -28.7%，区间最高 +9.6%，区间内曾冲高至 +9.6%（2026-10-08）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -25.8%，区间最高 +9.6%，区间内曾冲高至 +9.6%（2026-10-08）。"
   },
   {
    "code": "600276",
@@ -3786,9 +3876,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 2.08,
+   "cumulative_return_pct": 1.14,
    "peak_return_pct": 8.01,
-   "post_entry_comment": "入池后温和上行：入池日（2026-09-30）基准，截至 2026-12-01 累计 +2.1%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-11-06）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-30）基准，截至 2026-12-02 累计 +1.1%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-11-06）。"
   },
   {
    "code": "301190",
@@ -3816,9 +3906,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -7.84,
+   "cumulative_return_pct": -6.85,
    "peak_return_pct": 53.19,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-01 累计 -7.8%，区间最高 +53.2%，区间内曾冲高至 +53.2%（2026-10-19）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-02 累计 -6.9%，区间最高 +53.2%，区间内曾冲高至 +53.2%（2026-10-19）。"
   },
   {
    "code": "301080",
@@ -3846,9 +3936,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -44.09,
+   "cumulative_return_pct": -43.65,
    "peak_return_pct": 0.0,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -44.1%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-09-30）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -43.7%，区间最高 +0.0%，区间内曾冲高至 +0.0%（2026-09-30）。"
   },
   {
    "code": "300489",
@@ -3876,9 +3966,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -36.85,
+   "cumulative_return_pct": -34.73,
    "peak_return_pct": 12.45,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -36.9%，区间最高 +12.4%，区间内曾冲高至 +12.4%（2026-10-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -34.7%，区间最高 +12.4%，区间内曾冲高至 +12.4%（2026-10-13）。"
   },
   {
    "code": "601668",
@@ -3906,9 +3996,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 6.45,
+   "cumulative_return_pct": 5.99,
    "peak_return_pct": 10.14,
-   "post_entry_comment": "入池后温和上行：入池日（2026-09-30）基准，截至 2026-12-01 累计 +6.5%，区间最高 +10.1%，区间内曾冲高至 +10.1%（2026-11-04）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-30）基准，截至 2026-12-02 累计 +6.0%，区间最高 +10.1%，区间内曾冲高至 +10.1%（2026-11-04）。"
   },
   {
    "code": "600801",
@@ -3923,22 +4013,22 @@
    "entry_rank": 2,
    "entry_score": 62.84,
    "entry_date": "2026-10-01",
-   "base_open": 23.8,
-   "day2_open": 23.8,
-   "day4_close": 22.49,
-   "day6_close": 20.7,
-   "day21_close": 25.36,
-   "ret_day2": -0.63,
-   "ret_day4": -5.5,
-   "ret_day6": -13.03,
-   "ret_day21": 6.55,
+   "base_open": 23.3,
+   "day2_open": 23.3,
+   "day4_close": 21.99,
+   "day6_close": 20.2,
+   "day21_close": 24.86,
+   "ret_day2": -0.64,
+   "ret_day4": -5.62,
+   "ret_day6": -13.3,
+   "ret_day21": 6.7,
    "win_day2": false,
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 12.35,
-   "peak_return_pct": 17.02,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-09-30）基准，截至 2026-12-01 累计 +12.4%，区间最高 +17.0%，区间内曾冲高至 +17.0%（2026-11-19）。"
+   "cumulative_return_pct": 7.04,
+   "peak_return_pct": 17.38,
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-30）基准，截至 2026-12-02 累计 +7.0%，区间最高 +17.4%，区间内曾冲高至 +17.4%（2026-11-19）。"
   },
   {
    "code": "000498",
@@ -3966,9 +4056,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -1.1,
+   "cumulative_return_pct": -2.81,
    "peak_return_pct": 16.6,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-09-30）基准，截至 2026-12-01 累计 -1.1%，区间最高 +16.6%，区间内曾冲高至 +16.6%（2026-10-13）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-09-30）基准，截至 2026-12-02 累计 -2.8%，区间最高 +16.6%，区间内曾冲高至 +16.6%（2026-10-13）。"
   },
   {
    "code": "688099",
@@ -3996,9 +4086,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -6.32,
+   "cumulative_return_pct": -7.2,
    "peak_return_pct": 7.21,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-01 累计 -6.3%，区间最高 +7.2%，区间内曾冲高至 +7.2%（2026-10-09）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-30）基准，截至 2026-12-02 累计 -7.2%，区间最高 +7.2%，区间内曾冲高至 +7.2%（2026-10-09）。"
   },
   {
    "code": "301529",
@@ -4026,9 +4116,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 36.11,
+   "cumulative_return_pct": 31.69,
    "peak_return_pct": 39.85,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-30）基准，截至 2026-12-01 累计 +36.1%，区间最高 +39.8%，区间内曾冲高至 +39.8%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-30）基准，截至 2026-12-02 累计 +31.7%，区间最高 +39.8%，区间内曾冲高至 +39.8%（2026-12-01）。"
   },
   {
    "code": "300776",
@@ -4056,9 +4146,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -42.67,
+   "cumulative_return_pct": -41.06,
    "peak_return_pct": 6.11,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-01 累计 -42.7%，区间最高 +6.1%，区间内曾冲高至 +6.1%（2026-09-30）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-30）基准，截至 2026-12-02 累计 -41.1%，区间最高 +6.1%，区间内曾冲高至 +6.1%（2026-09-30）。"
   },
   {
    "code": "688469",
@@ -4086,9 +4176,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -20.22,
+   "cumulative_return_pct": -21.89,
    "peak_return_pct": 8.33,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-29）基准，截至 2026-12-02 累计 -20.2%，区间最高 +8.3%，区间内曾冲高至 +8.3%（2026-09-29）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-29）基准，截至 2026-12-03 累计 -21.9%，区间最高 +8.3%，区间内曾冲高至 +8.3%（2026-09-29）。"
   },
   {
    "code": "603626",
@@ -4116,9 +4206,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 22.96,
+   "cumulative_return_pct": 21.25,
    "peak_return_pct": 35.13,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-29）基准，截至 2026-12-01 累计 +23.0%，区间最高 +35.1%，区间内曾冲高至 +35.1%（2026-11-11）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-29）基准，截至 2026-12-02 累计 +21.2%，区间最高 +35.1%，区间内曾冲高至 +35.1%（2026-11-11）。"
   },
   {
    "code": "301218",
@@ -4146,9 +4236,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 31.9,
+   "cumulative_return_pct": 29.55,
    "peak_return_pct": 73.41,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-29）基准，截至 2026-12-01 累计 +31.9%，区间最高 +73.4%，区间内曾冲高至 +73.4%（2026-11-16）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-29）基准，截至 2026-12-02 累计 +29.5%，区间最高 +73.4%，区间内曾冲高至 +73.4%（2026-11-16）。"
   },
   {
    "code": "300776",
@@ -4176,9 +4266,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -43.03,
+   "cumulative_return_pct": -41.44,
    "peak_return_pct": 5.6,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-01 累计 -43.0%，区间最高 +5.6%，区间内曾冲高至 +5.6%（2026-09-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-02 累计 -41.4%，区间最高 +5.6%，区间内曾冲高至 +5.6%（2026-09-28）。"
   },
   {
    "code": "300684",
@@ -4206,9 +4296,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -42.65,
+   "cumulative_return_pct": -41.18,
    "peak_return_pct": 9.89,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-01 累计 -42.6%，区间最高 +9.9%，区间内曾冲高至 +9.9%（2026-09-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-02 累计 -41.2%，区间最高 +9.9%，区间内曾冲高至 +9.9%（2026-09-28）。"
   },
   {
    "code": "001389",
@@ -4236,9 +4326,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -46.11,
+   "cumulative_return_pct": -44.03,
    "peak_return_pct": 9.75,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-01 累计 -46.1%，区间最高 +9.7%，区间内曾冲高至 +9.7%（2026-09-29）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-28）基准，截至 2026-12-02 累计 -44.0%，区间最高 +9.7%，区间内曾冲高至 +9.7%（2026-09-29）。"
   },
   {
    "code": "600641",
@@ -4266,9 +4356,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -34.85,
+   "cumulative_return_pct": -31.3,
    "peak_return_pct": 1.98,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -34.9%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -31.3%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-09-24）。"
   },
   {
    "code": "300684",
@@ -4296,9 +4386,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -47.2,
+   "cumulative_return_pct": -45.85,
    "peak_return_pct": 3.85,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -47.2%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -45.9%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-09-24）。"
   },
   {
    "code": "300285",
@@ -4326,9 +4416,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -41.2,
+   "cumulative_return_pct": -39.97,
    "peak_return_pct": 7.71,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -41.2%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -40.0%，区间最高 +7.7%，区间内曾冲高至 +7.7%（2026-09-24）。"
   },
   {
    "code": "688628",
@@ -4356,9 +4446,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -45.59,
+   "cumulative_return_pct": -43.67,
    "peak_return_pct": 4.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -45.6%，区间最高 +5.0%，区间内曾冲高至 +5.0%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -43.7%，区间最高 +5.0%，区间内曾冲高至 +5.0%（2026-09-24）。"
   },
   {
    "code": "603067",
@@ -4386,9 +4476,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -46.05,
+   "cumulative_return_pct": -44.78,
    "peak_return_pct": 10.98,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -46.1%，区间最高 +11.0%，区间内曾冲高至 +11.0%（2026-10-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -44.8%，区间最高 +11.0%，区间内曾冲高至 +11.0%（2026-10-13）。"
   },
   {
    "code": "600641",
@@ -4416,9 +4506,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -34.85,
+   "cumulative_return_pct": -31.3,
    "peak_return_pct": 1.98,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-01 累计 -34.9%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-24）基准，截至 2026-12-02 累计 -31.3%，区间最高 +2.0%，区间内曾冲高至 +2.0%（2026-09-24）。"
   },
   {
    "code": "603588",
@@ -4446,9 +4536,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -44.98,
+   "cumulative_return_pct": -44.46,
    "peak_return_pct": 0.69,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-01 累计 -45.0%，区间最高 +0.7%，区间内曾冲高至 +0.7%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-02 累计 -44.5%，区间最高 +0.7%，区间内曾冲高至 +0.7%（2026-09-23）。"
   },
   {
    "code": "002990",
@@ -4476,9 +4566,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -36.86,
+   "cumulative_return_pct": -33.83,
    "peak_return_pct": 14.55,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-01 累计 -36.9%，区间最高 +14.6%，区间内曾冲高至 +14.6%（2026-10-14）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-02 累计 -33.8%，区间最高 +14.6%，区间内曾冲高至 +14.6%（2026-10-14）。"
   },
   {
    "code": "002768",
@@ -4506,9 +4596,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -33.18,
+   "cumulative_return_pct": -32.99,
    "peak_return_pct": 0.9,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-01 累计 -33.2%，区间最高 +0.9%，区间内曾冲高至 +0.9%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-23）基准，截至 2026-12-02 累计 -33.0%，区间最高 +0.9%，区间内曾冲高至 +0.9%（2026-09-23）。"
   },
   {
    "code": "688179",
@@ -4536,9 +4626,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -33.48,
+   "cumulative_return_pct": -28.44,
    "peak_return_pct": 12.59,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-22）基准，截至 2026-12-01 累计 -33.5%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-22）基准，截至 2026-12-02 累计 -28.4%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-09-24）。"
   },
   {
    "code": "603893",
@@ -4566,9 +4656,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 6.1,
+   "cumulative_return_pct": 6.98,
    "peak_return_pct": 12.25,
-   "post_entry_comment": "入池后温和上行：入池日（2026-09-22）基准，截至 2026-12-01 累计 +6.1%，区间最高 +12.2%，区间内曾冲高至 +12.2%（2026-12-01）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-22）基准，截至 2026-12-02 累计 +7.0%，区间最高 +12.2%，区间内曾冲高至 +12.2%（2026-12-01）。"
   },
   {
    "code": "002827",
@@ -4596,9 +4686,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -32.22,
+   "cumulative_return_pct": -30.84,
    "peak_return_pct": 7.65,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-22）基准，截至 2026-12-01 累计 -32.2%，区间最高 +7.6%，区间内曾冲高至 +7.6%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-22）基准，截至 2026-12-02 累计 -30.8%，区间最高 +7.6%，区间内曾冲高至 +7.6%（2026-09-23）。"
   },
   {
    "code": "688203",
@@ -4626,9 +4716,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -7.93,
+   "cumulative_return_pct": -7.47,
    "peak_return_pct": 34.78,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-21）基准，截至 2026-12-01 累计 -7.9%，区间最高 +34.8%，区间内曾冲高至 +34.8%（2026-09-24）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-21）基准，截至 2026-12-02 累计 -7.5%，区间最高 +34.8%，区间内曾冲高至 +34.8%（2026-09-24）。"
   },
   {
    "code": "603268",
@@ -4656,9 +4746,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -14.24,
+   "cumulative_return_pct": -12.76,
    "peak_return_pct": 2.91,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-21）基准，截至 2026-12-01 累计 -14.2%，区间最高 +2.9%，区间内曾冲高至 +2.9%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-21）基准，截至 2026-12-02 累计 -12.8%，区间最高 +2.9%，区间内曾冲高至 +2.9%（2026-09-22）。"
   },
   {
    "code": "301080",
@@ -4686,9 +4776,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -32.1,
+   "cumulative_return_pct": -31.56,
    "peak_return_pct": 21.46,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-21）基准，截至 2026-12-01 累计 -32.1%，区间最高 +21.5%，区间内曾冲高至 +21.5%（2026-09-30）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-21）基准，截至 2026-12-02 累计 -31.6%，区间最高 +21.5%，区间内曾冲高至 +21.5%（2026-09-30）。"
   },
   {
    "code": "688498",
@@ -4716,9 +4806,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -55.72,
+   "cumulative_return_pct": -55.86,
    "peak_return_pct": 2.89,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-18）基准，截至 2026-12-01 累计 -55.7%，区间最高 +2.9%，区间内曾冲高至 +2.9%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-18）基准，截至 2026-12-02 累计 -55.9%，区间最高 +2.9%，区间内曾冲高至 +2.9%（2026-09-18）。"
   },
   {
    "code": "688200",
@@ -4746,9 +4836,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -39.94,
+   "cumulative_return_pct": -33.57,
    "peak_return_pct": 0.91,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-18）基准，截至 2026-12-01 累计 -39.9%，区间最高 +0.9%，区间内曾冲高至 +0.9%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-18）基准，截至 2026-12-02 累计 -33.6%，区间最高 +0.9%，区间内曾冲高至 +0.9%（2026-09-21）。"
   },
   {
    "code": "603626",
@@ -4776,9 +4866,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": 25.53,
+   "cumulative_return_pct": 23.78,
    "peak_return_pct": 37.96,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-18）基准，截至 2026-12-01 累计 +25.5%，区间最高 +38.0%，区间内曾冲高至 +38.0%（2026-11-11）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-18）基准，截至 2026-12-02 累计 +23.8%，区间最高 +38.0%，区间内曾冲高至 +38.0%（2026-11-11）。"
   },
   {
    "code": "300829",
@@ -4806,9 +4896,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": 82.06,
+   "cumulative_return_pct": 80.15,
    "peak_return_pct": 90.84,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-17）基准，截至 2026-12-01 累计 +82.1%，区间最高 +90.8%，区间内曾冲高至 +90.8%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-17）基准，截至 2026-12-02 累计 +80.2%，区间最高 +90.8%，区间内曾冲高至 +90.8%（2026-12-01）。"
   },
   {
    "code": "300741",
@@ -4836,9 +4926,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -40.86,
+   "cumulative_return_pct": -34.66,
    "peak_return_pct": 10.62,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-17）基准，截至 2026-12-01 累计 -40.9%，区间最高 +10.6%，区间内曾冲高至 +10.6%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-17）基准，截至 2026-12-02 累计 -34.7%，区间最高 +10.6%，区间内曾冲高至 +10.6%（2026-09-23）。"
   },
   {
    "code": "002080",
@@ -4866,9 +4956,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -38.98,
+   "cumulative_return_pct": -37.86,
    "peak_return_pct": 12.86,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-17）基准，截至 2026-12-01 累计 -39.0%，区间最高 +12.9%，区间内曾冲高至 +12.9%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-17）基准，截至 2026-12-02 累计 -37.9%，区间最高 +12.9%，区间内曾冲高至 +12.9%（2026-09-21）。"
   },
   {
    "code": "688313",
@@ -4896,9 +4986,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -39.77,
+   "cumulative_return_pct": -37.83,
    "peak_return_pct": 10.52,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-01 累计 -39.8%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-02 累计 -37.8%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-09-21）。"
   },
   {
    "code": "601579",
@@ -4926,9 +5016,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -28.34,
+   "cumulative_return_pct": -26.33,
    "peak_return_pct": 47.69,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-01 累计 -28.3%，区间最高 +47.7%，区间内曾冲高至 +47.7%（2026-09-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-02 累计 -26.3%，区间最高 +47.7%，区间内曾冲高至 +47.7%（2026-09-28）。"
   },
   {
    "code": "600059",
@@ -4956,9 +5046,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -19.14,
+   "cumulative_return_pct": -18.42,
    "peak_return_pct": 29.68,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-01 累计 -19.1%，区间最高 +29.7%，区间内曾冲高至 +29.7%（2026-10-08）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-16）基准，截至 2026-12-02 累计 -18.4%，区间最高 +29.7%，区间内曾冲高至 +29.7%（2026-10-08）。"
   },
   {
    "code": "300037",
@@ -4986,9 +5076,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -31.47,
+   "cumulative_return_pct": -33.02,
    "peak_return_pct": 4.82,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-15）基准，截至 2026-12-01 累计 -31.5%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-09-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-15）基准，截至 2026-12-02 累计 -33.0%，区间最高 +4.8%，区间内曾冲高至 +4.8%（2026-09-15）。"
   },
   {
    "code": "002913",
@@ -5016,9 +5106,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -4.62,
+   "cumulative_return_pct": 0.9,
    "peak_return_pct": 29.95,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-09-15）基准，截至 2026-12-01 累计 -4.6%，区间最高 +30.0%，区间内曾冲高至 +30.0%（2026-09-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-15）基准，截至 2026-12-02 累计 +0.9%，区间最高 +30.0%，区间内曾冲高至 +30.0%（2026-09-30）。"
   },
   {
    "code": "002636",
@@ -5046,9 +5136,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -33.1,
+   "cumulative_return_pct": -31.11,
    "peak_return_pct": 9.54,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-15）基准，截至 2026-12-01 累计 -33.1%，区间最高 +9.5%，区间内曾冲高至 +9.5%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-15）基准，截至 2026-12-02 累计 -31.1%，区间最高 +9.5%，区间内曾冲高至 +9.5%（2026-09-23）。"
   },
   {
    "code": "601869",
@@ -5076,9 +5166,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -43.94,
+   "cumulative_return_pct": -38.33,
    "peak_return_pct": 5.26,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-01 累计 -43.9%，区间最高 +5.3%，区间内曾冲高至 +5.3%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-02 累计 -38.3%，区间最高 +5.3%，区间内曾冲高至 +5.3%（2026-09-22）。"
   },
   {
    "code": "600172",
@@ -5106,9 +5196,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -38.6,
+   "cumulative_return_pct": -35.81,
    "peak_return_pct": 5.44,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-01 累计 -38.6%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-09-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-02 累计 -35.8%，区间最高 +5.4%，区间内曾冲高至 +5.4%（2026-09-28）。"
   },
   {
    "code": "002046",
@@ -5136,9 +5226,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -43.82,
+   "cumulative_return_pct": -41.0,
    "peak_return_pct": 14.67,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-01 累计 -43.8%，区间最高 +14.7%，区间内曾冲高至 +14.7%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-14）基准，截至 2026-12-02 累计 -41.0%，区间最高 +14.7%，区间内曾冲高至 +14.7%（2026-09-23）。"
   },
   {
    "code": "688655",
@@ -5166,9 +5256,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -31.02,
+   "cumulative_return_pct": -28.31,
    "peak_return_pct": 34.36,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-01 累计 -31.0%，区间最高 +34.4%，区间内曾冲高至 +34.4%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-02 累计 -28.3%，区间最高 +34.4%，区间内曾冲高至 +34.4%（2026-09-23）。"
   },
   {
    "code": "603186",
@@ -5196,9 +5286,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -33.45,
+   "cumulative_return_pct": -30.67,
    "peak_return_pct": 15.92,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-01 累计 -33.5%，区间最高 +15.9%，区间内曾冲高至 +15.9%（2026-09-16）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-02 累计 -30.7%，区间最高 +15.9%，区间内曾冲高至 +15.9%（2026-09-16）。"
   },
   {
    "code": "601869",
@@ -5226,9 +5316,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -45.64,
+   "cumulative_return_pct": -40.2,
    "peak_return_pct": 2.07,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-01 累计 -45.6%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-11）基准，截至 2026-12-02 累计 -40.2%，区间最高 +2.1%，区间内曾冲高至 +2.1%（2026-09-22）。"
   },
   {
    "code": "688519",
@@ -5256,9 +5346,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -39.27,
+   "cumulative_return_pct": -31.78,
    "peak_return_pct": 15.96,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-01 累计 -39.3%，区间最高 +16.0%，区间内曾冲高至 +16.0%（2026-09-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-02 累计 -31.8%，区间最高 +16.0%，区间内曾冲高至 +16.0%（2026-09-15）。"
   },
   {
    "code": "603186",
@@ -5286,9 +5376,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -30.47,
+   "cumulative_return_pct": -27.57,
    "peak_return_pct": 21.11,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-01 累计 -30.5%，区间最高 +21.1%，区间内曾冲高至 +21.1%（2026-09-16）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-02 累计 -27.6%，区间最高 +21.1%，区间内曾冲高至 +21.1%（2026-09-16）。"
   },
   {
    "code": "301183",
@@ -5316,9 +5406,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -37.93,
+   "cumulative_return_pct": -36.65,
    "peak_return_pct": 35.94,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-01 累计 -37.9%，区间最高 +35.9%，区间内曾冲高至 +35.9%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-10）基准，截至 2026-12-02 累计 -36.6%，区间最高 +35.9%，区间内曾冲高至 +35.9%（2026-09-23）。"
   },
   {
    "code": "300577",
@@ -5346,9 +5436,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -9.08,
+   "cumulative_return_pct": -9.5,
    "peak_return_pct": 1.36,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-09）基准，截至 2026-12-01 累计 -9.1%，区间最高 +1.4%，区间内曾冲高至 +1.4%（2026-09-09）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-09-09）基准，截至 2026-12-02 累计 -9.5%，区间最高 +1.4%，区间内曾冲高至 +1.4%（2026-09-09）。"
   },
   {
    "code": "000798",
@@ -5376,9 +5466,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -34.1,
+   "cumulative_return_pct": -32.99,
    "peak_return_pct": 2.37,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-09）基准，截至 2026-12-01 累计 -34.1%，区间最高 +2.4%，区间内曾冲高至 +2.4%（2026-09-10）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-09）基准，截至 2026-12-02 累计 -33.0%，区间最高 +2.4%，区间内曾冲高至 +2.4%（2026-09-10）。"
   },
   {
    "code": "000737",
@@ -5406,9 +5496,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -41.11,
+   "cumulative_return_pct": -40.56,
    "peak_return_pct": 4.43,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-09）基准，截至 2026-12-01 累计 -41.1%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-09-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-09）基准，截至 2026-12-02 累计 -40.6%，区间最高 +4.4%，区间内曾冲高至 +4.4%（2026-09-09）。"
   },
   {
    "code": "688690",
@@ -5436,9 +5526,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -8.55,
+   "cumulative_return_pct": -4.93,
    "peak_return_pct": 21.4,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-08）基准，截至 2026-12-01 累计 -8.6%，区间最高 +21.4%，区间内曾冲高至 +21.4%（2026-09-23）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-09-08）基准，截至 2026-12-02 累计 -4.9%，区间最高 +21.4%，区间内曾冲高至 +21.4%（2026-09-23）。"
   },
   {
    "code": "688028",
@@ -5466,9 +5556,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -35.89,
+   "cumulative_return_pct": -32.0,
    "peak_return_pct": 20.07,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-08）基准，截至 2026-12-01 累计 -35.9%，区间最高 +20.1%，区间内曾冲高至 +20.1%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-08）基准，截至 2026-12-02 累计 -32.0%，区间最高 +20.1%，区间内曾冲高至 +20.1%（2026-09-23）。"
   },
   {
    "code": "601869",
@@ -5496,9 +5586,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -38.17,
+   "cumulative_return_pct": -31.98,
    "peak_return_pct": 16.1,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-08）基准，截至 2026-12-01 累计 -38.2%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-08）基准，截至 2026-12-02 累计 -32.0%，区间最高 +16.1%，区间内曾冲高至 +16.1%（2026-09-22）。"
   },
   {
    "code": "601086",
@@ -5526,9 +5616,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -22.05,
+   "cumulative_return_pct": -19.83,
    "peak_return_pct": 36.14,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-01 累计 -22.1%，区间最高 +36.1%，区间内曾冲高至 +36.1%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-02 累计 -19.8%，区间最高 +36.1%，区间内曾冲高至 +36.1%（2026-09-22）。"
   },
   {
    "code": "600540",
@@ -5556,9 +5646,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -39.43,
+   "cumulative_return_pct": -37.95,
    "peak_return_pct": 11.31,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-01 累计 -39.4%，区间最高 +11.3%，区间内曾冲高至 +11.3%（2026-09-10）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-02 累计 -37.9%，区间最高 +11.3%，区间内曾冲高至 +11.3%（2026-09-10）。"
   },
   {
    "code": "600371",
@@ -5586,9 +5676,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -16.06,
+   "cumulative_return_pct": -14.8,
    "peak_return_pct": 22.76,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-01 累计 -16.1%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-07）基准，截至 2026-12-02 累计 -14.8%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-24）。"
   },
   {
    "code": "688205",
@@ -5616,9 +5706,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -47.72,
+   "cumulative_return_pct": -46.17,
    "peak_return_pct": 25.84,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-04）基准，截至 2026-12-01 累计 -47.7%，区间最高 +25.8%，区间内曾冲高至 +25.8%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-04）基准，截至 2026-12-02 累计 -46.2%，区间最高 +25.8%，区间内曾冲高至 +25.8%（2026-09-21）。"
   },
   {
    "code": "603067",
@@ -5646,9 +5736,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -40.3,
+   "cumulative_return_pct": -38.89,
    "peak_return_pct": 22.81,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-04）基准，截至 2026-12-01 累计 -40.3%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-10-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-04）基准，截至 2026-12-02 累计 -38.9%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-10-13）。"
   },
   {
    "code": "002708",
@@ -5676,9 +5766,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 97.25,
+   "cumulative_return_pct": 92.08,
    "peak_return_pct": 102.82,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-04）基准，截至 2026-12-01 累计 +97.2%，区间最高 +102.8%，区间内曾冲高至 +102.8%（2026-12-01）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-04）基准，截至 2026-12-02 累计 +92.1%，区间最高 +102.8%，区间内曾冲高至 +102.8%（2026-12-01）。"
   },
   {
    "code": "301252",
@@ -5706,9 +5796,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 16.93,
+   "cumulative_return_pct": 19.6,
    "peak_return_pct": 27.47,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-09-03）基准，截至 2026-12-01 累计 +16.9%，区间最高 +27.5%，区间内曾冲高至 +27.5%（2026-11-30）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-09-03）基准，截至 2026-12-02 累计 +19.6%，区间最高 +27.5%，区间内曾冲高至 +27.5%（2026-11-30）。"
   },
   {
    "code": "300731",
@@ -5736,9 +5826,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -48.46,
+   "cumulative_return_pct": -46.67,
    "peak_return_pct": 15.37,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-03）基准，截至 2026-12-01 累计 -48.5%，区间最高 +15.4%，区间内曾冲高至 +15.4%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-03）基准，截至 2026-12-02 累计 -46.7%，区间最高 +15.4%，区间内曾冲高至 +15.4%（2026-09-18）。"
   },
   {
    "code": "300454",
@@ -5766,9 +5856,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -6.89,
+   "cumulative_return_pct": -0.05,
    "peak_return_pct": 16.24,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-09-03）基准，截至 2026-12-01 累计 -6.9%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-09-22）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-09-03）基准，截至 2026-12-02 累计 -0.1%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-09-22）。"
   },
   {
    "code": "300888",
@@ -5796,9 +5886,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -4.45,
+   "cumulative_return_pct": -4.11,
    "peak_return_pct": 7.41,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-09-02）基准，截至 2026-12-01 累计 -4.5%，区间最高 +7.4%，区间内曾冲高至 +7.4%（2026-10-09）。"
+   "post_entry_comment": "入池后小幅回落：入池日（2026-09-02）基准，截至 2026-12-02 累计 -4.1%，区间最高 +7.4%，区间内曾冲高至 +7.4%（2026-10-09）。"
   },
   {
    "code": "300408",
@@ -5826,9 +5916,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -26.02,
+   "cumulative_return_pct": -25.04,
    "peak_return_pct": 29.32,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-02）基准，截至 2026-12-01 累计 -26.0%，区间最高 +29.3%，区间内曾冲高至 +29.3%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-02）基准，截至 2026-12-02 累计 -25.0%，区间最高 +29.3%，区间内曾冲高至 +29.3%（2026-09-21）。"
   },
   {
    "code": "000636",
@@ -5856,9 +5946,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -31.32,
+   "cumulative_return_pct": -30.55,
    "peak_return_pct": 24.05,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-02）基准，截至 2026-12-01 累计 -31.3%，区间最高 +24.0%，区间内曾冲高至 +24.0%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-02）基准，截至 2026-12-02 累计 -30.6%，区间最高 +24.0%，区间内曾冲高至 +24.0%（2026-09-21）。"
   },
   {
    "code": "603466",
@@ -5886,9 +5976,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 36.26,
+   "cumulative_return_pct": 39.7,
    "peak_return_pct": 53.69,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-09-01）基准，截至 2026-12-01 累计 +36.3%，区间最高 +53.7%，区间内曾冲高至 +53.7%（2026-11-12）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-09-01）基准，截至 2026-12-02 累计 +39.7%，区间最高 +53.7%，区间内曾冲高至 +53.7%（2026-11-12）。"
   },
   {
    "code": "603268",
@@ -5916,9 +6006,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 3.55,
+   "cumulative_return_pct": 5.34,
    "peak_return_pct": 24.26,
-   "post_entry_comment": "入池后温和上行：入池日（2026-09-01）基准，截至 2026-12-01 累计 +3.6%，区间最高 +24.3%，区间内曾冲高至 +24.3%（2026-09-22）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-09-01）基准，截至 2026-12-02 累计 +5.3%，区间最高 +24.3%，区间内曾冲高至 +24.3%（2026-09-22）。"
   },
   {
    "code": "300857",
@@ -5946,9 +6036,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -43.41,
+   "cumulative_return_pct": -41.11,
    "peak_return_pct": 9.47,
-   "post_entry_comment": "入池后深度回调：入池日（2026-09-01）基准，截至 2026-12-01 累计 -43.4%，区间最高 +9.5%，区间内曾冲高至 +9.5%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-09-01）基准，截至 2026-12-02 累计 -41.1%，区间最高 +9.5%，区间内曾冲高至 +9.5%（2026-09-22）。"
   },
   {
    "code": "300602",
@@ -5976,9 +6066,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -33.33,
+   "cumulative_return_pct": -29.46,
    "peak_return_pct": 1.17,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-01 累计 -33.3%，区间最高 +1.2%，区间内曾冲高至 +1.2%（2026-09-03）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-02 累计 -29.5%，区间最高 +1.2%，区间内曾冲高至 +1.2%（2026-09-03）。"
   },
   {
    "code": "300364",
@@ -6006,9 +6096,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -12.57,
+   "cumulative_return_pct": -12.46,
    "peak_return_pct": 11.36,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-01 累计 -12.6%，区间最高 +11.4%，区间内曾冲高至 +11.4%（2026-11-11）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-02 累计 -12.5%，区间最高 +11.4%，区间内曾冲高至 +11.4%（2026-11-11）。"
   },
   {
    "code": "002886",
@@ -6036,9 +6126,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -36.74,
+   "cumulative_return_pct": -35.06,
    "peak_return_pct": 6.2,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-01 累计 -36.7%，区间最高 +6.2%，区间内曾冲高至 +6.2%（2026-09-02）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-31）基准，截至 2026-12-02 累计 -35.1%，区间最高 +6.2%，区间内曾冲高至 +6.2%（2026-09-02）。"
   },
   {
    "code": "688300",
@@ -6066,9 +6156,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -39.82,
+   "cumulative_return_pct": -37.79,
    "peak_return_pct": 6.84,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-01 累计 -39.8%，区间最高 +6.8%，区间内曾冲高至 +6.8%（2026-08-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-02 累计 -37.8%，区间最高 +6.8%，区间内曾冲高至 +6.8%（2026-08-28）。"
   },
   {
    "code": "600183",
@@ -6096,9 +6186,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -49.07,
+   "cumulative_return_pct": -46.55,
    "peak_return_pct": 8.14,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-01 累计 -49.1%，区间最高 +8.1%，区间内曾冲高至 +8.1%（2026-09-16）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-02 累计 -46.5%，区间最高 +8.1%，区间内曾冲高至 +8.1%（2026-09-16）。"
   },
   {
    "code": "002536",
@@ -6126,9 +6216,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -46.99,
+   "cumulative_return_pct": -44.48,
    "peak_return_pct": 19.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-01 累计 -47.0%，区间最高 +20.0%，区间内曾冲高至 +20.0%（2026-09-04）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-02 累计 -44.5%，区间最高 +20.0%，区间内曾冲高至 +20.0%（2026-09-04）。"
   },
   {
    "code": "688300",
@@ -6156,9 +6246,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -39.82,
+   "cumulative_return_pct": -37.79,
    "peak_return_pct": 6.84,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-01 累计 -39.8%，区间最高 +6.8%，区间内曾冲高至 +6.8%（2026-08-28）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-28）基准，截至 2026-12-02 累计 -37.8%，区间最高 +6.8%，区间内曾冲高至 +6.8%（2026-08-28）。"
   },
   {
    "code": "603198",
@@ -6186,9 +6276,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": 5.16,
+   "cumulative_return_pct": 9.55,
    "peak_return_pct": 20.76,
-   "post_entry_comment": "入池后温和上行：入池日（2026-08-28）基准，截至 2026-12-01 累计 +5.2%，区间最高 +20.8%，区间内曾冲高至 +20.8%（2026-11-02）。"
+   "post_entry_comment": "入池后稳步走强：入池日（2026-08-28）基准，截至 2026-12-02 累计 +9.6%，区间最高 +20.8%，区间内曾冲高至 +20.8%（2026-11-02）。"
   },
   {
    "code": "300866",
@@ -6216,9 +6306,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -10.67,
+   "cumulative_return_pct": -10.62,
    "peak_return_pct": 12.22,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-08-28）基准，截至 2026-12-01 累计 -10.7%，区间最高 +12.2%，区间内曾冲高至 +12.2%（2026-09-03）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-28）基准，截至 2026-12-02 累计 -10.6%，区间最高 +12.2%，区间内曾冲高至 +12.2%（2026-09-03）。"
   },
   {
    "code": "603268",
@@ -6246,9 +6336,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 1.6,
+   "cumulative_return_pct": 3.36,
    "peak_return_pct": 21.93,
-   "post_entry_comment": "入池后温和上行：入池日（2026-08-27）基准，截至 2026-12-01 累计 +1.6%，区间最高 +21.9%，区间内曾冲高至 +21.9%（2026-09-22）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-08-27）基准，截至 2026-12-02 累计 +3.4%，区间最高 +21.9%，区间内曾冲高至 +21.9%（2026-09-22）。"
   },
   {
    "code": "300990",
@@ -6276,9 +6366,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -9.13,
+   "cumulative_return_pct": -7.91,
    "peak_return_pct": 21.8,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-08-27）基准，截至 2026-12-01 累计 -9.1%，区间最高 +21.8%，区间内曾冲高至 +21.8%（2026-09-23）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-27）基准，截至 2026-12-02 累计 -7.9%，区间最高 +21.8%，区间内曾冲高至 +21.8%（2026-09-23）。"
   },
   {
    "code": "300857",
@@ -6306,9 +6396,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -44.44,
+   "cumulative_return_pct": -42.18,
    "peak_return_pct": 7.48,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-27）基准，截至 2026-12-01 累计 -44.4%，区间最高 +7.5%，区间内曾冲高至 +7.5%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-27）基准，截至 2026-12-02 累计 -42.2%，区间最高 +7.5%，区间内曾冲高至 +7.5%（2026-09-22）。"
   },
   {
    "code": "600309",
@@ -6336,9 +6426,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -4.97,
+   "cumulative_return_pct": -6.73,
    "peak_return_pct": 6.5,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-08-26）基准，截至 2026-12-01 累计 -5.0%，区间最高 +6.5%，区间内曾冲高至 +6.5%（2026-09-04）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-26）基准，截至 2026-12-02 累计 -6.7%，区间最高 +6.5%，区间内曾冲高至 +6.5%（2026-09-04）。"
   },
   {
    "code": "600183",
@@ -6366,9 +6456,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -42.94,
+   "cumulative_return_pct": -40.12,
    "peak_return_pct": 21.14,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-26）基准，截至 2026-12-01 累计 -42.9%，区间最高 +21.1%，区间内曾冲高至 +21.1%（2026-09-16）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-26）基准，截至 2026-12-02 累计 -40.1%，区间最高 +21.1%，区间内曾冲高至 +21.1%（2026-09-16）。"
   },
   {
    "code": "300903",
@@ -6396,9 +6486,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -12.71,
+   "cumulative_return_pct": -10.17,
    "peak_return_pct": 45.73,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-26）基准，截至 2026-12-01 累计 -12.7%，区间最高 +45.7%，区间内曾冲高至 +45.7%（2026-09-17）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-26）基准，截至 2026-12-02 累计 -10.2%，区间最高 +45.7%，区间内曾冲高至 +45.7%（2026-09-17）。"
   },
   {
    "code": "688807",
@@ -6426,9 +6516,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -48.82,
+   "cumulative_return_pct": -46.93,
    "peak_return_pct": 12.06,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-01 累计 -48.8%，区间最高 +12.1%，区间内曾冲高至 +12.1%（2026-09-21）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-02 累计 -46.9%，区间最高 +12.1%，区间内曾冲高至 +12.1%（2026-09-21）。"
   },
   {
    "code": "300857",
@@ -6456,9 +6546,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -39.49,
+   "cumulative_return_pct": -37.04,
    "peak_return_pct": 17.05,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-01 累计 -39.5%，区间最高 +17.0%，区间内曾冲高至 +17.0%（2026-09-22）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-02 累计 -37.0%，区间最高 +17.0%，区间内曾冲高至 +17.0%（2026-09-22）。"
   },
   {
    "code": "002536",
@@ -6486,9 +6576,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -45.17,
+   "cumulative_return_pct": -42.57,
    "peak_return_pct": 24.07,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-01 累计 -45.2%，区间最高 +24.1%，区间内曾冲高至 +24.1%（2026-09-04）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-25）基准，截至 2026-12-02 累计 -42.6%，区间最高 +24.1%，区间内曾冲高至 +24.1%（2026-09-04）。"
   },
   {
    "code": "300570",
@@ -6516,9 +6606,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -42.09,
+   "cumulative_return_pct": -40.68,
    "peak_return_pct": 19.76,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-01 累计 -42.1%，区间最高 +19.8%，区间内曾冲高至 +19.8%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-02 累计 -40.7%，区间最高 +19.8%，区间内曾冲高至 +19.8%（2026-09-18）。"
   },
   {
    "code": "002536",
@@ -6546,9 +6636,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -42.07,
+   "cumulative_return_pct": -39.32,
    "peak_return_pct": 31.09,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-01 累计 -42.1%，区间最高 +31.1%，区间内曾冲高至 +31.1%（2026-09-04）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-02 累计 -39.3%，区间最高 +31.1%，区间内曾冲高至 +31.1%（2026-09-04）。"
   },
   {
    "code": "002192",
@@ -6576,9 +6666,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -43.71,
+   "cumulative_return_pct": -42.64,
    "peak_return_pct": 3.79,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-01 累计 -43.7%，区间最高 +3.8%，区间内曾冲高至 +3.8%（2026-08-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-24）基准，截至 2026-12-02 累计 -42.6%，区间最高 +3.8%，区间内曾冲高至 +3.8%（2026-08-24）。"
   },
   {
    "code": "600988",
@@ -6606,9 +6696,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -23.41,
+   "cumulative_return_pct": -25.07,
    "peak_return_pct": 5.18,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -23.4%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-08-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-02 累计 -25.1%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-08-24）。"
   },
   {
    "code": "300570",
@@ -6636,9 +6726,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -45.21,
+   "cumulative_return_pct": -43.87,
    "peak_return_pct": 13.3,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -45.2%，区间最高 +13.3%，区间内曾冲高至 +13.3%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-02 累计 -43.9%，区间最高 +13.3%，区间内曾冲高至 +13.3%（2026-09-18）。"
   },
   {
    "code": "000975",
@@ -6666,9 +6756,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -18.02,
+   "cumulative_return_pct": -20.36,
    "peak_return_pct": 5.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -18.0%，区间最高 +5.9%，区间内曾冲高至 +5.9%（2026-08-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-02 累计 -20.4%，区间最高 +5.9%，区间内曾冲高至 +5.9%（2026-08-24）。"
   },
   {
    "code": "688498",
@@ -6696,9 +6786,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -48.79,
+   "cumulative_return_pct": -48.95,
    "peak_return_pct": 18.98,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -48.8%，区间最高 +19.0%，区间内曾冲高至 +19.0%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-02 累计 -49.0%，区间最高 +19.0%，区间内曾冲高至 +19.0%（2026-09-18）。"
   },
   {
    "code": "603186",
@@ -6726,9 +6816,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -12.07,
+   "cumulative_return_pct": -8.4,
    "peak_return_pct": 53.16,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -12.1%，区间最高 +53.2%，区间内曾冲高至 +53.2%（2026-09-16）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-21）基准，截至 2026-12-02 累计 -8.4%，区间最高 +53.2%，区间内曾冲高至 +53.2%（2026-09-16）。"
   },
   {
    "code": "300570",
@@ -6756,9 +6846,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -45.21,
+   "cumulative_return_pct": -43.87,
    "peak_return_pct": 13.3,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-01 累计 -45.2%，区间最高 +13.3%，区间内曾冲高至 +13.3%（2026-09-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-21）基准，截至 2026-12-02 累计 -43.9%，区间最高 +13.3%，区间内曾冲高至 +13.3%（2026-09-18）。"
   },
   {
    "code": "688356",
@@ -6786,9 +6876,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -29.25,
+   "cumulative_return_pct": -28.88,
    "peak_return_pct": 55.17,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-01 累计 -29.2%，区间最高 +55.2%，区间内曾冲高至 +55.2%（2026-08-26）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-02 累计 -28.9%，区间最高 +55.2%，区间内曾冲高至 +55.2%（2026-08-26）。"
   },
   {
    "code": "600353",
@@ -6816,9 +6906,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -47.82,
+   "cumulative_return_pct": -44.94,
    "peak_return_pct": 13.07,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-01 累计 -47.8%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-08-24）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-02 累计 -44.9%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-08-24）。"
   },
   {
    "code": "301183",
@@ -6846,9 +6936,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -35.17,
+   "cumulative_return_pct": -33.84,
    "peak_return_pct": 41.98,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-01 累计 -35.2%，区间最高 +42.0%，区间内曾冲高至 +42.0%（2026-09-23）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-20）基准，截至 2026-12-02 累计 -33.8%，区间最高 +42.0%，区间内曾冲高至 +42.0%（2026-09-23）。"
   },
   {
    "code": "601609",
@@ -6876,9 +6966,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -25.52,
+   "cumulative_return_pct": -23.43,
    "peak_return_pct": 17.32,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-01 累计 -25.5%，区间最高 +17.3%，区间内曾冲高至 +17.3%（2026-09-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-02 累计 -23.4%，区间最高 +17.3%，区间内曾冲高至 +17.3%（2026-09-09）。"
   },
   {
    "code": "300602",
@@ -6906,9 +6996,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -30.69,
+   "cumulative_return_pct": -26.67,
    "peak_return_pct": 5.18,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-01 累计 -30.7%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-09-03）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-02 累计 -26.7%，区间最高 +5.2%，区间内曾冲高至 +5.2%（2026-09-03）。"
   },
   {
    "code": "300394",
@@ -6936,9 +7026,9 @@
    "win_day4": true,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -47.41,
+   "cumulative_return_pct": -46.48,
    "peak_return_pct": 1.22,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-01 累计 -47.4%，区间最高 +1.2%，区间内曾冲高至 +1.2%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-18）基准，截至 2026-12-02 累计 -46.5%，区间最高 +1.2%，区间内曾冲高至 +1.2%（2026-08-18）。"
   },
   {
    "code": "601609",
@@ -6966,9 +7056,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -24.0,
+   "cumulative_return_pct": -21.86,
    "peak_return_pct": 19.73,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-01 累计 -24.0%，区间最高 +19.7%，区间内曾冲高至 +19.7%（2026-09-09）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-02 累计 -21.9%，区间最高 +19.7%，区间内曾冲高至 +19.7%（2026-09-09）。"
   },
   {
    "code": "300394",
@@ -6996,9 +7086,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -46.51,
+   "cumulative_return_pct": -45.57,
    "peak_return_pct": 2.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-01 累计 -46.5%，区间最高 +3.0%，区间内曾冲高至 +3.0%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-02 累计 -45.6%，区间最高 +3.0%，区间内曾冲高至 +3.0%（2026-08-18）。"
   },
   {
    "code": "000977",
@@ -7026,9 +7116,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -39.72,
+   "cumulative_return_pct": -37.44,
    "peak_return_pct": 10.54,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-01 累计 -39.7%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-09-03）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-17）基准，截至 2026-12-02 累计 -37.4%，区间最高 +10.5%，区间内曾冲高至 +10.5%（2026-09-03）。"
   },
   {
    "code": "688519",
@@ -7056,9 +7146,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -39.16,
+   "cumulative_return_pct": -31.65,
    "peak_return_pct": 16.18,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-14）基准，截至 2026-12-01 累计 -39.2%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-09-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-14）基准，截至 2026-12-02 累计 -31.7%，区间最高 +16.2%，区间内曾冲高至 +16.2%（2026-09-15）。"
   },
   {
    "code": "688485",
@@ -7086,9 +7176,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 15.09,
+   "cumulative_return_pct": 23.72,
    "peak_return_pct": 80.03,
-   "post_entry_comment": "入池后稳步走强：入池日（2026-08-14）基准，截至 2026-12-01 累计 +15.1%，区间最高 +80.0%，区间内曾冲高至 +80.0%（2026-09-23）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-08-14）基准，截至 2026-12-02 累计 +23.7%，区间最高 +80.0%，区间内曾冲高至 +80.0%（2026-09-23）。"
   },
   {
    "code": "000938",
@@ -7116,9 +7206,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -36.92,
+   "cumulative_return_pct": -33.24,
    "peak_return_pct": 4.33,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-14）基准，截至 2026-12-01 累计 -36.9%，区间最高 +4.3%，区间内曾冲高至 +4.3%（2026-08-14）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-14）基准，截至 2026-12-02 累计 -33.2%，区间最高 +4.3%，区间内曾冲高至 +4.3%（2026-08-14）。"
   },
   {
    "code": "300759",
@@ -7146,9 +7236,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -9.33,
+   "cumulative_return_pct": -9.79,
    "peak_return_pct": 11.84,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-08-12）基准，截至 2026-12-01 累计 -9.3%，区间最高 +11.8%，区间内曾冲高至 +11.8%（2026-08-20）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-12）基准，截至 2026-12-02 累计 -9.8%，区间最高 +11.8%，区间内曾冲高至 +11.8%（2026-08-20）。"
   },
   {
    "code": "002859",
@@ -7176,9 +7266,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -50.55,
+   "cumulative_return_pct": -49.26,
    "peak_return_pct": 2.33,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-12）基准，截至 2026-12-01 累计 -50.6%，区间最高 +2.3%，区间内曾冲高至 +2.3%（2026-08-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-12）基准，截至 2026-12-02 累计 -49.3%，区间最高 +2.3%，区间内曾冲高至 +2.3%（2026-08-13）。"
   },
   {
    "code": "000636",
@@ -7206,9 +7296,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -48.59,
+   "cumulative_return_pct": -48.02,
    "peak_return_pct": 1.52,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-12）基准，截至 2026-12-01 累计 -48.6%，区间最高 +1.5%，区间内曾冲高至 +1.5%（2026-08-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-12）基准，截至 2026-12-02 累计 -48.0%，区间最高 +1.5%，区间内曾冲高至 +1.5%（2026-08-13）。"
   },
   {
    "code": "688017",
@@ -7236,9 +7326,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -20.37,
+   "cumulative_return_pct": -18.98,
    "peak_return_pct": 5.58,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-11）基准，截至 2026-12-01 累计 -20.4%，区间最高 +5.6%，区间内曾冲高至 +5.6%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-11）基准，截至 2026-12-02 累计 -19.0%，区间最高 +5.6%，区间内曾冲高至 +5.6%（2026-08-18）。"
   },
   {
    "code": "300759",
@@ -7266,9 +7356,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -8.74,
+   "cumulative_return_pct": -9.2,
    "peak_return_pct": 12.57,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-08-11）基准，截至 2026-12-01 累计 -8.7%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-08-20）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-11）基准，截至 2026-12-02 累计 -9.2%，区间最高 +12.6%，区间内曾冲高至 +12.6%（2026-08-20）。"
   },
   {
    "code": "003032",
@@ -7296,9 +7386,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -19.34,
+   "cumulative_return_pct": -18.99,
    "peak_return_pct": 13.12,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-11）基准，截至 2026-12-01 累计 -19.3%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-08-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-11）基准，截至 2026-12-02 累计 -19.0%，区间最高 +13.1%，区间内曾冲高至 +13.1%（2026-08-19）。"
   },
   {
    "code": "688147",
@@ -7326,9 +7416,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -46.65,
+   "cumulative_return_pct": -40.26,
    "peak_return_pct": 27.17,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-01 累计 -46.7%，区间最高 +27.2%，区间内曾冲高至 +27.2%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-02 累计 -40.3%，区间最高 +27.2%，区间内曾冲高至 +27.2%（2026-08-18）。"
   },
   {
    "code": "300567",
@@ -7356,9 +7446,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -49.09,
+   "cumulative_return_pct": -45.47,
    "peak_return_pct": 3.22,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-01 累计 -49.1%，区间最高 +3.2%，区间内曾冲高至 +3.2%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-02 累计 -45.5%，区间最高 +3.2%，区间内曾冲高至 +3.2%（2026-08-18）。"
   },
   {
    "code": "002428",
@@ -7386,9 +7476,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -28.43,
+   "cumulative_return_pct": -26.35,
    "peak_return_pct": 10.16,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-01 累计 -28.4%，区间最高 +10.2%，区间内曾冲高至 +10.2%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-10）基准，截至 2026-12-02 累计 -26.4%，区间最高 +10.2%，区间内曾冲高至 +10.2%（2026-08-18）。"
   },
   {
    "code": "688630",
@@ -7416,9 +7506,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -29.79,
+   "cumulative_return_pct": -25.06,
    "peak_return_pct": 11.38,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-07）基准，截至 2026-12-01 累计 -29.8%，区间最高 +11.4%，区间内曾冲高至 +11.4%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-07）基准，截至 2026-12-02 累计 -25.1%，区间最高 +11.4%，区间内曾冲高至 +11.4%（2026-08-18）。"
   },
   {
    "code": "688519",
@@ -7446,9 +7536,9 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -37.86,
+   "cumulative_return_pct": -30.19,
    "peak_return_pct": 18.66,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-07）基准，截至 2026-12-01 累计 -37.9%，区间最高 +18.7%，区间内曾冲高至 +18.7%（2026-09-15）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-07）基准，截至 2026-12-02 累计 -30.2%，区间最高 +18.7%，区间内曾冲高至 +18.7%（2026-09-15）。"
   },
   {
    "code": "688485",
@@ -7476,9 +7566,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": 34.32,
+   "cumulative_return_pct": 44.38,
    "peak_return_pct": 110.1,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-08-07）基准，截至 2026-12-01 累计 +34.3%，区间最高 +110.1%，区间内曾冲高至 +110.1%（2026-09-23）。"
+   "post_entry_comment": "入池后强势上攻：入池日（2026-08-07）基准，截至 2026-12-02 累计 +44.4%，区间最高 +110.1%，区间内曾冲高至 +110.1%（2026-09-23）。"
   },
   {
    "code": "688200",
@@ -7506,9 +7596,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -38.0,
+   "cumulative_return_pct": -31.42,
    "peak_return_pct": 11.72,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-06）基准，截至 2026-12-01 累计 -38.0%，区间最高 +11.7%，区间内曾冲高至 +11.7%（2026-08-18）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-06）基准，截至 2026-12-02 累计 -31.4%，区间最高 +11.7%，区间内曾冲高至 +11.7%（2026-08-18）。"
   },
   {
    "code": "300489",
@@ -7536,9 +7626,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -12.99,
+   "cumulative_return_pct": -10.06,
    "peak_return_pct": 54.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-06）基准，截至 2026-12-01 累计 -13.0%，区间最高 +55.0%，区间内曾冲高至 +55.0%（2026-10-13）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-06）基准，截至 2026-12-02 累计 -10.1%，区间最高 +55.0%，区间内曾冲高至 +55.0%（2026-10-13）。"
   },
   {
    "code": "003032",
@@ -7566,9 +7656,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -13.52,
+   "cumulative_return_pct": -13.15,
    "peak_return_pct": 21.28,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-06）基准，截至 2026-12-01 累计 -13.5%，区间最高 +21.3%，区间内曾冲高至 +21.3%（2026-08-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-06）基准，截至 2026-12-02 累计 -13.2%，区间最高 +21.3%，区间内曾冲高至 +21.3%（2026-08-19）。"
   },
   {
    "code": "300454",
@@ -7596,9 +7686,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -1.66,
+   "cumulative_return_pct": 5.56,
    "peak_return_pct": 22.76,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-08-05）基准，截至 2026-12-01 累计 -1.7%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-22）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-08-05）基准，截至 2026-12-02 累计 +5.6%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-22）。"
   },
   {
    "code": "300454",
@@ -7626,9 +7716,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": true,
-   "cumulative_return_pct": -1.66,
+   "cumulative_return_pct": 5.56,
    "peak_return_pct": 22.76,
-   "post_entry_comment": "入池后小幅回落：入池日（2026-08-05）基准，截至 2026-12-01 累计 -1.7%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-22）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-08-05）基准，截至 2026-12-02 累计 +5.6%，区间最高 +22.8%，区间内曾冲高至 +22.8%（2026-09-22）。"
   },
   {
    "code": "300058",
@@ -7656,9 +7746,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -22.57,
+   "cumulative_return_pct": -20.72,
    "peak_return_pct": 7.95,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-05）基准，截至 2026-12-01 累计 -22.6%，区间最高 +7.9%，区间内曾冲高至 +7.9%（2026-08-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-05）基准，截至 2026-12-02 累计 -20.7%，区间最高 +7.9%，区间内曾冲高至 +7.9%（2026-08-13）。"
   },
   {
    "code": "003032",
@@ -7686,9 +7776,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -19.27,
+   "cumulative_return_pct": -18.93,
    "peak_return_pct": 13.21,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-05）基准，截至 2026-12-01 累计 -19.3%，区间最高 +13.2%，区间内曾冲高至 +13.2%（2026-08-19）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-05）基准，截至 2026-12-02 累计 -18.9%，区间最高 +13.2%，区间内曾冲高至 +13.2%（2026-08-19）。"
   },
   {
    "code": "600312",
@@ -7716,9 +7806,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": 7.86,
+   "cumulative_return_pct": 7.77,
    "peak_return_pct": 14.47,
-   "post_entry_comment": "入池后温和上行：入池日（2026-08-04）基准，截至 2026-12-01 累计 +7.9%，区间最高 +14.5%，区间内曾冲高至 +14.5%（2026-11-30）。"
+   "post_entry_comment": "入池后温和上行：入池日（2026-08-04）基准，截至 2026-12-02 累计 +7.8%，区间最高 +14.5%，区间内曾冲高至 +14.5%（2026-11-30）。"
   },
   {
    "code": "300058",
@@ -7746,9 +7836,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": false,
-   "cumulative_return_pct": -22.52,
+   "cumulative_return_pct": -20.67,
    "peak_return_pct": 8.02,
-   "post_entry_comment": "入池后深度回调：入池日（2026-08-04）基准，截至 2026-12-01 累计 -22.5%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-08-13）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-08-04）基准，截至 2026-12-02 累计 -20.7%，区间最高 +8.0%，区间内曾冲高至 +8.0%（2026-08-13）。"
   },
   {
    "code": "003032",
@@ -7776,51 +7866,51 @@
    "win_day4": false,
    "win_day6": true,
    "win_day21": true,
-   "cumulative_return_pct": -11.16,
+   "cumulative_return_pct": -10.79,
    "peak_return_pct": 24.58,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-08-04）基准，截至 2026-12-01 累计 -11.2%，区间最高 +24.6%，区间内曾冲高至 +24.6%（2026-08-19）。"
+   "post_entry_comment": "入池后明显回撤：入池日（2026-08-04）基准，截至 2026-12-02 累计 -10.8%，区间最高 +24.6%，区间内曾冲高至 +24.6%（2026-08-19）。"
   }
  ],
  "win_rates": {
   "day2": {
    "label": "入池第2交易日胜率",
-   "wins": 136,
-   "total": 256,
-   "pct": 53.1,
-   "pl_ratio": 1.2,
-   "avg_win_pct": 4.12,
-   "avg_loss_pct": 3.43,
-   "samples": 256
+   "wins": 137,
+   "total": 259,
+   "pct": 52.9,
+   "pl_ratio": 1.23,
+   "avg_win_pct": 4.19,
+   "avg_loss_pct": 3.42,
+   "samples": 259
   },
   "day4": {
    "label": "入池第4交易日胜率",
-   "wins": 113,
-   "total": 250,
-   "pct": 45.2,
-   "pl_ratio": 1.24,
-   "avg_win_pct": 7.62,
-   "avg_loss_pct": 6.17,
-   "samples": 250
+   "wins": 114,
+   "total": 253,
+   "pct": 45.1,
+   "pl_ratio": 1.25,
+   "avg_win_pct": 7.67,
+   "avg_loss_pct": 6.14,
+   "samples": 253
   },
   "day6": {
    "label": "入池第6交易日胜率",
-   "wins": 107,
-   "total": 244,
-   "pct": 43.9,
-   "pl_ratio": 0.93,
-   "avg_win_pct": 8.65,
-   "avg_loss_pct": 9.3,
-   "samples": 244
+   "wins": 108,
+   "total": 247,
+   "pct": 43.7,
+   "pl_ratio": 0.95,
+   "avg_win_pct": 8.68,
+   "avg_loss_pct": 9.18,
+   "samples": 247
   },
   "day21": {
    "label": "入池第21交易日胜率",
-   "wins": 63,
-   "total": 199,
-   "pct": 31.7,
+   "wins": 65,
+   "total": 202,
+   "pct": 32.2,
    "pl_ratio": 0.57,
-   "avg_win_pct": 10.99,
-   "avg_loss_pct": 19.13,
-   "samples": 199
+   "avg_win_pct": 10.91,
+   "avg_loss_pct": 19.04,
+   "samples": 202
   },
   "basis": "入池第2个交易日开盘价（day2_open）",
   "day_count": "交易日（入池日记为第1个，第2个=T+1；非自然日）",
