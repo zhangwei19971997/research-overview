@@ -1,0 +1,2732 @@
+{
+  "meta": {
+    "strategy": "MA6×MA18 金叉趋势精选",
+    "as_of": "2026-12-04",
+    "pool_date": "2026-12-04",
+    "generated_at": "2026-12-08 17:01:43",
+    "pool_size": 219,
+    "selected_size": 84,
+    "params": {
+      "short_ma": 6,
+      "long_ma": 18,
+      "cross_window": 5,
+      "ma18_up_days": 1
+    },
+    "price_basis": "前复权(fqt=1)、日K、锁定 2026-12-04 收盘",
+    "data_source": "东方财富 push2his → 新浪日K 兜底",
+    "pool_files": [
+      {
+        "file": "C:/Users/Administrator/WorkBuddy/automation-2026-07-29-15-52-22/output/调研基地_2026-12-04_分析_A股清单.csv",
+        "date": "2026-12-04"
+      }
+    ],
+    "funnel": {
+      "ma6_above_ma18,golden_cross_5d": 8,
+      "golden_cross_5d": 31,
+      "ma18_up": 42,
+      "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d": 22,
+      "ma18_up,close_above_ma18": 21,
+      "close_above_ma18": 3,
+      "ma18_up,ma6_above_ma18,golden_cross_5d": 4,
+      "insufficient_history(0<24)": 1,
+      "ma6_above_ma18,close_above_ma18,golden_cross_5d": 1,
+      "ma18_up,golden_cross_5d": 1,
+      "close_above_ma18,golden_cross_5d": 1
+    }
+  },
+  "stocks": [
+    {
+      "code": "301717.SZ",
+      "name": "超纯应材",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 303.2,
+      "ma6": 288.083,
+      "ma18": 278.565,
+      "ma18_prev": 277.415,
+      "ma18_delta": 1.15,
+      "bias6": 5.25,
+      "bias18": 8.84,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688835.SH",
+      "name": "高凯技术",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 294.99,
+      "ma6": 284.607,
+      "ma18": 271.621,
+      "ma18_prev": 270.677,
+      "ma18_delta": 0.9439,
+      "bias6": 3.65,
+      "bias18": 8.6,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002855.SZ",
+      "name": "捷荣技术",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 11.92,
+      "ma6": 10.757,
+      "ma18": 10.362,
+      "ma18_prev": 10.303,
+      "ma18_delta": 0.0583,
+      "bias6": 10.81,
+      "bias18": 15.04,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "603198.SH",
+      "name": "迎驾贡酒",
+      "theme": "白酒与大众品修复",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 46.1,
+      "ma6": 43.625,
+      "ma18": 43.232,
+      "ma18_prev": 43.179,
+      "ma18_delta": 0.0528,
+      "bias6": 5.67,
+      "bias18": 6.63,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "920640.BJ",
+      "name": "富士达",
+      "theme": "量子计算与精密仪器",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 25.57,
+      "ma6": 22.717,
+      "ma18": 21.678,
+      "ma18_prev": 21.635,
+      "ma18_delta": 0.0428,
+      "bias6": 12.56,
+      "bias18": 17.95,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603919.SH",
+      "name": "金徽酒",
+      "theme": "白酒与大众品修复",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 17.2,
+      "ma6": 15.672,
+      "ma18": 15.661,
+      "ma18_prev": 15.642,
+      "ma18_delta": 0.0189,
+      "bias6": 9.75,
+      "bias18": 9.83,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300130.SZ",
+      "name": "新国都",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 17.84,
+      "ma6": 16.622,
+      "ma18": 16.162,
+      "ma18_prev": 16.148,
+      "ma18_delta": 0.0133,
+      "bias6": 7.33,
+      "bias18": 10.38,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "603369.SH",
+      "name": "今世缘",
+      "theme": "白酒与大众品修复",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 34.47,
+      "ma6": 33.03,
+      "ma18": 32.814,
+      "ma18_prev": 32.804,
+      "ma18_delta": 0.0094,
+      "bias6": 4.36,
+      "bias18": 5.05,
+      "cross_date": "2026-12-04",
+      "cross_days_ago": 0,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688826.SH",
+      "name": "频准激光",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 648.0,
+      "ma6": 580.108,
+      "ma18": 548.246,
+      "ma18_prev": 543.857,
+      "ma18_delta": 4.3889,
+      "bias6": 11.7,
+      "bias18": 18.2,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688617.SH",
+      "name": "惠泰医疗",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 292.56,
+      "ma6": 287.477,
+      "ma18": 285.254,
+      "ma18_prev": 284.477,
+      "ma18_delta": 0.7772,
+      "bias6": 1.77,
+      "bias18": 2.56,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "688041.SH",
+      "name": "海光信息",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 199.2,
+      "ma6": 198.115,
+      "ma18": 185.524,
+      "ma18_prev": 185.013,
+      "ma18_delta": 0.5111,
+      "bias6": 0.55,
+      "bias18": 7.37,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688262.SH",
+      "name": "国芯科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 32.05,
+      "ma6": 26.188,
+      "ma18": 22.958,
+      "ma18_prev": 22.456,
+      "ma18_delta": 0.5028,
+      "bias6": 22.38,
+      "bias18": 39.6,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688147.SH",
+      "name": "微导纳米",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 68.51,
+      "ma6": 62.9,
+      "ma18": 56.472,
+      "ma18_prev": 55.987,
+      "ma18_delta": 0.4844,
+      "bias6": 8.92,
+      "bias18": 21.32,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "000062.SZ",
+      "name": "深圳华强",
+      "theme": "其他",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 26.67,
+      "ma6": 22.78,
+      "ma18": 20.413,
+      "ma18_prev": 20.026,
+      "ma18_delta": 0.3872,
+      "bias6": 17.08,
+      "bias18": 30.65,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688828.SH",
+      "name": "国仪公司-U",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 75.51,
+      "ma6": 69.49,
+      "ma18": 64.781,
+      "ma18_prev": 64.408,
+      "ma18_delta": 0.3733,
+      "bias6": 8.66,
+      "bias18": 16.56,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300520.SZ",
+      "name": "科大国创",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 26.59,
+      "ma6": 22.26,
+      "ma18": 20.123,
+      "ma18_prev": 19.849,
+      "ma18_delta": 0.2733,
+      "bias6": 19.45,
+      "bias18": 32.14,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688337.SH",
+      "name": "普源精电",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 39.15,
+      "ma6": 35.233,
+      "ma18": 32.557,
+      "ma18_prev": 32.288,
+      "ma18_delta": 0.2689,
+      "bias6": 11.12,
+      "bias18": 20.25,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688709.SH",
+      "name": "成都华微",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 25.24,
+      "ma6": 21.192,
+      "ma18": 19.668,
+      "ma18_prev": 19.417,
+      "ma18_delta": 0.2511,
+      "bias6": 19.1,
+      "bias18": 28.33,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688652.SH",
+      "name": "京仪装备",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 109.32,
+      "ma6": 108.34,
+      "ma18": 100.165,
+      "ma18_prev": 99.948,
+      "ma18_delta": 0.2172,
+      "bias6": 0.9,
+      "bias18": 9.14,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300820.SZ",
+      "name": "英杰电气",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 54.88,
+      "ma6": 53.598,
+      "ma18": 49.549,
+      "ma18_prev": 49.354,
+      "ma18_delta": 0.195,
+      "bias6": 2.39,
+      "bias18": 10.76,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002268.SZ",
+      "name": "电科网安",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 16.91,
+      "ma6": 14.225,
+      "ma18": 13.055,
+      "ma18_prev": 12.881,
+      "ma18_delta": 0.1744,
+      "bias6": 18.88,
+      "bias18": 29.53,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "301611.SZ",
+      "name": "珂玛科技",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 69.52,
+      "ma6": 68.94,
+      "ma18": 64.802,
+      "ma18_prev": 64.659,
+      "ma18_delta": 0.1433,
+      "bias6": 0.84,
+      "bias18": 7.28,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688122.SH",
+      "name": "西部超导",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 45.85,
+      "ma6": 42.723,
+      "ma18": 41.176,
+      "ma18_prev": 41.075,
+      "ma18_delta": 0.1006,
+      "bias6": 7.32,
+      "bias18": 11.35,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002049.SZ",
+      "name": "紫光国微",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 53.65,
+      "ma6": 51.785,
+      "ma18": 50.106,
+      "ma18_prev": 50.006,
+      "ma18_delta": 0.1,
+      "bias6": 3.6,
+      "bias18": 7.07,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "600198.SH",
+      "name": "大唐电信",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 8.01,
+      "ma6": 6.682,
+      "ma18": 6.233,
+      "ma18_prev": 6.147,
+      "ma18_delta": 0.0867,
+      "bias6": 19.88,
+      "bias18": 28.5,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603019.SH",
+      "name": "中科曙光",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 80.1,
+      "ma6": 79.898,
+      "ma18": 77.959,
+      "ma18_prev": 77.876,
+      "ma18_delta": 0.0833,
+      "bias6": 0.25,
+      "bias18": 2.75,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "001221.SZ",
+      "name": "悍高集团",
+      "theme": "白酒与大众品修复",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 35.08,
+      "ma6": 34.138,
+      "ma18": 33.372,
+      "ma18_prev": 33.302,
+      "ma18_delta": 0.0694,
+      "bias6": 2.76,
+      "bias18": 5.12,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "000997.SZ",
+      "name": "新大陆",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 17.68,
+      "ma6": 16.698,
+      "ma18": 16.187,
+      "ma18_prev": 16.137,
+      "ma18_delta": 0.0494,
+      "bias6": 5.88,
+      "bias18": 9.23,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "002439.SZ",
+      "name": "启明星辰",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 15.09,
+      "ma6": 14.073,
+      "ma18": 13.357,
+      "ma18_prev": 13.314,
+      "ma18_delta": 0.0433,
+      "bias6": 7.22,
+      "bias18": 12.97,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "600536.SH",
+      "name": "中国软件",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 30.39,
+      "ma6": 29.427,
+      "ma18": 28.499,
+      "ma18_prev": 28.474,
+      "ma18_delta": 0.0244,
+      "bias6": 3.27,
+      "bias18": 6.64,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "002212.SZ",
+      "name": "天融信",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 6.37,
+      "ma6": 5.998,
+      "ma18": 5.579,
+      "ma18_prev": 5.56,
+      "ma18_delta": 0.0189,
+      "bias6": 6.2,
+      "bias18": 14.18,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603025.SH",
+      "name": "大豪科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 12.45,
+      "ma6": 12.1,
+      "ma18": 11.8,
+      "ma18_prev": 11.791,
+      "ma18_delta": 0.0094,
+      "bias6": 2.89,
+      "bias18": 5.51,
+      "cross_date": "2026-12-03",
+      "cross_days_ago": 1,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688027.SH",
+      "name": "国盾量子",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 435.5,
+      "ma6": 354.368,
+      "ma18": 311.847,
+      "ma18_prev": 304.543,
+      "ma18_delta": 7.3044,
+      "bias6": 22.89,
+      "bias18": 39.65,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688200.SH",
+      "name": "华峰测控",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 259.0,
+      "ma6": 253.472,
+      "ma18": 224.259,
+      "ma18_prev": 222.204,
+      "ma18_delta": 2.0556,
+      "bias6": 2.18,
+      "bias18": 15.49,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "301392.SZ",
+      "name": "汇成真空",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 140.85,
+      "ma6": 134.155,
+      "ma18": 122.53,
+      "ma18_prev": 121.323,
+      "ma18_delta": 1.2072,
+      "bias6": 4.99,
+      "bias18": 14.95,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300454.SZ",
+      "name": "深信服",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 132.99,
+      "ma6": 127.638,
+      "ma18": 115.801,
+      "ma18_prev": 115.112,
+      "ma18_delta": 0.6894,
+      "bias6": 4.19,
+      "bias18": 14.84,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002222.SZ",
+      "name": "福晶科技",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 57.55,
+      "ma6": 54.645,
+      "ma18": 50.281,
+      "ma18_prev": 49.743,
+      "ma18_delta": 0.5383,
+      "bias6": 5.32,
+      "bias18": 14.46,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300475.SZ",
+      "name": "香农芯创",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 101.4,
+      "ma6": 95.588,
+      "ma18": 87.31,
+      "ma18_prev": 86.809,
+      "ma18_delta": 0.5011,
+      "bias6": 6.08,
+      "bias18": 16.14,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "603009.SH",
+      "name": "北特科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 58.88,
+      "ma6": 53.532,
+      "ma18": 48.916,
+      "ma18_prev": 48.537,
+      "ma18_delta": 0.3783,
+      "bias6": 9.99,
+      "bias18": 20.37,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300567.SZ",
+      "name": "精测电子",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 122.25,
+      "ma6": 119.948,
+      "ma18": 106.861,
+      "ma18_prev": 106.558,
+      "ma18_delta": 0.3028,
+      "bias6": 1.92,
+      "bias18": 14.4,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603232.SH",
+      "name": "格尔软件",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 19.37,
+      "ma6": 15.75,
+      "ma18": 13.672,
+      "ma18_prev": 13.384,
+      "ma18_delta": 0.2878,
+      "bias6": 22.98,
+      "bias18": 41.67,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688313.SH",
+      "name": "仕佳光子",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 94.98,
+      "ma6": 96.73,
+      "ma18": 88.114,
+      "ma18_prev": 87.853,
+      "ma18_delta": 0.2617,
+      "bias6": -1.81,
+      "bias18": 7.79,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "003029.SZ",
+      "name": "吉大正元",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 21.88,
+      "ma6": 18.512,
+      "ma18": 16.47,
+      "ma18_prev": 16.216,
+      "ma18_delta": 0.2539,
+      "bias6": 18.2,
+      "bias18": 32.85,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300579.SZ",
+      "name": "数字认证",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 26.71,
+      "ma6": 24.905,
+      "ma18": 21.777,
+      "ma18_prev": 21.544,
+      "ma18_delta": 0.2333,
+      "bias6": 7.25,
+      "bias18": 22.65,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "920186.BJ",
+      "name": "中科仪",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 59.01,
+      "ma6": 59.783,
+      "ma18": 54.876,
+      "ma18_prev": 54.708,
+      "ma18_delta": 0.1683,
+      "bias6": -1.29,
+      "bias18": 7.53,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300984.SZ",
+      "name": "金沃股份",
+      "theme": "人形机器人与特斯拉股东大会",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 37.41,
+      "ma6": 34.81,
+      "ma18": 29.646,
+      "ma18_prev": 29.507,
+      "ma18_delta": 0.1389,
+      "bias6": 7.47,
+      "bias18": 26.19,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "000066.SZ",
+      "name": "中国长城",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 14.17,
+      "ma6": 12.657,
+      "ma18": 11.769,
+      "ma18_prev": 11.631,
+      "ma18_delta": 0.1378,
+      "bias6": 11.96,
+      "bias18": 20.4,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002298.SZ",
+      "name": "中电鑫龙",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 8.69,
+      "ma6": 8.168,
+      "ma18": 7.572,
+      "ma18_prev": 7.547,
+      "ma18_delta": 0.025,
+      "bias6": 6.39,
+      "bias18": 14.76,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300017.SZ",
+      "name": "网宿科技",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 16.81,
+      "ma6": 16.648,
+      "ma18": 15.261,
+      "ma18_prev": 15.239,
+      "ma18_delta": 0.0217,
+      "bias6": 0.97,
+      "bias18": 10.15,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "600601.SH",
+      "name": "方正科技",
+      "theme": "先进封装与光互联",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 9.34,
+      "ma6": 9.343,
+      "ma18": 8.694,
+      "ma18_prev": 8.68,
+      "ma18_delta": 0.0144,
+      "bias6": -0.04,
+      "bias18": 7.42,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300656.SZ",
+      "name": "民德电子",
+      "theme": "并购重组与资本运作",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 22.36,
+      "ma6": 22.735,
+      "ma18": 21.482,
+      "ma18_prev": 21.469,
+      "ma18_delta": 0.0133,
+      "bias6": -1.65,
+      "bias18": 4.09,
+      "cross_date": "2026-12-02",
+      "cross_days_ago": 2,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "688498.SH",
+      "name": "源杰科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 792.0,
+      "ma6": 792.527,
+      "ma18": 687.768,
+      "ma18_prev": 679.641,
+      "ma18_delta": 8.1272,
+      "bias6": -0.07,
+      "bias18": 15.16,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688809.SH",
+      "name": "强一股份",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 298.09,
+      "ma6": 295.797,
+      "ma18": 264.542,
+      "ma18_prev": 261.812,
+      "ma18_delta": 2.73,
+      "bias6": 0.78,
+      "bias18": 12.68,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688519.SH",
+      "name": "联动科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 195.49,
+      "ma6": 192.043,
+      "ma18": 164.502,
+      "ma18_prev": 162.829,
+      "ma18_delta": 1.6733,
+      "bias6": 1.79,
+      "bias18": 18.84,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688361.SH",
+      "name": "中科飞测",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 287.0,
+      "ma6": 283.018,
+      "ma18": 255.309,
+      "ma18_prev": 253.746,
+      "ma18_delta": 1.5628,
+      "bias6": 1.41,
+      "bias18": 12.41,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300570.SZ",
+      "name": "太辰光",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 134.42,
+      "ma6": 122.513,
+      "ma18": 110.471,
+      "ma18_prev": 108.936,
+      "ma18_delta": 1.535,
+      "bias6": 9.72,
+      "bias18": 21.68,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300666.SZ",
+      "name": "江丰电子",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 226.99,
+      "ma6": 226.375,
+      "ma18": 207.539,
+      "ma18_prev": 206.026,
+      "ma18_delta": 1.5128,
+      "bias6": 0.27,
+      "bias18": 9.37,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688489.SH",
+      "name": "三未信安",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 49.61,
+      "ma6": 34.438,
+      "ma18": 25.784,
+      "ma18_prev": 24.363,
+      "ma18_delta": 1.4206,
+      "bias6": 44.05,
+      "bias18": 92.41,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "301209.SZ",
+      "name": "联合化学",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 60.21,
+      "ma6": 53.735,
+      "ma18": 49.466,
+      "ma18_prev": 48.377,
+      "ma18_delta": 1.0894,
+      "bias6": 12.05,
+      "bias18": 21.72,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002261.SZ",
+      "name": "拓维信息",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 32.36,
+      "ma6": 28.38,
+      "ma18": 23.761,
+      "ma18_prev": 23.178,
+      "ma18_delta": 0.5828,
+      "bias6": 14.02,
+      "bias18": 36.19,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688047.SH",
+      "name": "龙芯中科",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 100.3,
+      "ma6": 97.747,
+      "ma18": 94.548,
+      "ma18_prev": 94.187,
+      "ma18_delta": 0.3611,
+      "bias6": 2.61,
+      "bias18": 6.08,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "600584.SH",
+      "name": "长电科技",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 58.5,
+      "ma6": 58.61,
+      "ma18": 53.936,
+      "ma18_prev": 53.618,
+      "ma18_delta": 0.3178,
+      "bias6": -0.19,
+      "bias18": 8.46,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688596.SH",
+      "name": "正帆科技",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 58.44,
+      "ma6": 59.048,
+      "ma18": 53.027,
+      "ma18_prev": 52.823,
+      "ma18_delta": 0.2039,
+      "bias6": -1.03,
+      "bias18": 10.21,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688808.SH",
+      "name": "联讯仪器",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 754.11,
+      "ma6": 782.587,
+      "ma18": 700.337,
+      "ma18_prev": 700.149,
+      "ma18_delta": 0.1878,
+      "bias6": -3.64,
+      "bias18": 7.68,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "920438.BJ",
+      "name": "戈碧迦",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 54.02,
+      "ma6": 57.185,
+      "ma18": 51.233,
+      "ma18_prev": 51.071,
+      "ma18_delta": 0.1617,
+      "bias6": -5.53,
+      "bias18": 5.44,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300369.SZ",
+      "name": "绿盟科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 13.14,
+      "ma6": 12.417,
+      "ma18": 10.174,
+      "ma18_prev": 10.054,
+      "ma18_delta": 0.1206,
+      "bias6": 5.83,
+      "bias18": 29.15,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688603.SH",
+      "name": "天承科技",
+      "theme": "先进封装与光互联",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 72.2,
+      "ma6": 77.683,
+      "ma18": 67.497,
+      "ma18_prev": 67.382,
+      "ma18_delta": 0.1156,
+      "bias6": -7.06,
+      "bias18": 6.97,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002179.SZ",
+      "name": "中航光电",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 36.2,
+      "ma6": 35.747,
+      "ma18": 34.375,
+      "ma18_prev": 34.263,
+      "ma18_delta": 0.1122,
+      "bias6": 1.27,
+      "bias18": 5.31,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603883.SH",
+      "name": "老百姓",
+      "theme": "医药与创新药出海",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 14.9,
+      "ma6": 14.71,
+      "ma18": 14.615,
+      "ma18_prev": 14.576,
+      "ma18_delta": 0.0394,
+      "bias6": 1.29,
+      "bias18": 1.95,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002043.SZ",
+      "name": "兔宝宝",
+      "theme": "白酒与大众品修复",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 12.95,
+      "ma6": 12.917,
+      "ma18": 12.698,
+      "ma18_prev": 12.685,
+      "ma18_delta": 0.0128,
+      "bias6": 0.26,
+      "bias18": 1.99,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "920087.BJ",
+      "name": "秋乐种业",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 14.23,
+      "ma6": 13.885,
+      "ma18": 13.068,
+      "ma18_prev": 13.055,
+      "ma18_delta": 0.0128,
+      "bias6": 2.48,
+      "bias18": 8.89,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "002980.SZ",
+      "name": "华盛昌",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 69.15,
+      "ma6": 72.275,
+      "ma18": 66.293,
+      "ma18_prev": 66.281,
+      "ma18_delta": 0.0122,
+      "bias6": -4.32,
+      "bias18": 4.31,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "600371.SH",
+      "name": "万向德农",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 13.31,
+      "ma6": 12.39,
+      "ma18": 11.656,
+      "ma18_prev": 11.651,
+      "ma18_delta": 0.0056,
+      "bias6": 7.43,
+      "bias18": 14.19,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300943.SZ",
+      "name": "春晖智控",
+      "theme": "先进封装与光互联",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 25.0,
+      "ma6": 27.24,
+      "ma18": 23.397,
+      "ma18_prev": 23.394,
+      "ma18_delta": 0.0028,
+      "bias6": -8.22,
+      "bias18": 6.85,
+      "cross_date": "2026-12-01",
+      "cross_days_ago": 3,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688630.SH",
+      "name": "芯碁微装",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 296.0,
+      "ma6": 296.715,
+      "ma18": 244.823,
+      "ma18_prev": 241.054,
+      "ma18_delta": 3.7694,
+      "bias6": -0.24,
+      "bias18": 20.9,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300604.SZ",
+      "name": "长川科技",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 225.63,
+      "ma6": 228.432,
+      "ma18": 197.293,
+      "ma18_prev": 194.809,
+      "ma18_delta": 2.4844,
+      "bias6": -1.23,
+      "bias18": 14.36,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "688195.SH",
+      "name": "腾景科技",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 115.66,
+      "ma6": 120.368,
+      "ma18": 101.021,
+      "ma18_prev": 99.982,
+      "ma18_delta": 1.0389,
+      "bias6": -3.91,
+      "bias18": 14.49,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "300620.SZ",
+      "name": "光库科技",
+      "theme": "国产算力与昇腾产业链",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 194.75,
+      "ma6": 206.647,
+      "ma18": 185.561,
+      "ma18_prev": 185.103,
+      "ma18_delta": 0.4583,
+      "bias6": -5.76,
+      "bias18": 4.95,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "002708.SZ",
+      "name": "光洋股份",
+      "theme": "人形机器人与特斯拉股东大会",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 27.06,
+      "ma6": 27.775,
+      "ma18": 24.484,
+      "ma18_prev": 24.324,
+      "ma18_delta": 0.1606,
+      "bias6": -2.57,
+      "bias18": 10.52,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "301589.SZ",
+      "name": "智立方",
+      "theme": "半导体设备与光刻国产替代",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 160.12,
+      "ma6": 161.81,
+      "ma18": 155.761,
+      "ma18_prev": 155.639,
+      "ma18_delta": 0.1222,
+      "bias6": -1.04,
+      "bias18": 2.8,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    },
+    {
+      "code": "603203.SH",
+      "name": "快克智能",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 34.59,
+      "ma6": 35.153,
+      "ma18": 32.198,
+      "ma18_prev": 32.092,
+      "ma18_delta": 0.1067,
+      "bias6": -1.6,
+      "bias18": 7.43,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "301200.SZ",
+      "name": "大族数控",
+      "theme": "先进封装与光互联",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 142.3,
+      "ma6": 149.325,
+      "ma18": 137.11,
+      "ma18_prev": 137.009,
+      "ma18_delta": 0.1011,
+      "bias6": -4.7,
+      "bias18": 3.79,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300531.SZ",
+      "name": "优博讯",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 15.65,
+      "ma6": 15.807,
+      "ma18": 14.451,
+      "ma18_prev": 14.407,
+      "ma18_delta": 0.0439,
+      "bias6": -0.99,
+      "bias18": 8.3,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "sina"
+    },
+    {
+      "code": "300094.SZ",
+      "name": "国联水产",
+      "theme": "后量子密码与AI安全",
+      "source_date": "2026-12-04",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-04",
+      "close": 3.02,
+      "ma6": 2.972,
+      "ma18": 2.886,
+      "ma18_prev": 2.88,
+      "ma18_delta": 0.0061,
+      "bias6": 1.63,
+      "bias18": 4.64,
+      "cross_date": "2026-11-30",
+      "cross_days_ago": 4,
+      "bars_used": 58,
+      "data_source": "cache"
+    }
+  ],
+  "rejected": [
+    {
+      "code": "000333.SZ",
+      "name": "美的集团",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000521.SZ",
+      "name": "长虹美菱",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000596.SZ",
+      "name": "古井贡酒",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000603.SZ",
+      "name": "盛达资源",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "000628.SZ",
+      "name": "高新发展",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000672.SZ",
+      "name": "上峰材料",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000729.SZ",
+      "name": "燕京啤酒",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "001233.SZ",
+      "name": "海安集团",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002008.SZ",
+      "name": "大族激光",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002026.SZ",
+      "name": "山东威达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002028.SZ",
+      "name": "思源电气",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002032.SZ",
+      "name": "苏泊尔",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002050.SZ",
+      "name": "三花智控",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "002086.SZ",
+      "name": "东方海洋",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002156.SZ",
+      "name": "通富微电",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002226.SZ",
+      "name": "江南化工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002254.SZ",
+      "name": "泰和新材",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002271.SZ",
+      "name": "东方雨虹",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002368.SZ",
+      "name": "太极股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002371.SZ",
+      "name": "北方华创",
+      "reason": "close_above_ma18"
+    },
+    {
+      "code": "002472.SZ",
+      "name": "双环传动",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002642.SZ",
+      "name": "荣联科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002727.SZ",
+      "name": "一心堂",
+      "reason": "close_above_ma18"
+    },
+    {
+      "code": "002747.SZ",
+      "name": "埃斯顿",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "002835.SZ",
+      "name": "小熊电器",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002889.SZ",
+      "name": "东方嘉盛",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002956.SZ",
+      "name": "西麦食品",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002957.SZ",
+      "name": "科瑞技术",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "002975.SZ",
+      "name": "博杰股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "003033.SZ",
+      "name": "征和工业",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300014.SZ",
+      "name": "亿纬锂能",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300088.SZ",
+      "name": "长信科技",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "300133.SZ",
+      "name": "华策影视",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300189.SZ",
+      "name": "神农种业",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300274.SZ",
+      "name": "阳光电源",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "300308.SZ",
+      "name": "中际旭创",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "300366.SZ",
+      "name": "创意信息",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300394.SZ",
+      "name": "天孚通信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300438.SZ",
+      "name": "鹏辉能源",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300502.SZ",
+      "name": "新易盛",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300731.SZ",
+      "name": "科创新源",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300737.SZ",
+      "name": "科顺股份",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "300750.SZ",
+      "name": "宁德时代",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300751.SZ",
+      "name": "迈为股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300757.SZ",
+      "name": "罗博特科",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300760.SZ",
+      "name": "迈瑞医疗",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300773.SZ",
+      "name": "拉卡拉",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "300776.SZ",
+      "name": "帝尔激光",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "300827.SZ",
+      "name": "上能电气",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300832.SZ",
+      "name": "新产业",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301000.SZ",
+      "name": "肇民科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301021.SZ",
+      "name": "英诺激光",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "301087.SZ",
+      "name": "可孚医疗",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301299.SZ",
+      "name": "卓创资讯",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "301323.SZ",
+      "name": "美利信",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "301338.SZ",
+      "name": "凯格精机",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "301363.SZ",
+      "name": "美好医疗",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "301421.SZ",
+      "name": "波长光电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301606.SZ",
+      "name": "绿联科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301629.SZ",
+      "name": "矽电股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "301661.SZ",
+      "name": "猎奇智能",
+      "reason": "insufficient_history(0<24)"
+    },
+    {
+      "code": "301689.SZ",
+      "name": "电科思仪",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "600030.SH",
+      "name": "中信证券",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "600060.SH",
+      "name": "海信视像",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600105.SH",
+      "name": "永鼎股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "600127.SH",
+      "name": "金健米业",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "600156.SH",
+      "name": "华升股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600410.SH",
+      "name": "华胜天成",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600489.SH",
+      "name": "中金黄金",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600641.SH",
+      "name": "先导基电",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "600690.SH",
+      "name": "海尔智家",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600703.SH",
+      "name": "三安光电",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600776.SH",
+      "name": "东方通信",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600809.SH",
+      "name": "山西汾酒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600839.SH",
+      "name": "四川长虹",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600882.SH",
+      "name": "妙可蓝多",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600901.SH",
+      "name": "江苏金租",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600988.SH",
+      "name": "赤峰黄金",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "601100.SH",
+      "name": "恒立液压",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601211.SH",
+      "name": "国泰海通",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601456.SH",
+      "name": "国联民生",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601728.SH",
+      "name": "中国电信",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601919.SH",
+      "name": "中远海控",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603039.SH",
+      "name": "泛微网络",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "603061.SH",
+      "name": "金海通",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "603083.SH",
+      "name": "剑桥科技",
+      "reason": "close_above_ma18"
+    },
+    {
+      "code": "603233.SH",
+      "name": "大参林",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603286.SH",
+      "name": "日盈电子",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "603658.SH",
+      "name": "安图生物",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603737.SH",
+      "name": "三棵树",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603916.SH",
+      "name": "苏博特",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603939.SH",
+      "name": "益丰药房",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605488.SH",
+      "name": "福莱新材",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688001.SH",
+      "name": "华兴源创",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688003.SH",
+      "name": "天准科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688008.SH",
+      "name": "澜起科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688012.SH",
+      "name": "中微公司",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688017.SH",
+      "name": "绿的谐波",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688037.SH",
+      "name": "芯源微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688072.SH",
+      "name": "拓荆科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688097.SH",
+      "name": "博众精工",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688108.SH",
+      "name": "赛诺医疗",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688112.SH",
+      "name": "鼎阳科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688143.SH",
+      "name": "长盈通",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688167.SH",
+      "name": "炬光科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688170.SH",
+      "name": "德龙激光",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688256.SH",
+      "name": "寒武纪",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688271.SH",
+      "name": "联影医疗",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688283.SH",
+      "name": "坤恒顺维",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688301.SH",
+      "name": "奕瑞科技",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688322.SH",
+      "name": "奥比中光",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688351.SH",
+      "name": "微电生理",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688360.SH",
+      "name": "德马科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688378.SH",
+      "name": "奥来德",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688385.SH",
+      "name": "复旦微电",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688411.SH",
+      "name": "海博思创",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688502.SH",
+      "name": "茂莱光学",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688506.SH",
+      "name": "百利天恒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688516.SH",
+      "name": "奥特维",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688585.SH",
+      "name": "上纬新材",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688622.SH",
+      "name": "*ST禾信",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688628.SH",
+      "name": "优利德",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688629.SH",
+      "name": "华丰科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688676.SH",
+      "name": "金盘科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688692.SH",
+      "name": "达梦数据",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688700.SH",
+      "name": "东威科技",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688785.SH",
+      "name": "恒运昌",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "688801.SH",
+      "name": "燧原科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688807.SH",
+      "name": "优迅股份",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "688820.SH",
+      "name": "盛合晶微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688836.SH",
+      "name": "宇树科技",
+      "reason": "ma18_up,golden_cross_5d"
+    },
+    {
+      "code": "688981.SH",
+      "name": "中芯国际",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "920045.BJ",
+      "name": "蘅东光",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "920396.BJ",
+      "name": "常辅股份",
+      "reason": "ma18_up"
+    }
+  ]
+}
