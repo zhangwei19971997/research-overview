@@ -1,8 +1,21 @@
 {
  "title": "康庄研究院",
- "updated": "2026-12-17 09:00:22",
- "count": 125,
+ "updated": "2026-12-18 00:18:47",
+ "count": 126,
  "days": [
+  {
+   "date": "2026-12-17",
+   "weekday": "四",
+   "summary": "2026-12-17 调研基地纪要共 251 帖（信息社（看置顶帖）243 / 何朝宗8）。Physical Intelligence发布π1动作原生模型，物理AI长程任务时域10.5倍跃升、VLA路…",
+   "theme_count": 17,
+   "stock_count": 468,
+   "top_themes": [
+    "π1动作原生模型：物理AI长程任务10倍跃升、VLA路线之争",
+    "T链量产加速：27Q1周产1万台指引、Optimus场景延伸至洗车",
+    "Skydive引爆数字员工：Computer Use提速26倍、Agent经济临界点"
+   ],
+   "report": "reports/2026-12-17.html"
+  },
   {
    "date": "2026-12-16",
    "weekday": "三",
