@@ -1,0 +1,5018 @@
+{
+  "meta": {
+    "strategy": "MA6×MA18 金叉趋势精选",
+    "as_of": "2026-12-21",
+    "pool_date": "2026-12-21",
+    "generated_at": "2026-12-22 05:02:32",
+    "pool_size": 702,
+    "selected_size": 77,
+    "params": {
+      "short_ma": 6,
+      "long_ma": 18,
+      "cross_window": 5,
+      "ma18_up_days": 1
+    },
+    "price_basis": "前复权(fqt=1)、日K、锁定 2026-12-21 收盘",
+    "data_source": "东方财富 push2his → 新浪日K 兜底",
+    "pool_files": [
+      {
+        "file": "C:/Users/Administrator/WorkBuddy/automation-2026-07-29-15-52-22/output/调研基地_2026-12-21_分析_A股清单.csv",
+        "date": "2026-12-21"
+      }
+    ],
+    "funnel": {
+      "golden_cross_5d": 380,
+      "ma6_above_ma18,close_above_ma18,golden_cross_5d": 86,
+      "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d": 39,
+      "ma18_up,close_above_ma18": 2,
+      "close_above_ma18,golden_cross_5d": 22,
+      "ma6_above_ma18": 9,
+      "ma6_above_ma18,golden_cross_5d": 57,
+      "ma18_up": 3,
+      "ma18_up,close_above_ma18,golden_cross_5d": 6,
+      "ma18_up,ma6_above_ma18,golden_cross_5d": 7,
+      "fetch_failed": 4,
+      "ma6_above_ma18,close_above_ma18": 7,
+      "insufficient_history(10<24)": 1,
+      "ma18_up,golden_cross_5d": 1,
+      "close_above_ma18": 1
+    }
+  },
+  "stocks": [
+    {
+      "code": "301047.SZ",
+      "name": "义翘神州",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 103.57,
+      "ma6": 88.643,
+      "ma18": 87.072,
+      "ma18_prev": 85.796,
+      "ma18_delta": 1.2761,
+      "bias6": 16.84,
+      "bias18": 18.95,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688131.SH",
+      "name": "皓元医药",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 108.6,
+      "ma6": 92.07,
+      "ma18": 90.089,
+      "ma18_prev": 88.856,
+      "ma18_delta": 1.2333,
+      "bias6": 17.95,
+      "bias18": 20.55,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301080.SZ",
+      "name": "百普赛斯",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 88.34,
+      "ma6": 75.525,
+      "ma18": 74.767,
+      "ma18_prev": 73.762,
+      "ma18_delta": 1.0044,
+      "bias6": 16.97,
+      "bias18": 18.15,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688073.SH",
+      "name": "毕得医药",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 72.08,
+      "ma6": 63.883,
+      "ma18": 62.924,
+      "ma18_prev": 62.224,
+      "ma18_delta": 0.7,
+      "bias6": 12.83,
+      "bias18": 14.55,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688068.SH",
+      "name": "热景生物",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 65.22,
+      "ma6": 59.472,
+      "ma18": 59.282,
+      "ma18_prev": 58.667,
+      "ma18_delta": 0.615,
+      "bias6": 9.67,
+      "bias18": 10.02,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603127.SH",
+      "name": "昭衍新药",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 40.62,
+      "ma6": 38.152,
+      "ma18": 38.101,
+      "ma18_prev": 37.691,
+      "ma18_delta": 0.4094,
+      "bias6": 6.47,
+      "bias18": 6.61,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301045.SZ",
+      "name": "天禄科技",
+      "theme": "端侧AI撞线前夜：苹果20周年钛合金/AI眼镜Q1催化、Meta/三星密集亮牌",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 42.98,
+      "ma6": 42.13,
+      "ma18": 42.072,
+      "ma18_prev": 41.682,
+      "ma18_delta": 0.3894,
+      "bias6": 2.02,
+      "bias18": 2.16,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688202.SH",
+      "name": "美迪西",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 71.55,
+      "ma6": 67.987,
+      "ma18": 67.872,
+      "ma18_prev": 67.519,
+      "ma18_delta": 0.3528,
+      "bias6": 5.24,
+      "bias18": 5.42,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603039.SH",
+      "name": "泛微网络",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 34.62,
+      "ma6": 32.262,
+      "ma18": 32.181,
+      "ma18_prev": 31.876,
+      "ma18_delta": 0.305,
+      "bias6": 7.31,
+      "bias18": 7.58,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301333.SZ",
+      "name": "诺思格",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 51.42,
+      "ma6": 49.455,
+      "ma18": 49.233,
+      "ma18_prev": 49.019,
+      "ma18_delta": 0.2133,
+      "bias6": 3.97,
+      "bias18": 4.44,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688315.SH",
+      "name": "诺禾致源",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 20.03,
+      "ma6": 17.938,
+      "ma18": 17.528,
+      "ma18_prev": 17.318,
+      "ma18_delta": 0.2094,
+      "bias6": 11.66,
+      "bias18": 14.28,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002241.SZ",
+      "name": "歌尔股份",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 23.31,
+      "ma6": 22.302,
+      "ma18": 22.171,
+      "ma18_prev": 22.088,
+      "ma18_delta": 0.0828,
+      "bias6": 4.52,
+      "bias18": 5.14,
+      "cross_date": "2026-12-21",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300976.SZ",
+      "name": "达瑞电子",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 48.88,
+      "ma6": 47.382,
+      "ma18": 47.082,
+      "ma18_prev": 46.617,
+      "ma18_delta": 0.4644,
+      "bias6": 3.16,
+      "bias18": 3.82,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688099.SH",
+      "name": "晶晨股份",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 90.77,
+      "ma6": 88.122,
+      "ma18": 87.418,
+      "ma18_prev": 87.006,
+      "ma18_delta": 0.4122,
+      "bias6": 3.01,
+      "bias18": 3.83,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300709.SZ",
+      "name": "精研科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 37.35,
+      "ma6": 35.827,
+      "ma18": 35.323,
+      "ma18_prev": 34.939,
+      "ma18_delta": 0.3833,
+      "bias6": 4.25,
+      "bias18": 5.74,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301231.SZ",
+      "name": "荣信文化",
+      "theme": "AI应用规模化兑现：AI剧出海爆款、Personal Agent与企业AI加速落地",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 27.97,
+      "ma6": 26.142,
+      "ma18": 25.287,
+      "ma18_prev": 25.078,
+      "ma18_delta": 0.2089,
+      "bias6": 6.99,
+      "bias18": 10.61,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "001283.SZ",
+      "name": "豪鹏科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 51.69,
+      "ma6": 50.072,
+      "ma18": 49.008,
+      "ma18_prev": 48.804,
+      "ma18_delta": 0.2039,
+      "bias6": 3.23,
+      "bias18": 5.47,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "600316.SH",
+      "name": "洪都航空",
+      "theme": "军工军贸共振上涨：日本防卫预算5年增54%，军贸订单由点状向面状扩散",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 28.89,
+      "ma6": 28.143,
+      "ma18": 27.806,
+      "ma18_prev": 27.656,
+      "ma18_delta": 0.1494,
+      "bias6": 2.65,
+      "bias18": 3.9,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688484.SH",
+      "name": "海致科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 29.05,
+      "ma6": 28.317,
+      "ma18": 28.148,
+      "ma18_prev": 28.008,
+      "ma18_delta": 0.14,
+      "bias6": 2.59,
+      "bias18": 3.2,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688036.SH",
+      "name": "传音控股",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 59.3,
+      "ma6": 58.302,
+      "ma18": 58.214,
+      "ma18_prev": 58.142,
+      "ma18_delta": 0.0717,
+      "bias6": 1.71,
+      "bias18": 1.87,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002493.SZ",
+      "name": "荣盛石化",
+      "theme": "商品与周期：油价中枢下移利好化工、煤炭高股息、黄金年末波动放大",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.22,
+      "ma6": 10.81,
+      "ma18": 10.714,
+      "ma18_prev": 10.682,
+      "ma18_delta": 0.0322,
+      "bias6": 3.79,
+      "bias18": 4.72,
+      "cross_date": "2026-12-18",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300394.SZ",
+      "name": "天孚通信",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 152.55,
+      "ma6": 149.257,
+      "ma18": 146.842,
+      "ma18_prev": 145.638,
+      "ma18_delta": 1.2044,
+      "bias6": 2.21,
+      "bias18": 3.89,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301536.SZ",
+      "name": "星宸科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 90.3,
+      "ma6": 89.082,
+      "ma18": 88.829,
+      "ma18_prev": 88.133,
+      "ma18_delta": 0.6961,
+      "bias6": 1.37,
+      "bias18": 1.66,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301230.SZ",
+      "name": "泓博医药",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 30.82,
+      "ma6": 27.39,
+      "ma18": 26.654,
+      "ma18_prev": 26.308,
+      "ma18_delta": 0.3461,
+      "bias6": 12.52,
+      "bias18": 15.63,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "605488.SH",
+      "name": "福莱新材",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 54.96,
+      "ma6": 53.16,
+      "ma18": 51.545,
+      "ma18_prev": 51.248,
+      "ma18_delta": 0.2972,
+      "bias6": 3.39,
+      "bias18": 6.63,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "601689.SH",
+      "name": "拓普集团",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 52.47,
+      "ma6": 51.48,
+      "ma18": 49.9,
+      "ma18_prev": 49.716,
+      "ma18_delta": 0.1844,
+      "bias6": 1.92,
+      "bias18": 5.15,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "920690.BJ",
+      "name": "捷众科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 21.4,
+      "ma6": 21.257,
+      "ma18": 20.732,
+      "ma18_prev": 20.579,
+      "ma18_delta": 0.1528,
+      "bias6": 0.67,
+      "bias18": 3.22,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688772.SH",
+      "name": "珠海冠宇",
+      "theme": "端侧AI撞线前夜：苹果20周年钛合金/AI眼镜Q1催化、Meta/三星密集亮牌",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 16.31,
+      "ma6": 15.218,
+      "ma18": 14.678,
+      "ma18_prev": 14.527,
+      "ma18_delta": 0.1517,
+      "bias6": 7.17,
+      "bias18": 11.12,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002812.SZ",
+      "name": "恩捷股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 41.87,
+      "ma6": 41.572,
+      "ma18": 41.346,
+      "ma18_prev": 41.207,
+      "ma18_delta": 0.1389,
+      "bias6": 0.72,
+      "bias18": 1.27,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688388.SH",
+      "name": "嘉元科技",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 18.88,
+      "ma6": 18.803,
+      "ma18": 18.783,
+      "ma18_prev": 18.666,
+      "ma18_delta": 0.1172,
+      "bias6": 0.41,
+      "bias18": 0.52,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "600562.SH",
+      "name": "国睿科技",
+      "theme": "军工军贸共振上涨：日本防卫预算5年增54%，军贸订单由点状向面状扩散",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 23.0,
+      "ma6": 22.563,
+      "ma18": 22.135,
+      "ma18_prev": 22.024,
+      "ma18_delta": 0.1111,
+      "bias6": 1.94,
+      "bias18": 3.91,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "001301.SZ",
+      "name": "尚太科技",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 42.65,
+      "ma6": 42.02,
+      "ma18": 41.486,
+      "ma18_prev": 41.412,
+      "ma18_delta": 0.0739,
+      "bias6": 1.5,
+      "bias18": 2.81,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603659.SH",
+      "name": "璞泰来",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 18.42,
+      "ma6": 18.017,
+      "ma18": 17.817,
+      "ma18_prev": 17.757,
+      "ma18_delta": 0.06,
+      "bias6": 2.24,
+      "bias18": 3.39,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002313.SZ",
+      "name": "日海智能",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 8.23,
+      "ma6": 7.893,
+      "ma18": 7.815,
+      "ma18_prev": 7.767,
+      "ma18_delta": 0.0478,
+      "bias6": 4.27,
+      "bias18": 5.31,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002594.SZ",
+      "name": "比亚迪",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 75.18,
+      "ma6": 75.49,
+      "ma18": 74.402,
+      "ma18_prev": 74.362,
+      "ma18_delta": 0.0406,
+      "bias6": -0.41,
+      "bias18": 1.05,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "601699.SH",
+      "name": "潞安环能",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 12.87,
+      "ma6": 12.913,
+      "ma18": 12.799,
+      "ma18_prev": 12.786,
+      "ma18_delta": 0.0128,
+      "bias6": -0.34,
+      "bias18": 0.56,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688223.SH",
+      "name": "晶科能源",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 3.86,
+      "ma6": 3.783,
+      "ma18": 3.731,
+      "ma18_prev": 3.722,
+      "ma18_delta": 0.0083,
+      "bias6": 2.03,
+      "bias18": 3.47,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "601456.SH",
+      "name": "国联民生",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 8.0,
+      "ma6": 7.952,
+      "ma18": 7.938,
+      "ma18_prev": 7.932,
+      "ma18_delta": 0.0056,
+      "bias6": 0.61,
+      "bias18": 0.78,
+      "cross_date": "2026-12-17",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002371.SZ",
+      "name": "北方华创",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 553.06,
+      "ma6": 547.888,
+      "ma18": 543.402,
+      "ma18_prev": 540.177,
+      "ma18_delta": 3.2256,
+      "bias6": 0.94,
+      "bias18": 1.78,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300473.SZ",
+      "name": "德尔股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 59.89,
+      "ma6": 52.655,
+      "ma18": 49.393,
+      "ma18_prev": 48.609,
+      "ma18_delta": 0.7839,
+      "bias6": 13.74,
+      "bias18": 21.25,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002850.SZ",
+      "name": "科达利",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 161.27,
+      "ma6": 158.597,
+      "ma18": 152.641,
+      "ma18_prev": 151.932,
+      "ma18_delta": 0.7089,
+      "bias6": 1.69,
+      "bias18": 5.65,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300037.SZ",
+      "name": "新宙邦",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 51.54,
+      "ma6": 51.218,
+      "ma18": 48.473,
+      "ma18_prev": 48.099,
+      "ma18_delta": 0.3744,
+      "bias6": 0.63,
+      "bias18": 6.33,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "301358.SZ",
+      "name": "湖南裕能",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 42.12,
+      "ma6": 41.735,
+      "ma18": 41.237,
+      "ma18_prev": 41.008,
+      "ma18_delta": 0.2289,
+      "bias6": 0.92,
+      "bias18": 2.14,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002674.SZ",
+      "name": "兴业科技",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 17.3,
+      "ma6": 16.832,
+      "ma18": 16.277,
+      "ma18_prev": 16.122,
+      "ma18_delta": 0.1544,
+      "bias6": 2.78,
+      "bias18": 6.29,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002709.SZ",
+      "name": "天赐材料",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 24.7,
+      "ma6": 24.46,
+      "ma18": 24.289,
+      "ma18_prev": 24.157,
+      "ma18_delta": 0.1322,
+      "bias6": 0.98,
+      "bias18": 1.69,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300307.SZ",
+      "name": "慈星股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 9.92,
+      "ma6": 8.698,
+      "ma18": 8.33,
+      "ma18_prev": 8.214,
+      "ma18_delta": 0.1161,
+      "bias6": 14.04,
+      "bias18": 19.09,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300919.SZ",
+      "name": "中伟新材",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 29.92,
+      "ma6": 29.867,
+      "ma18": 29.651,
+      "ma18_prev": 29.582,
+      "ma18_delta": 0.0689,
+      "bias6": 0.18,
+      "bias18": 0.91,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603876.SH",
+      "name": "鼎胜新材",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.95,
+      "ma6": 11.862,
+      "ma18": 11.699,
+      "ma18_prev": 11.637,
+      "ma18_delta": 0.0622,
+      "bias6": 0.74,
+      "bias18": 2.15,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "600985.SH",
+      "name": "淮北矿业",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 14.43,
+      "ma6": 14.333,
+      "ma18": 14.087,
+      "ma18_prev": 14.048,
+      "ma18_delta": 0.0389,
+      "bias6": 0.67,
+      "bias18": 2.43,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300432.SZ",
+      "name": "富临精工",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 13.17,
+      "ma6": 13.112,
+      "ma18": 12.848,
+      "ma18_prev": 12.813,
+      "ma18_delta": 0.0356,
+      "bias6": 0.44,
+      "bias18": 2.5,
+      "cross_date": "2026-12-16",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688608.SH",
+      "name": "恒玄科技",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 133.0,
+      "ma6": 123.455,
+      "ma18": 118.463,
+      "ma18_prev": 116.991,
+      "ma18_delta": 1.4722,
+      "bias6": 7.73,
+      "bias18": 12.27,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688114.SH",
+      "name": "华大智造",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 58.18,
+      "ma6": 52.902,
+      "ma18": 50.68,
+      "ma18_prev": 50.021,
+      "ma18_delta": 0.6589,
+      "bias6": 9.98,
+      "bias18": 14.8,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "605288.SH",
+      "name": "凯迪股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 63.4,
+      "ma6": 62.917,
+      "ma18": 59.508,
+      "ma18_prev": 59.036,
+      "ma18_delta": 0.4722,
+      "bias6": 0.77,
+      "bias18": 6.54,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002931.SZ",
+      "name": "锋龙股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 52.14,
+      "ma6": 50.525,
+      "ma18": 48.963,
+      "ma18_prev": 48.505,
+      "ma18_delta": 0.4578,
+      "bias6": 3.2,
+      "bias18": 6.49,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002896.SZ",
+      "name": "中大力德",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 59.51,
+      "ma6": 57.782,
+      "ma18": 55.669,
+      "ma18_prev": 55.223,
+      "ma18_delta": 0.4461,
+      "bias6": 2.99,
+      "bias18": 6.9,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300689.SZ",
+      "name": "澄天伟业",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 38.54,
+      "ma6": 35.597,
+      "ma18": 34.951,
+      "ma18_prev": 34.551,
+      "ma18_delta": 0.4006,
+      "bias6": 8.27,
+      "bias18": 10.27,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688543.SH",
+      "name": "国科军工",
+      "theme": "军工军贸共振上涨：日本防卫预算5年增54%，军贸订单由点状向面状扩散",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 43.13,
+      "ma6": 40.767,
+      "ma18": 39.899,
+      "ma18_prev": 39.559,
+      "ma18_delta": 0.3406,
+      "bias6": 5.8,
+      "bias18": 8.1,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688046.SH",
+      "name": "药康生物",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 33.0,
+      "ma6": 30.135,
+      "ma18": 29.248,
+      "ma18_prev": 28.926,
+      "ma18_delta": 0.3222,
+      "bias6": 9.51,
+      "bias18": 12.83,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688717.SH",
+      "name": "艾罗能源",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 33.75,
+      "ma6": 31.905,
+      "ma18": 31.442,
+      "ma18_prev": 31.168,
+      "ma18_delta": 0.2744,
+      "bias6": 5.78,
+      "bias18": 7.34,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002050.SZ",
+      "name": "三花智控",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 35.43,
+      "ma6": 34.85,
+      "ma18": 33.994,
+      "ma18_prev": 33.798,
+      "ma18_delta": 0.1956,
+      "bias6": 1.66,
+      "bias18": 4.22,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688105.SH",
+      "name": "诺唯赞",
+      "theme": "AI4S/AIDD：Anthropic 270项生物学猜想+1亿美元，湿实验试剂耗材需求爆发",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 21.14,
+      "ma6": 19.507,
+      "ma18": 19.048,
+      "ma18_prev": 18.872,
+      "ma18_delta": 0.1756,
+      "bias6": 8.37,
+      "bias18": 10.98,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002460.SZ",
+      "name": "赣锋锂业",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 34.28,
+      "ma6": 33.935,
+      "ma18": 33.7,
+      "ma18_prev": 33.533,
+      "ma18_delta": 0.1667,
+      "bias6": 1.02,
+      "bias18": 1.72,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "600160.SH",
+      "name": "巨化股份",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 26.3,
+      "ma6": 26.485,
+      "ma18": 25.206,
+      "ma18_prev": 25.042,
+      "ma18_delta": 0.1633,
+      "bias6": -0.7,
+      "bias18": 4.34,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300382.SZ",
+      "name": "斯莱克",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.51,
+      "ma6": 10.797,
+      "ma18": 9.872,
+      "ma18_prev": 9.71,
+      "ma18_delta": 0.1617,
+      "bias6": 6.61,
+      "bias18": 16.6,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300073.SZ",
+      "name": "当升科技",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 32.48,
+      "ma6": 32.152,
+      "ma18": 31.651,
+      "ma18_prev": 31.49,
+      "ma18_delta": 0.1611,
+      "bias6": 1.02,
+      "bias18": 2.62,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300775.SZ",
+      "name": "三角防务",
+      "theme": "军工军贸共振上涨：日本防卫预算5年增54%，军贸订单由点状向面状扩散",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 17.01,
+      "ma6": 15.548,
+      "ma18": 15.388,
+      "ma18_prev": 15.251,
+      "ma18_delta": 0.1372,
+      "bias6": 9.4,
+      "bias18": 10.54,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300910.SZ",
+      "name": "瑞丰新材",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 24.17,
+      "ma6": 24.335,
+      "ma18": 23.395,
+      "ma18_prev": 23.266,
+      "ma18_delta": 0.1289,
+      "bias6": -0.68,
+      "bias18": 3.31,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300592.SZ",
+      "name": "华凯易佰",
+      "theme": "物理AI大模型密集迭代：英伟达SuperSONIC开源、Skydive/π1推动S0-S2加速融合",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 14.67,
+      "ma6": 14.31,
+      "ma18": 13.967,
+      "ma18_prev": 13.84,
+      "ma18_delta": 0.1272,
+      "bias6": 2.52,
+      "bias18": 5.03,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603997.SH",
+      "name": "继峰股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.4,
+      "ma6": 10.552,
+      "ma18": 9.997,
+      "ma18_prev": 9.871,
+      "ma18_delta": 0.1261,
+      "bias6": 8.04,
+      "bias18": 14.03,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "688556.SH",
+      "name": "高测股份",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 7.65,
+      "ma6": 6.743,
+      "ma18": 6.428,
+      "ma18_prev": 6.312,
+      "ma18_delta": 0.1161,
+      "bias6": 13.45,
+      "bias18": 19.0,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002487.SZ",
+      "name": "大金重工",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 26.2,
+      "ma6": 26.095,
+      "ma18": 26.086,
+      "ma18_prev": 25.977,
+      "ma18_delta": 0.1094,
+      "bias6": 0.4,
+      "bias18": 0.44,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "300207.SZ",
+      "name": "欣旺达",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 15.84,
+      "ma6": 15.667,
+      "ma18": 15.546,
+      "ma18_prev": 15.468,
+      "ma18_delta": 0.0778,
+      "bias6": 1.11,
+      "bias18": 1.89,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "002031.SZ",
+      "name": "巨轮智能",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 5.63,
+      "ma6": 5.198,
+      "ma18": 4.806,
+      "ma18_prev": 4.736,
+      "ma18_delta": 0.07,
+      "bias6": 8.3,
+      "bias18": 17.16,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "600650.SH",
+      "name": "锦江在线",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 10.13,
+      "ma6": 9.465,
+      "ma18": 9.393,
+      "ma18_prev": 9.329,
+      "ma18_delta": 0.0639,
+      "bias6": 7.03,
+      "bias18": 7.84,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "603806.SH",
+      "name": "福斯特",
+      "theme": "人形机器人T链量产提速：2027出货40-50万台，V3→V4丝杠/总成/灵巧手全面受益",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.39,
+      "ma6": 11.292,
+      "ma18": 11.113,
+      "ma18_prev": 11.059,
+      "ma18_delta": 0.0533,
+      "bias6": 0.87,
+      "bias18": 2.49,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "000703.SZ",
+      "name": "恒逸石化",
+      "theme": "商品与周期：油价中枢下移利好化工、煤炭高股息、黄金年末波动放大",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 11.37,
+      "ma6": 11.295,
+      "ma18": 11.181,
+      "ma18_prev": 11.153,
+      "ma18_delta": 0.0278,
+      "bias6": 0.66,
+      "bias18": 1.69,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    },
+    {
+      "code": "000983.SZ",
+      "name": "山西焦煤",
+      "theme": "半导体自主可控：美S.6088/MATCH立法化，设备零部件国产替代加速",
+      "source_date": "2026-12-21",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-21",
+      "close": 6.33,
+      "ma6": 6.325,
+      "ma18": 6.231,
+      "ma18_prev": 6.219,
+      "ma18_delta": 0.0117,
+      "bias6": 0.08,
+      "bias18": 1.59,
+      "cross_date": "2026-12-15",
+      "cross_days_ago": 4,
+      "bars_used": 60,
+      "data_source": "sina"
+    }
+  ],
+  "rejected": [
+    {
+      "code": "000026.SZ",
+      "name": "飞亚达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000039.SZ",
+      "name": "中集集团",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000066.SZ",
+      "name": "中国长城",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000088.SZ",
+      "name": "盐田港",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000158.SZ",
+      "name": "常山北明",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000166.SZ",
+      "name": "申万宏源",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000333.SZ",
+      "name": "美的集团",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "000400.SZ",
+      "name": "许继电气",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000409.SZ",
+      "name": "云鼎科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000510.SZ",
+      "name": "新金路",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000525.SZ",
+      "name": "红太阳",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000534.SZ",
+      "name": "万泽股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000559.SZ",
+      "name": "万向钱潮",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000568.SZ",
+      "name": "泸州老窖",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000596.SZ",
+      "name": "古井贡酒",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000598.SZ",
+      "name": "兴蓉环境",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000661.SZ",
+      "name": "长春高新",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000683.SZ",
+      "name": "博源化工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000688.SZ",
+      "name": "国城矿业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000700.SZ",
+      "name": "模塑科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000719.SZ",
+      "name": "中原传媒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000733.SZ",
+      "name": "振华科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000738.SZ",
+      "name": "航发控制",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "000739.SZ",
+      "name": "普洛药业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000768.SZ",
+      "name": "中航西飞",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000777.SZ",
+      "name": "中核科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000799.SZ",
+      "name": "酒鬼酒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000802.SZ",
+      "name": "北京文化",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000837.SZ",
+      "name": "秦川机床",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000858.SZ",
+      "name": "五粮液",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000888.SZ",
+      "name": "峨眉山",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000892.SZ",
+      "name": "欢瑞世纪",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "000902.SZ",
+      "name": "新洋丰",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000922.SZ",
+      "name": "佳电股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000949.SZ",
+      "name": "新乡化纤",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "000969.SZ",
+      "name": "安泰科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000973.SZ",
+      "name": "佛塑科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "000997.SZ",
+      "name": "新大陆",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "001203.SZ",
+      "name": "大中矿业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "001232.SZ",
+      "name": "嘉立创",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "001316.SZ",
+      "name": "润贝航科",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "001330.SZ",
+      "name": "博纳影业",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "001339.SZ",
+      "name": "智微智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "001359.SZ",
+      "name": "平安电工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "001400.SZ",
+      "name": "江顺科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "001696.SZ",
+      "name": "宗申动力",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002025.SZ",
+      "name": "航天电器",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002026.SZ",
+      "name": "山东威达",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002028.SZ",
+      "name": "思源电气",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002032.SZ",
+      "name": "苏泊尔",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002034.SZ",
+      "name": "旺能环境",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002045.SZ",
+      "name": "国光电器",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002049.SZ",
+      "name": "紫光国微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002062.SZ",
+      "name": "宏润建设",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002064.SZ",
+      "name": "华峰化学",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002076.SZ",
+      "name": "星光股份",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002099.SZ",
+      "name": "海翔药业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002104.SZ",
+      "name": "恒宝股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002119.SZ",
+      "name": "康强电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002128.SZ",
+      "name": "电投能源",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002139.SZ",
+      "name": "拓邦股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002164.SZ",
+      "name": "宁波东力",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002170.SZ",
+      "name": "芭田股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002173.SZ",
+      "name": "创新医疗",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002179.SZ",
+      "name": "中航光电",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002194.SZ",
+      "name": "武汉凡谷",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002195.SZ",
+      "name": "岩山科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002202.SZ",
+      "name": "金风科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002212.SZ",
+      "name": "天融信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002213.SZ",
+      "name": "大为股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002222.SZ",
+      "name": "福晶科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002240.SZ",
+      "name": "盛新锂能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002245.SZ",
+      "name": "蔚蓝锂芯",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002255.SZ",
+      "name": "海陆重工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002266.SZ",
+      "name": "浙富控股",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002268.SZ",
+      "name": "电科网安",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002273.SZ",
+      "name": "水晶光电",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002292.SZ",
+      "name": "奥飞娱乐",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002294.SZ",
+      "name": "信立泰",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002299.SZ",
+      "name": "圣农发展",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002304.SZ",
+      "name": "洋河股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002311.SZ",
+      "name": "海大集团",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002315.SZ",
+      "name": "焦点科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002317.SZ",
+      "name": "众生药业",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002318.SZ",
+      "name": "久立特材",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002324.SZ",
+      "name": "普利特",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002351.SZ",
+      "name": "漫步者",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002364.SZ",
+      "name": "中恒电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002368.SZ",
+      "name": "太极股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002389.SZ",
+      "name": "航天彩虹",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002409.SZ",
+      "name": "雅克科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002414.SZ",
+      "name": "高德红外",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002415.SZ",
+      "name": "海康威视",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002422.SZ",
+      "name": "科伦药业",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002432.SZ",
+      "name": "九安医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002436.SZ",
+      "name": "兴森科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002438.SZ",
+      "name": "江苏神通",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002439.SZ",
+      "name": "启明星辰",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002440.SZ",
+      "name": "闰土股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002452.SZ",
+      "name": "长高电气",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002459.SZ",
+      "name": "晶澳科技",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002465.SZ",
+      "name": "海格通信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002472.SZ",
+      "name": "双环传动",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002475.SZ",
+      "name": "立讯精密",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002482.SZ",
+      "name": "广田集团",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002491.SZ",
+      "name": "通鼎互联",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002518.SZ",
+      "name": "科士达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002530.SZ",
+      "name": "金财互联",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002531.SZ",
+      "name": "天顺风能",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002539.SZ",
+      "name": "云图控股",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002583.SZ",
+      "name": "海能达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002588.SZ",
+      "name": "史丹利",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002600.SZ",
+      "name": "领益智造",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002642.SZ",
+      "name": "荣联科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002653.SZ",
+      "name": "海思科",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002655.SZ",
+      "name": "共达电声",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002659.SZ",
+      "name": "凯文教育",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002683.SZ",
+      "name": "广东宏大",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002705.SZ",
+      "name": "新宝股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002706.SZ",
+      "name": "良信股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002708.SZ",
+      "name": "光洋股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002724.SZ",
+      "name": "海洋王",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002735.SZ",
+      "name": "王子新材",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002738.SZ",
+      "name": "中矿资源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002739.SZ",
+      "name": "儒意电影",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002745.SZ",
+      "name": "木林森",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002771.SZ",
+      "name": "真视通",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002803.SZ",
+      "name": "吉宏股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002821.SZ",
+      "name": "凯莱英",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002831.SZ",
+      "name": "裕同科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002835.SZ",
+      "name": "小熊电器",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002851.SZ",
+      "name": "麦格米特",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002858.SZ",
+      "name": "科沃斯",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002865.SZ",
+      "name": "钧达股份",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002870.SZ",
+      "name": "香山股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002891.SZ",
+      "name": "中宠股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002895.SZ",
+      "name": "川恒股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002903.SZ",
+      "name": "宇环数控",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "002912.SZ",
+      "name": "中新赛克",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002916.SZ",
+      "name": "深南电路",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002917.SZ",
+      "name": "金奥博",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "002922.SZ",
+      "name": "伊戈尔",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002946.SZ",
+      "name": "新乳业",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "002956.SZ",
+      "name": "西麦食品",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002979.SZ",
+      "name": "雷赛智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "002984.SZ",
+      "name": "森麒麟",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "003010.SZ",
+      "name": "若羽臣",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "003021.SZ",
+      "name": "兆威机电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "003029.SZ",
+      "name": "吉大正元",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "003032.SZ",
+      "name": "传智教育",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "003033.SZ",
+      "name": "征和工业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "003040.SZ",
+      "name": "楚天龙",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "007720.SZ",
+      "name": "阅文集团",
+      "reason": "fetch_failed"
+    },
+    {
+      "code": "300003.SZ",
+      "name": "乐普医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300007.SZ",
+      "name": "汉威科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300014.SZ",
+      "name": "亿纬锂能",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300017.SZ",
+      "name": "网宿科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300047.SZ",
+      "name": "天源迪科",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300054.SZ",
+      "name": "鼎龙股份",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300077.SZ",
+      "name": "国民技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300083.SZ",
+      "name": "创世纪",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300100.SZ",
+      "name": "双林股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300115.SZ",
+      "name": "长盈精密",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300124.SZ",
+      "name": "汇川技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300130.SZ",
+      "name": "新国都",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300133.SZ",
+      "name": "华策影视",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300136.SZ",
+      "name": "信维通信",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300170.SZ",
+      "name": "汉得信息",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300217.SZ",
+      "name": "东方电热",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300221.SZ",
+      "name": "银禧科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300236.SZ",
+      "name": "上海新阳",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300251.SZ",
+      "name": "光线传媒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300258.SZ",
+      "name": "精锻科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300260.SZ",
+      "name": "新莱应材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300274.SZ",
+      "name": "阳光电源",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300285.SZ",
+      "name": "国瓷材料",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300291.SZ",
+      "name": "百纳千成",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300308.SZ",
+      "name": "中际旭创",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300347.SZ",
+      "name": "泰格医药",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300363.SZ",
+      "name": "博腾股份",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300364.SZ",
+      "name": "中文在线",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300369.SZ",
+      "name": "绿盟科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300378.SZ",
+      "name": "鼎捷数智",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300386.SZ",
+      "name": "飞天诚信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300395.SZ",
+      "name": "菲利华",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300413.SZ",
+      "name": "芒果超媒",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300415.SZ",
+      "name": "伊之密",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300416.SZ",
+      "name": "苏试试验",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300418.SZ",
+      "name": "昆仑万维",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300426.SZ",
+      "name": "华智数媒",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300433.SZ",
+      "name": "蓝思科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300446.SZ",
+      "name": "艾森股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300454.SZ",
+      "name": "深信服",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300458.SZ",
+      "name": "全志科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300461.SZ",
+      "name": "田中精机",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300476.SZ",
+      "name": "胜宏科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300483.SZ",
+      "name": "首华燃气",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300487.SZ",
+      "name": "蓝晓科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300502.SZ",
+      "name": "新易盛",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300505.SZ",
+      "name": "川金诺",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300508.SZ",
+      "name": "维宏股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300520.SZ",
+      "name": "科大国创",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300528.SZ",
+      "name": "幸福蓝海",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "300567.SZ",
+      "name": "精测电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300568.SZ",
+      "name": "星源材质",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300570.SZ",
+      "name": "太辰光",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300579.SZ",
+      "name": "数字认证",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300580.SZ",
+      "name": "贝斯特",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300593.SZ",
+      "name": "新雷能",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300596.SZ",
+      "name": "利安隆",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300604.SZ",
+      "name": "长川科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300607.SZ",
+      "name": "拓斯达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300620.SZ",
+      "name": "光库科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300634.SZ",
+      "name": "彩讯股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300644.SZ",
+      "name": "南京聚隆",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300652.SZ",
+      "name": "雷迪克",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300666.SZ",
+      "name": "江丰电子",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300674.SZ",
+      "name": "宇信科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300677.SZ",
+      "name": "英科医疗",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300693.SZ",
+      "name": "盛弘股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300726.SZ",
+      "name": "宏达电子",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300741.SZ",
+      "name": "华宝股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300747.SZ",
+      "name": "锐科激光",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300750.SZ",
+      "name": "宁德时代",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300751.SZ",
+      "name": "迈为股份",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300753.SZ",
+      "name": "爱朋医疗",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300757.SZ",
+      "name": "罗博特科",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300759.SZ",
+      "name": "康龙化成",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300760.SZ",
+      "name": "迈瑞医疗",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300761.SZ",
+      "name": "立华股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300762.SZ",
+      "name": "上海瀚讯",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300763.SZ",
+      "name": "锦浪科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300768.SZ",
+      "name": "迪普科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300798.SZ",
+      "name": "锦鸡股份",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300809.SZ",
+      "name": "华辰装备",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300820.SZ",
+      "name": "英杰电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300825.SZ",
+      "name": "阿尔特",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300829.SZ",
+      "name": "金丹科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300842.SZ",
+      "name": "帝科股份",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300843.SZ",
+      "name": "胜蓝股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300853.SZ",
+      "name": "申昊科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300855.SZ",
+      "name": "图南股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300866.SZ",
+      "name": "安克创新",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300870.SZ",
+      "name": "欧陆通",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300895.SZ",
+      "name": "铜牛信息",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300918.SZ",
+      "name": "南山智尚",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300920.SZ",
+      "name": "润阳科技",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "300921.SZ",
+      "name": "南凌科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300946.SZ",
+      "name": "恒而达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300949.SZ",
+      "name": "奥雅股份",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "300952.SZ",
+      "name": "恒辉安防",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300953.SZ",
+      "name": "震裕科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300968.SZ",
+      "name": "格林精密",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300969.SZ",
+      "name": "恒帅股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300977.SZ",
+      "name": "深圳瑞捷",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "300984.SZ",
+      "name": "金沃股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301000.SZ",
+      "name": "肇民科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301031.SZ",
+      "name": "中熔电气",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301033.SZ",
+      "name": "迈普医学",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301040.SZ",
+      "name": "昆船智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301086.SZ",
+      "name": "鸿富瀚",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301087.SZ",
+      "name": "可孚医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301101.SZ",
+      "name": "明月镜片",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301109.SZ",
+      "name": "军信股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301110.SZ",
+      "name": "青木科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301200.SZ",
+      "name": "大族数控",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301218.SZ",
+      "name": "华是科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301252.SZ",
+      "name": "同星科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301257.SZ",
+      "name": "普蕊斯",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301293.SZ",
+      "name": "三博脑科",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "301297.SZ",
+      "name": "富乐德",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301305.SZ",
+      "name": "朗坤科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301308.SZ",
+      "name": "江波龙",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301313.SZ",
+      "name": "凡拓数创",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301316.SZ",
+      "name": "慧博云通",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301345.SZ",
+      "name": "涛涛车业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301363.SZ",
+      "name": "美好医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301368.SZ",
+      "name": "丰立智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301376.SZ",
+      "name": "致欧科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301381.SZ",
+      "name": "赛维时代",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301391.SZ",
+      "name": "卡莱特",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301392.SZ",
+      "name": "汇成真空",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301393.SZ",
+      "name": "昊帆生物",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301398.SZ",
+      "name": "星源卓镁",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301421.SZ",
+      "name": "波长光电",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301488.SZ",
+      "name": "豪恩汽电",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301525.SZ",
+      "name": "儒竞科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301526.SZ",
+      "name": "国际复材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301529.SZ",
+      "name": "福赛科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301550.SZ",
+      "name": "斯菱智驱",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301571.SZ",
+      "name": "国科天成",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301589.SZ",
+      "name": "智立方",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301590.SZ",
+      "name": "优优绿能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301592.SZ",
+      "name": "六九一二",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "301603.SZ",
+      "name": "乔锋智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301606.SZ",
+      "name": "绿联科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301611.SZ",
+      "name": "珂玛科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301626.SZ",
+      "name": "苏州天脉",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "301661.SZ",
+      "name": "猎奇智能",
+      "reason": "insufficient_history(10<24)"
+    },
+    {
+      "code": "301717.SZ",
+      "name": "超纯应材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "302132.SZ",
+      "name": "中航成飞",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600028.SH",
+      "name": "中国石化",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600030.SH",
+      "name": "中信证券",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600038.SH",
+      "name": "中直股份",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600050.SH",
+      "name": "中国联通",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600066.SH",
+      "name": "宇通客车",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600105.SH",
+      "name": "永鼎股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600110.SH",
+      "name": "诺德股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600114.SH",
+      "name": "东睦股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600143.SH",
+      "name": "金发科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600150.SH",
+      "name": "中国船舶",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600165.SH",
+      "name": "宁科生物",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "600183.SH",
+      "name": "生益科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600188.SH",
+      "name": "兖矿能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600256.SH",
+      "name": "广汇能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600276.SH",
+      "name": "恒瑞医药",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600309.SH",
+      "name": "万华化学",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600312.SH",
+      "name": "平高电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600323.SH",
+      "name": "瀚蓝环境",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600330.SH",
+      "name": "天通股份",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "600346.SH",
+      "name": "恒力石化",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600352.SH",
+      "name": "浙江龙盛",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600353.SH",
+      "name": "旭光电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600356.SH",
+      "name": "恒丰纸业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600388.SH",
+      "name": "紫金龙净",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600391.SH",
+      "name": "航发科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600396.SH",
+      "name": "华电辽能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600406.SH",
+      "name": "国电南瑞",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600415.SH",
+      "name": "小商品城",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600426.SH",
+      "name": "华鲁恒升",
+      "reason": "ma18_up,golden_cross_5d"
+    },
+    {
+      "code": "600435.SH",
+      "name": "北方导航",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600438.SH",
+      "name": "通威股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600444.SH",
+      "name": "国机通用",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600461.SH",
+      "name": "洪城环境",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600482.SH",
+      "name": "中国动力",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600487.SH",
+      "name": "亨通光电",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600505.SH",
+      "name": "西昌电力",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600519.SH",
+      "name": "贵州茅台",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600536.SH",
+      "name": "中国软件",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600570.SH",
+      "name": "恒生电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600611.SH",
+      "name": "大众交通",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600641.SH",
+      "name": "先导基电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600658.SH",
+      "name": "电子城",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600673.SH",
+      "name": "东阳光",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600702.SH",
+      "name": "舍得酒业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600712.SH",
+      "name": "南宁百货",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600732.SH",
+      "name": "爱旭股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600760.SH",
+      "name": "中航沈飞",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600779.SH",
+      "name": "水井坊",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600809.SH",
+      "name": "山西汾酒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600817.SH",
+      "name": "宇通重工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600838.SH",
+      "name": "上海九百",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600857.SH",
+      "name": "宁波中百",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "600862.SH",
+      "name": "中航高科",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600865.SH",
+      "name": "百大集团",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600872.SH",
+      "name": "中炬高新",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600875.SH",
+      "name": "东方电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600882.SH",
+      "name": "妙可蓝多",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600885.SH",
+      "name": "宏发股份",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600887.SH",
+      "name": "伊利股份",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600893.SH",
+      "name": "航发动力",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "600933.SH",
+      "name": "爱柯迪",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600938.SH",
+      "name": "中国海油",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600977.SH",
+      "name": "中国电影",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "600989.SH",
+      "name": "宝丰能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600990.SH",
+      "name": "四创电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "600999.SH",
+      "name": "招商证券",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601000.SH",
+      "name": "唐山港",
+      "reason": "close_above_ma18"
+    },
+    {
+      "code": "601001.SH",
+      "name": "晋控煤业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601012.SH",
+      "name": "隆基绿能",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601033.SH",
+      "name": "永兴股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601058.SH",
+      "name": "赛轮轮胎",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601088.SH",
+      "name": "中国神华",
+      "reason": "ma18_up,close_above_ma18"
+    },
+    {
+      "code": "601098.SH",
+      "name": "中南传媒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601100.SH",
+      "name": "恒立液压",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601101.SH",
+      "name": "昊华能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601126.SH",
+      "name": "四方股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601127.SH",
+      "name": "赛力斯",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601156.SH",
+      "name": "东航物流",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601211.SH",
+      "name": "国泰海通",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601225.SH",
+      "name": "陕西煤业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601233.SH",
+      "name": "桐昆股份",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "601298.SH",
+      "name": "青岛港",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601328.SH",
+      "name": "交通银行",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601330.SH",
+      "name": "绿色动力",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601360.SH",
+      "name": "三六零",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601567.SH",
+      "name": "三星电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601595.SH",
+      "name": "上海电影",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601615.SH",
+      "name": "明阳智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601666.SH",
+      "name": "平煤股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601857.SH",
+      "name": "中国石油",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601865.SH",
+      "name": "福莱特",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601898.SH",
+      "name": "中煤能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601899.SH",
+      "name": "紫金矿业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601900.SH",
+      "name": "南方传媒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601918.SH",
+      "name": "新集能源",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601928.SH",
+      "name": "凤凰传媒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "601939.SH",
+      "name": "建设银行",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "601988.SH",
+      "name": "中国银行",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603002.SH",
+      "name": "宏昌电子",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603009.SH",
+      "name": "北特科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603011.SH",
+      "name": "合锻智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603019.SH",
+      "name": "中科曙光",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603025.SH",
+      "name": "大豪科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603031.SH",
+      "name": "安孚科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603041.SH",
+      "name": "安培龙",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603051.SH",
+      "name": "鹿山新材",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603068.SH",
+      "name": "博通集成",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603071.SH",
+      "name": "物产环能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603078.SH",
+      "name": "江化微",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603080.SH",
+      "name": "新疆火炬",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603091.SH",
+      "name": "众鑫股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603103.SH",
+      "name": "横店影视",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603109.SH",
+      "name": "神驰机电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603112.SH",
+      "name": "华翔股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603135.SH",
+      "name": "中重科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603138.SH",
+      "name": "海量数据",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603162.SH",
+      "name": "海通发展",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603163.SH",
+      "name": "圣晖集成",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603171.SH",
+      "name": "税友股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603179.SH",
+      "name": "新泉股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603186.SH",
+      "name": "华正新材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603188.SH",
+      "name": "亚邦股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603198.SH",
+      "name": "迎驾贡酒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603200.SH",
+      "name": "上海洗霸",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603203.SH",
+      "name": "快克智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603221.SH",
+      "name": "爱丽家居",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603225.SH",
+      "name": "新凤鸣",
+      "reason": "ma18_up"
+    },
+    {
+      "code": "603228.SH",
+      "name": "景旺电子",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603232.SH",
+      "name": "格尔软件",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603256.SH",
+      "name": "宏和科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603259.SH",
+      "name": "药明康德",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603267.SH",
+      "name": "鸿远电子",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603285.SH",
+      "name": "浙江荣泰",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "603286.SH",
+      "name": "日盈电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603296.SH",
+      "name": "华勤技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603297.SH",
+      "name": "永新光学",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603298.SH",
+      "name": "杭叉集团",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603305.SH",
+      "name": "旭升集团",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603308.SH",
+      "name": "应流股份",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603337.SH",
+      "name": "杰克科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603341.SH",
+      "name": "龙旗科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603345.SH",
+      "name": "安井食品",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603369.SH",
+      "name": "今世缘",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603533.SH",
+      "name": "掌阅科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603568.SH",
+      "name": "伟明环保",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603589.SH",
+      "name": "口子窖",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603606.SH",
+      "name": "东方电缆",
+      "reason": "ma18_up,ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603608.SH",
+      "name": "天创股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603650.SH",
+      "name": "彤程新材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603657.SH",
+      "name": "春光科技",
+      "reason": "ma18_up,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603667.SH",
+      "name": "五洲新春",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603678.SH",
+      "name": "火炬电子",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603699.SH",
+      "name": "纽威股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603728.SH",
+      "name": "鸣志电器",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603730.SH",
+      "name": "岱美股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603799.SH",
+      "name": "华友钴业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603883.SH",
+      "name": "老百姓",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603893.SH",
+      "name": "瑞芯微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603919.SH",
+      "name": "金徽酒",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603920.SH",
+      "name": "世运电路",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "603926.SH",
+      "name": "铁流股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603955.SH",
+      "name": "灵动股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "603956.SH",
+      "name": "威派格",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605011.SH",
+      "name": "杭州热电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605098.SH",
+      "name": "行动教育",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605117.SH",
+      "name": "德业股份",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "605118.SH",
+      "name": "力鼎光电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605167.SH",
+      "name": "恒勃股份",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "605208.SH",
+      "name": "永茂泰",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605289.SH",
+      "name": "罗曼股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605358.SH",
+      "name": "立昂微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "605398.SH",
+      "name": "新炬网络",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "605577.SH",
+      "name": "龙版传媒",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688002.SH",
+      "name": "睿创微纳",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688011.SH",
+      "name": "新光光电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688012.SH",
+      "name": "中微公司",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688017.SH",
+      "name": "绿的谐波",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688018.SH",
+      "name": "乐鑫科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688019.SH",
+      "name": "安集科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688023.SH",
+      "name": "安恒信息",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688025.SH",
+      "name": "杰普特",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688026.SH",
+      "name": "洁特生物",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688027.SH",
+      "name": "精智达",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688030.SH",
+      "name": "山石网科",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688031.SH",
+      "name": "星环科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688032.SH",
+      "name": "禾迈股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688037.SH",
+      "name": "芯源微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688041.SH",
+      "name": "海光信息",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688071.SH",
+      "name": "华依科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688072.SH",
+      "name": "拓荆科技",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688082.SH",
+      "name": "盛美上海",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688097.SH",
+      "name": "博众精工",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688100.SH",
+      "name": "威胜信息",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688116.SH",
+      "name": "天奈科技",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688120.SH",
+      "name": "华海清科",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688122.SH",
+      "name": "西部超导",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688126.SH",
+      "name": "沪硅产业",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688127.SH",
+      "name": "蓝特光学",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688133.SH",
+      "name": "泰坦科技",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "688137.SH",
+      "name": "近岸蛋白",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688141.SH",
+      "name": "杰华特",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688143.SH",
+      "name": "长盈通",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688147.SH",
+      "name": "微导纳米",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688150.SH",
+      "name": "莱特光电",
+      "reason": "ma6_above_ma18,close_above_ma18"
+    },
+    {
+      "code": "688155.SH",
+      "name": "先惠技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688160.SH",
+      "name": "步科股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688169.SH",
+      "name": "石头科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688172.SH",
+      "name": "燕东微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688179.SH",
+      "name": "阿拉丁",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688185.SH",
+      "name": "康希诺",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688195.SH",
+      "name": "腾景科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688200.SH",
+      "name": "华峰测控",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688201.SH",
+      "name": "ST信安",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688203.SH",
+      "name": "海正生材",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688219.SH",
+      "name": "会通股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688222.SH",
+      "name": "成都先导",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688225.SH",
+      "name": "亚信安全",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688228.SH",
+      "name": "开普云",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688231.SH",
+      "name": "隆达股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688235.SH",
+      "name": "百济神州",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688239.SH",
+      "name": "航宇科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688256.SH",
+      "name": "寒武纪",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688262.SH",
+      "name": "国芯科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688265.SH",
+      "name": "南模生物",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688266.SH",
+      "name": "泽璟制药",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688272.SH",
+      "name": "富吉瑞",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688273.SH",
+      "name": "麦澜德",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688279.SH",
+      "name": "峰岹科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688286.SH",
+      "name": "敏芯股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688290.SH",
+      "name": "景业智能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688293.SH",
+      "name": "奥浦迈",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688297.SH",
+      "name": "中无人机",
+      "reason": "ma6_above_ma18"
+    },
+    {
+      "code": "688313.SH",
+      "name": "仕佳光子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688322.SH",
+      "name": "奥比中光",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688326.SH",
+      "name": "经纬恒润",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688337.SH",
+      "name": "普源精电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688343.SH",
+      "name": "云天励飞",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688347.SH",
+      "name": "华虹宏力",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688351.SH",
+      "name": "微电生理",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688360.SH",
+      "name": "德马科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688361.SH",
+      "name": "中科飞测",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688371.SH",
+      "name": "菲沃泰",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688372.SH",
+      "name": "伟测科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688378.SH",
+      "name": "奥来德",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688385.SH",
+      "name": "复旦微电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688386.SH",
+      "name": "泛亚微透",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688390.SH",
+      "name": "固德威",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688392.SH",
+      "name": "骄成超声",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688401.SH",
+      "name": "路维光电",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688411.SH",
+      "name": "海博思创",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688433.SH",
+      "name": "华曙高科",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688472.SH",
+      "name": "阿特斯",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688475.SH",
+      "name": "萤石网络",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688489.SH",
+      "name": "三未信安",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688498.SH",
+      "name": "源杰科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688502.SH",
+      "name": "茂莱光学",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688503.SH",
+      "name": "聚和材料",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688506.SH",
+      "name": "百利天恒",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688507.SH",
+      "name": "索辰科技",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688510.SH",
+      "name": "航亚科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688535.SH",
+      "name": "华海诚科",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688545.SH",
+      "name": "兴福电子",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688548.SH",
+      "name": "广钢气体",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688552.SH",
+      "name": "航天南湖",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688561.SH",
+      "name": "奇安信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688563.SH",
+      "name": "航材股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688577.SH",
+      "name": "浙海德曼",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688580.SH",
+      "name": "伟思医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688585.SH",
+      "name": "上纬新材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688593.SH",
+      "name": "新相微",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688599.SH",
+      "name": "天合光能",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688600.SH",
+      "name": "皖仪科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688611.SH",
+      "name": "杭州柯林",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688617.SH",
+      "name": "惠泰医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688622.SH",
+      "name": "*ST禾信",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688623.SH",
+      "name": "双元科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688626.SH",
+      "name": "翔宇医疗",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688629.SH",
+      "name": "华丰科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688630.SH",
+      "name": "芯碁微装",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688651.SH",
+      "name": "盛邦安全",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688652.SH",
+      "name": "京仪装备",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688676.SH",
+      "name": "金盘科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688678.SH",
+      "name": "福立旺",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688686.SH",
+      "name": "奥普特",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688689.SH",
+      "name": "银河微电",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688690.SH",
+      "name": "纳微科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688692.SH",
+      "name": "达梦数据",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688698.SH",
+      "name": "伟创电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688702.SH",
+      "name": "盛科通信",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688710.SH",
+      "name": "益诺思",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688719.SH",
+      "name": "爱科赛博",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688729.SH",
+      "name": "屹唐股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688758.SH",
+      "name": "赛分科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688767.SH",
+      "name": "博拓生物",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688776.SH",
+      "name": "国光电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688777.SH",
+      "name": "中控技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688778.SH",
+      "name": "厦钨新能",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688783.SH",
+      "name": "西安奕材",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688785.SH",
+      "name": "恒运昌",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688787.SH",
+      "name": "海天瑞声",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688795.SH",
+      "name": "摩尔线程",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688796.SH",
+      "name": "百奥赛图",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688797.SH",
+      "name": "臻宝科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688801.SH",
+      "name": "燧原科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688802.SH",
+      "name": "沐曦股份",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688808.SH",
+      "name": "联讯仪器",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688809.SH",
+      "name": "强一股份",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688820.SH",
+      "name": "盛合晶微",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688825.SH",
+      "name": "长鑫科技",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688826.SH",
+      "name": "频准激光",
+      "reason": "close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688827.SH",
+      "name": "钶锐锶",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688828.SH",
+      "name": "国仪公司-U",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688835.SH",
+      "name": "高凯技术",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "688836.SH",
+      "name": "宇树科技",
+      "reason": "ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "688981.SH",
+      "name": "中芯国际",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "689009.SH",
+      "name": "九号公司",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "832337.BJ",
+      "name": "环渤海",
+      "reason": "fetch_failed"
+    },
+    {
+      "code": "833394.BJ",
+      "name": "民士达",
+      "reason": "ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d"
+    },
+    {
+      "code": "833699.BJ",
+      "name": "联网科技",
+      "reason": "fetch_failed"
+    },
+    {
+      "code": "874387.BJ",
+      "name": "百英生物",
+      "reason": "fetch_failed"
+    },
+    {
+      "code": "920220.BJ",
+      "name": "朗信电气",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "920522.BJ",
+      "name": "纳科诺尔",
+      "reason": "golden_cross_5d"
+    },
+    {
+      "code": "920640.BJ",
+      "name": "富士达",
+      "reason": "ma6_above_ma18,golden_cross_5d"
+    }
+  ]
+}
