@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%231e88e5%22%2F%3E%3Cg%20fill%3D%22%23ffffff%22%3E%3Crect%20x%3D%227%22%20y%3D%2217%22%20width%3D%224%22%20height%3D%228%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2212%22%20width%3D%224%22%20height%3D%2213%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%2221%22%20y%3D%227%22%20width%3D%224%22%20height%3D%2218%22%20rx%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>康庄研究院 · 2026-12-22 江湖趋势榜</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,sans-serif;
+background:#f4f6f9;color:#1f2933;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 56px}
+.layout{display:flex;align-items:flex-start;min-height:100vh}
+.sidebar{position:sticky;top:0;align-self:flex-start;width:232px;flex:none;height:100vh;
+background:#12325b;color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:4px;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,sans-serif}
+.sidebar .brand{font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px;margin-bottom:18px;line-height:1.3}
+.sidebar .brand svg{flex:none}
+.sidebar .nav-sep{height:1px;background:rgba(255,255,255,.14);margin:4px 2px 12px}
+.nav-btn{padding:10px 14px;border-radius:10px;font-size:14px;color:#dbe6f3;min-height:40px;
+display:flex;align-items:center;transition:background .15s,color .15s}
+.nav-btn:hover{background:rgba(255,255,255,.12);color:#fff}
+.nav-btn.on{background:#1e88e5;color:#fff;font-weight:600}
+.main{flex:1;min-width:0}
+.hero{background:linear-gradient(135deg,#12325b,#1e6fa8 55%,#1e88e5);color:#fff;border-radius:0 0 20px 20px;
+padding:28px 16px 30px;margin-bottom:22px}
+.hero .inner{max-width:1120px;margin:0 auto}
+.hero h1{font-size:24px;font-weight:700;letter-spacing:.5px}
+.hero p{opacity:.86;font-size:14px;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px}
+.stat b{display:block;font-size:22px;line-height:1.2}
+.stat span{font-size:12px;opacity:.85}
+.sec{margin-top:26px}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sec-h h2{font-size:17px;font-weight:700}
+.sec-h .bar{width:4px;height:17px;border-radius:2px;background:#1e88e5}
+.sec-h .note{margin-left:auto;font-size:12px;color:#8494a6}
+.card{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(16,42,74,.07);padding:16px}
+.latest{border-left:4px solid #e53935}
+.latest .tag{display:inline-block;background:#ffebee;color:#c62828;font-size:12px;font-weight:600;
+padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.latest h3{font-size:20px;margin-bottom:6px}
+.latest p{color:#425466;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.portal{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.pcard{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(16,42,74,.07);padding:17px;display:block;
+border-left:4px solid #1e88e5;transition:transform .15s,box-shadow .15s}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(16,42,74,.12)}
+.pcard .ph{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.pcard .ph h3{font-size:16px;font-weight:700}
+.pcard .ph .go{margin-left:auto;font-size:12.5px;font-weight:600;color:#1e88e5}
+.pcard .pd{font-size:13px;color:#52606d;min-height:40px}
+.pcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.pcard .pm{display:flex;gap:13px;flex-wrap:wrap;font-size:12px;color:#7b8794;
+border-top:1px dashed #e5eaf0;margin-top:10px;padding-top:9px}
+.pcard .pm b{color:#1e88e5;font-size:13px}
+.pcard.off{opacity:.6;border-left-color:#b0bec5;pointer-events:none}
+.day{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(16,42,74,.07);padding:15px;display:block;
+transition:transform .15s,box-shadow .15s;border-top:3px solid #1e88e5}
+.day:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(16,42,74,.12)}
+.day .d{display:flex;align-items:baseline;gap:8px;margin-bottom:8px}
+.day .d b{font-size:17px}
+.day .d span{font-size:12px;color:#8494a6}
+.day .sum{font-size:13px;color:#52606d;height:60px;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.tag2{font-size:12px;padding:3px 9px;border-radius:6px;font-weight:600}
+.metrics{display:flex;gap:14px;font-size:12px;color:#7b8794;border-top:1px dashed #e5eaf0;padding-top:9px}
+.metrics b{color:#1e88e5;font-size:13px}
+.chart-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chart{width:100%;min-width:640px;height:auto;display:block}
+.ax{font-size:11px;fill:#8494a6}
+.bl{font-size:12.5px;fill:#3e4c59}
+.bv{font-size:12px;fill:#7b8794}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12px;color:#52606d}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{background:#f7f9fc;color:#52606d;font-weight:600;text-align:left;padding:10px;border-bottom:2px solid #e5eaf0;
+white-space:nowrap}
+td{padding:10px;border-bottom:1px solid #eef2f7;vertical-align:top}
+tr:hover td{background:#fafcff}
+.code{font-family:Consolas,Menlo,monospace;color:#1565c0;font-weight:600}
+.rank{display:inline-flex;width:22px;height:22px;border-radius:6px;background:#eef2f7;color:#52606d;
+align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.rank.t{background:#e53935;color:#fff}
+.search{width:100%;padding:11px 14px;border:1px solid #dfe6ee;border-radius:10px;font-size:16px;
+background:#fff;margin-bottom:12px;outline:none}
+.search:focus{border-color:#1e88e5}
+.empty{color:#8494a6;font-size:13px;padding:18px;text-align:center}
+.more-wrap{text-align:center;margin-top:12px}
+.more-btn{font-size:13px;font-weight:600;color:#1e88e5;background:#f5f9ff;
+border:1px solid #d6e4f5;border-radius:8px;padding:7px 18px;cursor:pointer;transition:background .15s}
+.more-btn:hover{background:#e8f2ff}
+.more-btn:active{transform:translateY(1px)}
+.onboard{text-align:center;padding:34px 20px}
+.onboard svg{margin-bottom:12px}
+.onboard h3{font-size:17px;margin-bottom:8px;color:#1f2933}
+.onboard p{font-size:13.5px;color:#52606d;max-width:520px;margin:0 auto 6px}
+.onboard .hint{font-size:12.5px;color:#8494a6;margin-top:10px}
+.foot{margin-top:30px;padding:16px;background:#fff8e1;border:1px solid #ffe082;border-radius:12px;
+font-size:12px;color:#7c5b00;line-height:1.75}
+.updated{text-align:center;color:#9aa5b1;font-size:12px;margin-top:14px}
+@media(max-width:768px){
+.layout{flex-direction:column}
+.sidebar{position:static;width:auto;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;
+padding:12px 14px;gap:8px}
+.sidebar .brand{margin-bottom:0;margin-right:auto}
+.sidebar .nav-sep{display:none}
+.nav-btn{flex:1 1 auto;justify-content:center;min-height:36px;padding:8px 12px}
+.stats{grid-template-columns:repeat(2,1fr)}
+.hero h1{font-size:20px}
+.wrap{padding:0 12px 40px}
+.grid{grid-template-columns:1fr}
+.day .sum{height:auto}
+th,td{padding:8px 7px;font-size:12.5px}
+}
+
+.conds{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-bottom:18px}
+.cond{background:#fff;border-radius:12px;padding:14px 16px;border-top:3px solid #c62828;
+box-shadow:0 1px 3px rgba(16,42,74,.07)}
+.cond b{display:block;font-size:14px;color:#1f2933;margin-bottom:6px}
+.cond span{font-size:12.5px;color:#607d8b}
+.search-bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.search-bar input{flex:1;max-width:420px;padding:8px 12px;border:1px solid #d6e4f5;
+border-radius:8px;font-size:13px;outline:none}
+.search-bar input:focus{border-color:#1e88e5;box-shadow:0 0 0 3px rgba(30,136,229,.12)}
+.search-bar span{font-size:12px;color:#8494a6}
+.tbl-wrap{overflow-x:auto;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(16,42,74,.07)}
+.tbl-wrap table{width:100%;border-collapse:collapse;white-space:nowrap}
+.tbl-wrap th{background:#f5f9ff;color:#37474f;font-size:12.5px;text-align:left;
+padding:10px 8px;border-bottom:1px solid #e3ecf7}
+.tbl-wrap td{font-size:12.5px;color:#37474f;padding:9px 8px;border-bottom:1px solid #f0f4f8}
+.tbl-wrap tr:hover td{background:#fafcff}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.up{color:#c62828;font-weight:700}
+.down{color:#2e7d32;font-weight:700}
+.empty{padding:32px 18px;text-align:center;color:#8494a6;font-size:14px;
+background:#fff;border-radius:12px}
+.funnel{background:#fff;border-radius:12px;padding:14px 18px}
+.fn-row{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:12.5px}
+.fn-name{width:180px;color:#455a64;flex-shrink:0}
+.fn-bar{flex:1;height:9px;background:#eef2f7;border-radius:5px;overflow:hidden}
+.fn-bar i{display:block;height:100%;background:linear-gradient(90deg,#90caf9,#1e88e5)}
+.fn-row b{width:34px;text-align:right;color:#37474f}
+.fn-pct{width:48px;text-align:right;color:#8494a6}
+.hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
+.hcard{display:block;background:#fff;border:1px solid #e5eaf0;border-top:3px solid #90caf9;
+border-radius:12px;padding:13px 14px;text-decoration:none;box-shadow:0 1px 3px rgba(16,42,74,.07);
+transition:transform .15s,box-shadow .15s}
+.hcard:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(16,42,74,.12)}
+.hcard.on{border-top-color:#c62828;background:linear-gradient(180deg,#fff8f8,#fff)}
+.hcard-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:10px}
+.hcard-date{font-size:14px;font-weight:700;color:#1f2933;
+font-family:ui-monospace,Menlo,Consolas,monospace}
+.hcard-badge{font-size:11px;font-weight:700;color:#fff;background:#c62828;
+border-radius:5px;padding:2px 7px;white-space:nowrap}
+.hcard-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.hcard-metrics b{display:block;font-size:17px;line-height:1.25;color:#1f2933}
+.hcard.on .hcard-metrics b:first-child{color:#c62828}
+.hcard-metrics span{font-size:11px;color:#8494a6}
+.hcard-foot{margin-top:10px;padding-top:9px;border-top:1px dashed #e8eef5;
+font-size:11px;color:#1e88e5;padding-right:40px}
+.hcard-item{position:relative}
+.hcard-json{position:absolute;right:12px;bottom:9px;font-size:10.5px;color:#8494a6;
+background:#f5f9ff;border-radius:4px;padding:1px 5px;text-decoration:none}
+.hcard-json:hover{color:#1e88e5;background:#e8f2ff}
+.back-link{display:inline-block;background:#fff;border:1px solid #d6e4f5;border-radius:8px;
+padding:8px 14px;font-size:13px;color:#1e88e5;font-weight:600;text-decoration:none}
+.back-link:hover{background:#f5f9ff}
+@media(max-width:768px){.fn-name{width:120px}.conds{grid-template-columns:1fr}
+.hcards{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}
+</style></head><body><div class="layout"><aside class="sidebar"><div class="brand"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>康庄研究院</div><div class="nav-sep"></div><a class="nav-btn" href="../index.html">康庄大厅</a><a class="nav-btn" href="../news.html">江湖传闻</a><a class="nav-btn" href="../futures.html">期货收盘</a><a class="nav-btn" href="../scores/index.html">江湖龙虎榜</a><a class="nav-btn" href="../roundtable.html">组合圆桌</a><a class="nav-btn" href="../techjudge.html">技术面判断</a><a class="nav-btn on" href="../trend.html">江湖趋势榜</a></aside><div class="main"><div class="hero"><div class="inner"><h1>江湖趋势榜 · 2026-12-22</h1><p>往期归档 · 星球股票池二次精选 · MA6×MA18 金叉趋势 · 池来源 2026-12-22 · 数据截至 2026-12-22 · 行情源 东方财富 push2his → 新浪日K 兜底</p><div class="stats"><div class="stat"><b>25</b><span>本期入选</span></div><div class="stat"><b>391</b><span>池内标的</span></div><div class="stat"><b>6.4%</b><span>入选率</span></div><div class="stat"><b>2026-12-22</b><span>数据截至</span></div></div></div></div><div class="wrap"><div class="sec"><a class="back-link" href="../trend.html">← 返回最新一期江湖趋势榜</a></div><div class="sec"><div class="sec-h"><i class="bar"></i><h2>四条件口径</h2><span class="note">全部满足才入选 · 前复权日 K</span></div><div class="conds"><div class="cond"><b>① MA18 保持向上</b><span>MA18(T) &gt; MA18(T-1)，连续 1 日</span></div><div class="cond"><b>② MA6 在 MA18 上方</b><span>MA6(T) &gt; MA18(T)</span></div><div class="cond"><b>③ 收盘价在 MA18 上方</b><span>Close(T) &gt; MA18(T)</span></div><div class="cond"><b>④ 近 5 日金叉</b><span>MA6 上穿 MA18（回看 5 个交易日）</span></div></div></div><div class="sec"><div class="sec-h"><i class="bar"></i><h2>入选清单</h2><span class="note">按金叉新近度排序 · 本地搜索</span></div><div class="search-bar"><input id="trendSearch" type="search" placeholder="输入代码 / 名称 / 主题过滤…" autocomplete="off"><span id="trendCount"></span></div><div class="tbl-wrap"><table id="trendTable"><thead><tr><th>代码</th><th>名称</th><th>主题</th><th>收盘</th><th>MA6</th><th>MA18</th><th>MA18Δ</th><th>金叉日</th><th>距今</th><th>BIAS6</th><th>BIAS18</th></tr></thead><tbody><tr data-k="603259.sh 药明康德 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">603259.SH</td><td><b>药明康德</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">156.20</td><td class="mono">152.32</td><td class="mono">151.55</td><td class="mono up">+0.5111</td><td class="mono">2026-12-22</td><td>0</td><td class="mono up">+2.55</td><td class="mono up">+3.07</td></tr><tr data-k="300433.sz 蓝思科技 物理ai与人形机器人t链量产：灵巧手、丝杠、轻量化全面兑现"><td class="mono">300433.SZ</td><td><b>蓝思科技</b></td><td>物理AI与人形机器人T链量产：灵巧手、丝杠、轻量化全面兑现</td><td class="mono">25.08</td><td class="mono">24.15</td><td class="mono">24.11</td><td class="mono up">+0.1661</td><td class="mono">2026-12-22</td><td>0</td><td class="mono up">+3.87</td><td class="mono up">+4.04</td></tr><tr data-k="000566.sz 海南海药 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">000566.SZ</td><td><b>海南海药</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">3.95</td><td class="mono">3.66</td><td class="mono">3.64</td><td class="mono up">+0.0244</td><td class="mono">2026-12-22</td><td>0</td><td class="mono up">+7.87</td><td class="mono up">+8.40</td></tr><tr data-k="301047.sz 义翘神州 match法案两院通过、半导体设备管制收紧与光刻/零部件国产替代"><td class="mono">301047.SZ</td><td><b>义翘神州</b></td><td>MATCH法案两院通过、半导体设备管制收紧与光刻/零部件国产替代</td><td class="mono">109.18</td><td class="mono">92.73</td><td class="mono">88.72</td><td class="mono up">+1.6478</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+17.74</td><td class="mono up">+23.06</td></tr><tr data-k="688131.sh 皓元医药 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">688131.SH</td><td><b>皓元医药</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">108.80</td><td class="mono">95.81</td><td class="mono">91.43</td><td class="mono up">+1.3411</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+13.55</td><td class="mono up">+19.00</td></tr><tr data-k="301080.sz 百普赛斯 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">301080.SZ</td><td><b>百普赛斯</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">87.91</td><td class="mono">78.51</td><td class="mono">75.76</td><td class="mono up">+0.9889</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+11.97</td><td class="mono up">+16.04</td></tr><tr data-k="688073.sh 毕得医药 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">688073.SH</td><td><b>毕得医药</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">71.04</td><td class="mono">65.58</td><td class="mono">63.62</td><td class="mono up">+0.6994</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+8.32</td><td class="mono up">+11.66</td></tr><tr data-k="603039.sh 泛微网络 ai网络安全与抗量子密码：ai攻击跃升推升安全预算"><td class="mono">603039.SH</td><td><b>泛微网络</b></td><td>AI网络安全与抗量子密码：AI攻击跃升推升安全预算</td><td class="mono">35.25</td><td class="mono">32.85</td><td class="mono">32.54</td><td class="mono up">+0.3594</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+7.30</td><td class="mono up">+8.33</td></tr><tr data-k="688202.sh 美迪西 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">688202.SH</td><td><b>美迪西</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">69.15</td><td class="mono">68.54</td><td class="mono">68.21</td><td class="mono up">+0.3361</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+0.89</td><td class="mono up">+1.38</td></tr><tr data-k="603127.sh 昭衍新药 match法案两院通过、半导体设备管制收紧与光刻/零部件国产替代"><td class="mono">603127.SH</td><td><b>昭衍新药</b></td><td>MATCH法案两院通过、半导体设备管制收紧与光刻/零部件国产替代</td><td class="mono">39.40</td><td class="mono">38.46</td><td class="mono">38.42</td><td class="mono up">+0.3206</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+2.44</td><td class="mono up">+2.55</td></tr><tr data-k="301333.sz 诺思格 cxo与aidd上游：claude conjectures点燃湿实验验证飞轮"><td class="mono">301333.SZ</td><td><b>诺思格</b></td><td>CXO与AIDD上游：Claude Conjectures点燃湿实验验证飞轮</td><td class="mono">50.86</td><td class="mono">49.74</td><td class="mono">49.50</td><td class="mono up">+0.2633</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+2.24</td><td class="mono up">+2.76</td></tr><tr data-k="600588.sh 用友网络 国产大模型性价比竞赛、词元工厂与昇腾国产算力链"><td class="mono">600588.SH</td><td><b>用友网络</b></td><td>国产大模型性价比竞赛、词元工厂与昇腾国产算力链</td><td class="mono">9.64</td><td class="mono">8.70</td><td class="mono">8.55</td><td class="mono up">+0.1133</td><td class="mono">2026-12-21</td><td>1</td><td class="mono up">+10.78</td><td class="mono up">+12.73</td></tr><tr data-k="688608.sh 恒玄科技 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">688608.SH</td><td><b>恒玄科技</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">132.20</td><td class="mono">127.19</td><td class="mono">120.13</td><td class="mono up">+1.6656</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+3.94</td><td class="mono up">+10.05</td></tr><tr data-k="601689.sh 拓普集团 物理ai与人形机器人t链量产：灵巧手、丝杠、轻量化全面兑现"><td class="mono">601689.SH</td><td><b>拓普集团</b></td><td>物理AI与人形机器人T链量产：灵巧手、丝杠、轻量化全面兑现</td><td class="mono">52.50</td><td class="mono">51.96</td><td class="mono">50.28</td><td class="mono up">+0.3839</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+1.03</td><td class="mono up">+4.41</td></tr><tr data-k="301575.sz 艾芬达 其他"><td class="mono">301575.SZ</td><td><b>艾芬达</b></td><td>其他</td><td class="mono">34.66</td><td class="mono">33.73</td><td class="mono">32.04</td><td class="mono up">+0.2117</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+2.77</td><td class="mono up">+8.19</td></tr><tr data-k="300638.sz 广和通 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">300638.SZ</td><td><b>广和通</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">19.24</td><td class="mono">19.13</td><td class="mono">18.05</td><td class="mono up">+0.1878</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+0.57</td><td class="mono up">+6.60</td></tr><tr data-k="688772.sh 珠海冠宇 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">688772.SH</td><td><b>珠海冠宇</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">16.23</td><td class="mono">15.56</td><td class="mono">14.86</td><td class="mono up">+0.1783</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+4.31</td><td class="mono up">+9.24</td></tr><tr data-k="605488.sh 福莱新材 物理ai与人形机器人t链量产：灵巧手、丝杠、轻量化全面兑现"><td class="mono">605488.SH</td><td><b>福莱新材</b></td><td>物理AI与人形机器人T链量产：灵巧手、丝杠、轻量化全面兑现</td><td class="mono">53.96</td><td class="mono">53.77</td><td class="mono">51.66</td><td class="mono up">+0.1150</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+0.36</td><td class="mono up">+4.45</td></tr><tr data-k="002594.sz 比亚迪 光模块砍单证伪与光芯片/cpo高景气，硅片存储涨价共振"><td class="mono">002594.SZ</td><td><b>比亚迪</b></td><td>光模块砍单证伪与光芯片/CPO高景气，硅片存储涨价共振</td><td class="mono">74.66</td><td class="mono">75.08</td><td class="mono">74.46</td><td class="mono up">+0.0578</td><td class="mono">2026-12-17</td><td>3</td><td class="mono down">-0.55</td><td class="mono up">+0.27</td></tr><tr data-k="002129.sz tcl中环 大消费扩容提质：零售药店/中药、宠物食品、扫地机与家用医疗"><td class="mono">002129.SZ</td><td><b>TCL中环</b></td><td>大消费扩容提质：零售药店/中药、宠物食品、扫地机与家用医疗</td><td class="mono">8.12</td><td class="mono">7.99</td><td class="mono">7.89</td><td class="mono up">+0.0411</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+1.61</td><td class="mono up">+2.97</td></tr><tr data-k="002662.sz 峰璟股份 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">002662.SZ</td><td><b>峰璟股份</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">2.77</td><td class="mono">2.58</td><td class="mono">2.56</td><td class="mono up">+0.0167</td><td class="mono">2026-12-17</td><td>3</td><td class="mono up">+7.50</td><td class="mono up">+8.39</td></tr><tr data-k="002850.sz 科达利 gpt-ada与voyager计划：通用大模型向芯片设计、ai编程与物理世界外溢"><td class="mono">002850.SZ</td><td><b>科达利</b></td><td>GPT-Ada与Voyager计划：通用大模型向芯片设计、AI编程与物理世界外溢</td><td class="mono">158.82</td><td class="mono">159.48</td><td class="mono">153.77</td><td class="mono up">+1.1300</td><td class="mono">2026-12-16</td><td>4</td><td class="mono down">-0.41</td><td class="mono up">+3.28</td></tr><tr data-k="300473.sz 德尔股份 物理ai与人形机器人t链量产：灵巧手、丝杠、轻量化全面兑现"><td class="mono">300473.SZ</td><td><b>德尔股份</b></td><td>物理AI与人形机器人T链量产：灵巧手、丝杠、轻量化全面兑现</td><td class="mono">60.65</td><td class="mono">54.40</td><td class="mono">50.32</td><td class="mono up">+0.9250</td><td class="mono">2026-12-16</td><td>4</td><td class="mono up">+11.49</td><td class="mono up">+20.53</td></tr><tr data-k="000951.sz 中国重汽 重卡与商用车出海：中国重汽2026销量破50万辆，2027目标56万辆"><td class="mono">000951.SZ</td><td><b>中国重汽</b></td><td>重卡与商用车出海：中国重汽2026销量破50万辆，2027目标56万辆</td><td class="mono">20.16</td><td class="mono">19.70</td><td class="mono">19.11</td><td class="mono up">+0.0278</td><td class="mono">2026-12-16</td><td>4</td><td class="mono up">+2.34</td><td class="mono up">+5.52</td></tr><tr data-k="600985.sh 淮北矿业 出口链韧性、消费电子涨价、海外储能大单与海工液冷"><td class="mono">600985.SH</td><td><b>淮北矿业</b></td><td>出口链韧性、消费电子涨价、海外储能大单与海工液冷</td><td class="mono">14.16</td><td class="mono">14.37</td><td class="mono">14.09</td><td class="mono up">+0.0006</td><td class="mono">2026-12-16</td><td>4</td><td class="mono down">-1.46</td><td class="mono up">+0.51</td></tr></tbody></table></div></div><div class="sec"><div class="sec-h"><i class="bar"></i><h2>筛选漏斗</h2><span class="note">未入选原因分布 · 合计 366 只</span></div><div class="funnel"><div class="fn-row"><span class="fn-name">近 5 日无金叉</span><span class="fn-bar"><i style="width:54.4%"></i></span><b>199</b><span class="fn-pct">54.4%</span></div><div class="fn-row"><span class="fn-name">ma6_above_ma18,close_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:23.0%"></i></span><b>84</b><span class="fn-pct">23.0%</span></div><div class="fn-row"><span class="fn-name">ma18_up,ma6_above_ma18,close_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:8.5%"></i></span><b>31</b><span class="fn-pct">8.5%</span></div><div class="fn-row"><span class="fn-name">close_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:5.5%"></i></span><b>20</b><span class="fn-pct">5.5%</span></div><div class="fn-row"><span class="fn-name">ma6_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:5.5%"></i></span><b>20</b><span class="fn-pct">5.5%</span></div><div class="fn-row"><span class="fn-name">MA18 未走高</span><span class="fn-bar"><i style="width:1.1%"></i></span><b>4</b><span class="fn-pct">1.1%</span></div><div class="fn-row"><span class="fn-name">ma18_up,ma6_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:0.5%"></i></span><b>2</b><span class="fn-pct">0.5%</span></div><div class="fn-row"><span class="fn-name">ma6_above_ma18,close_above_ma18</span><span class="fn-bar"><i style="width:0.5%"></i></span><b>2</b><span class="fn-pct">0.5%</span></div><div class="fn-row"><span class="fn-name">收盘价未在 MA18 上方</span><span class="fn-bar"><i style="width:0.3%"></i></span><b>1</b><span class="fn-pct">0.3%</span></div><div class="fn-row"><span class="fn-name">ma18_up,ma6_above_ma18,close_above_ma18</span><span class="fn-bar"><i style="width:0.3%"></i></span><b>1</b><span class="fn-pct">0.3%</span></div><div class="fn-row"><span class="fn-name">ma18_up,close_above_ma18,golden_cross_5d</span><span class="fn-bar"><i style="width:0.3%"></i></span><b>1</b><span class="fn-pct">0.3%</span></div><div class="fn-row"><span class="fn-name">MA6 未在 MA18 上方</span><span class="fn-bar"><i style="width:0.3%"></i></span><b>1</b><span class="fn-pct">0.3%</span></div></div></div><div class="foot"><b>免责声明</b><br>本站内容由 AI 基于公开数据自动汇总整理，仅用于个人研究与信息留档，不构成任何投资建议。所涉个股仅为信息提及，不代表推荐；数据可能存在提取误差，请以上市公司公告及权威数据源为准。据此操作，风险自负。</div><p class="updated">最后更新：2026-12-23 09:43</p></div><script>
+(function(){
+  var inp=document.getElementById('trendSearch'); if(!inp) return;
+  var rows=[].slice.call(document.querySelectorAll('#trendTable tbody tr'));
+  var cnt=document.getElementById('trendCount');
+  function apply(){
+    var q=inp.value.trim().toLowerCase(); var n=0;
+    rows.forEach(function(r){ var ok=!q||(r.getAttribute('data-k')||'').indexOf(q)>=0;
+      r.style.display=ok?'':'none'; if(ok)n++; });
+    if(cnt)cnt.textContent='显示 '+n+' / '+rows.length;
+  }
+  inp.addEventListener('input',apply); apply();
+})();
+</script></div></div></body></html>
