@@ -8,12 +8,13 @@
  * 重要：站点部署在 GitHub Pages 子路径（如 /research-overview/），SITE_ROOT 必须运行时推导，
  * 不能写死 "/"，否则子目录下的链接全部 404。
  *
- * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/期货收盘/江湖龙虎榜/组合圆桌/技术面判断/江湖趋势榜/精选池）。
+ * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/期货收盘/江湖龙虎榜/组合圆桌/技术面判断/江湖趋势榜）。
+ * 2026-12-25：精选池从导航移除，入选清单内嵌康庄大厅，入选清单/剔除明细并列进江湖趋势榜。
  */
 (function(){
   'use strict';
 
-  // 8 个导航项（与 site_skin.NAV_ITEMS 一致）。href 仅写相对站点根的文件名，
+  // 7 个导航项（与 site_skin.NAV_ITEMS 一致）。href 仅写相对站点根的文件名，
   // 实际链接由 getSiteRoot() 拼出，兼容子路径部署。
   var items = [
     {key:'index',      text:'康庄大厅',   href:'index.html'},
@@ -22,8 +23,7 @@
     {key:'scores',     text:'江湖龙虎榜', href:'scores/index.html'},
     {key:'roundtable', text:'组合圆桌',   href:'roundtable.html'},
     {key:'techjudge',  text:'技术面判断', href:'techjudge.html'},
-    {key:'trend',      text:'江湖趋势榜', href:'trend.html'},
-    {key:'selected',   text:'精选池',     href:'selected.html'}
+    {key:'trend',      text:'江湖趋势榜', href:'trend.html'}
   ];
 
   // 站点根目录：运行时推导，兼容 GitHub Pages 子路径部署
@@ -50,12 +50,11 @@
     if (/\/roundtable(\.html)?$/.test(path)) return 'roundtable';
     if (/\/techjudge(\.html)?$/.test(path)) return 'techjudge';
     if (/\/trend(\.html)?$/.test(path)) return 'trend';
-    if (/\/selected(\.html)?$/.test(path)) return 'selected';
     return 'index';
   }
   var ACTIVE = activeKey();
 
-  // —— 工具：构造 sidebar <aside> HTML（8 链接 + brand）——
+  // —— 工具：构造 sidebar <aside> HTML（7 链接 + brand）——
   function sidebarHTML(){
     var btns = items.map(function(it){
       var cls = 'nav-btn' + (it.key===ACTIVE ? ' on' : '');
