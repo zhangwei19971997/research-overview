@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "strategy": "金叉四条件 × 近三年归母净利润为正",
+    "source_file": "C:/Users/Administrator/.workbuddy/sites/research-overview/data/jianghu_trend.json",
+    "source_as_of": "2026-12-24",
+    "source_pool_date": "2026-12-24",
+    "generated_at": "2026-12-25 09:53:43",
+    "fiscal_years": [
+      2023,
+      2024,
+      2025
+    ],
+    "profit_field": "PARENT_NETPROFIT（归母净利润，元）",
+    "min_profit_yuan": 0.0,
+    "financial_source": "东方财富 datacenter RPT_LICO_FN_CPD 年报（含缓存）",
+    "base_pool_size": 15,
+    "selected_size": 9,
+    "funnel": {
+      "nonpositive_profit(2023,2024,2025)": 1,
+      "nonpositive_profit(2023)": 1,
+      "nonpositive_profit(2024)": 1,
+      "nonpositive_profit(2024,2025)": 2,
+      "nonpositive_profit(2025)": 1
+    },
+    "xlsx": "C:/Users/Administrator/Desktop/股票趋势精选池.xlsx"
+  },
+  "stocks": [
+    {
+      "code": "301550.SZ",
+      "name": "斯菱智驱",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 138.92,
+      "ma6": 124.393,
+      "ma18": 123.797,
+      "ma18_prev": 123.312,
+      "ma18_delta": 0.4844,
+      "bias6": 11.68,
+      "bias18": 12.22,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 149742021.02,
+        "2024": 190034942.54,
+        "2025": 172601709.56
+      },
+      "net_profit_yi": {
+        "2023": 1.5,
+        "2024": 1.9,
+        "2025": 1.73
+      },
+      "revenue_yuan": {
+        "2023": 738122845.09,
+        "2024": 774328159.54,
+        "2025": 788172426.22
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "603297.SH",
+      "name": "永新光学",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 113.88,
+      "ma6": 103.518,
+      "ma18": 101.873,
+      "ma18_prev": 101.433,
+      "ma18_delta": 0.4394,
+      "bias6": 10.01,
+      "bias18": 11.79,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 235350026.6,
+        "2024": 208581671.37,
+        "2025": 219859224.58
+      },
+      "net_profit_yi": {
+        "2023": 2.35,
+        "2024": 2.09,
+        "2025": 2.2
+      },
+      "revenue_yuan": {
+        "2023": 854125434.83,
+        "2024": 891764360.92,
+        "2025": 965321754.62
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 88.2,
+      "ma6": 77.79,
+      "ma18": 77.103,
+      "ma18_prev": 76.764,
+      "ma18_delta": 0.3389,
+      "bias6": 13.38,
+      "bias18": 14.39,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 126649029.68,
+        "2024": 69671087.19,
+        "2025": 89120437.06
+      },
+      "net_profit_yi": {
+        "2023": 1.27,
+        "2024": 0.7,
+        "2025": 0.89
+      },
+      "revenue_yuan": {
+        "2023": 883270113.96,
+        "2024": 1032610976.57,
+        "2025": 1100854220.46
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "300829.SZ",
+      "name": "金丹科技",
+      "theme": "机器人扩产设备与工业母机：27年真实交付100万台",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 38.75,
+      "ma6": 35.13,
+      "ma18": 34.545,
+      "ma18_prev": 34.448,
+      "ma18_delta": 0.0972,
+      "bias6": 10.3,
+      "bias18": 12.17,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 85230195.58,
+        "2024": 37491241.9,
+        "2025": 114693581.85
+      },
+      "net_profit_yi": {
+        "2023": 0.85,
+        "2024": 0.37,
+        "2025": 1.15
+      },
+      "revenue_yuan": {
+        "2023": 1418129886.71,
+        "2024": 1505361017.89,
+        "2025": 1614124043.76
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "603221.SH",
+      "name": "爱丽家居",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 17.06,
+      "ma6": 15.117,
+      "ma18": 14.903,
+      "ma18_prev": 14.825,
+      "ma18_delta": 0.0783,
+      "bias6": 12.86,
+      "bias18": 14.47,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 77889114.01,
+        "2024": 137930390.43,
+        "2025": 17177733.04
+      },
+      "net_profit_yi": {
+        "2023": 0.78,
+        "2024": 1.38,
+        "2025": 0.17
+      },
+      "revenue_yuan": {
+        "2023": 1175971900.78,
+        "2024": 1308902435.6,
+        "2025": 1126531221.35
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "001326.SZ",
+      "name": "联域股份",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 63.88,
+      "ma6": 60.058,
+      "ma18": 58.817,
+      "ma18_prev": 58.693,
+      "ma18_delta": 0.1239,
+      "bias6": 6.36,
+      "bias18": 8.61,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 153255091.54,
+        "2024": 101324560.12,
+        "2025": 25338239.07
+      },
+      "net_profit_yi": {
+        "2023": 1.53,
+        "2024": 1.01,
+        "2025": 0.25
+      },
+      "revenue_yuan": {
+        "2023": 1381650163.55,
+        "2024": 1470726539.4,
+        "2025": 1537751593.44
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "000408.SZ",
+      "name": "藏格矿业",
+      "theme": "Optimus周产爬坡与T链核心零部件平台化",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 64.64,
+      "ma6": 62.82,
+      "ma18": 62.303,
+      "ma18_prev": 62.212,
+      "ma18_delta": 0.0911,
+      "bias6": 2.9,
+      "bias18": 3.75,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 3419880869.14,
+        "2024": 2579985938.8,
+        "2025": 3852353240.98
+      },
+      "net_profit_yi": {
+        "2023": 34.2,
+        "2024": 25.8,
+        "2025": 38.52
+      },
+      "revenue_yuan": {
+        "2023": 5225721163.41,
+        "2024": 3250800389.88,
+        "2025": 3576752605.97
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "002172.SZ",
+      "name": "澳洋健康",
+      "theme": "GPT-Ada点燃Physical-RSI，宇树G1-D部署态与垂类应用落地",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 5.34,
+      "ma6": 4.902,
+      "ma18": 4.746,
+      "ma18_prev": 4.744,
+      "ma18_delta": 0.0011,
+      "bias6": 8.94,
+      "bias18": 12.53,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 49681623.57,
+        "2024": 40561915.31,
+        "2025": 41291338.02
+      },
+      "net_profit_yi": {
+        "2023": 0.5,
+        "2024": 0.41,
+        "2025": 0.41
+      },
+      "revenue_yuan": {
+        "2023": 2173767566.03,
+        "2024": 2009775237.99,
+        "2025": 1806837366.11
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    },
+    {
+      "code": "002389.SZ",
+      "name": "航天彩虹",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 16.73,
+      "ma6": 16.48,
+      "ma18": 15.833,
+      "ma18_prev": 15.814,
+      "ma18_delta": 0.0189,
+      "bias6": 1.52,
+      "bias18": 5.66,
+      "cross_date": "2026-12-22",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina",
+      "net_profit_yuan": {
+        "2023": 153466619.41,
+        "2024": 88176251.42,
+        "2025": 26934376.0
+      },
+      "net_profit_yi": {
+        "2023": 1.53,
+        "2024": 0.88,
+        "2025": 0.27
+      },
+      "revenue_yuan": {
+        "2023": 2866323992.87,
+        "2024": 2566926356.04,
+        "2025": 2930470691.25
+      },
+      "financial_source": "eastmoney/RPT_LICO_FN_CPD"
+    }
+  ],
+  "rejected": [
+    {
+      "code": "600579.SH",
+      "name": "中化装备",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "cross_date": "2026-12-24",
+      "reason": "nonpositive_profit(2023,2024,2025)",
+      "net_profit_yuan": {
+        "2023": -2768281552.97,
+        "2024": -2201510581.63,
+        "2025": -118240999.64
+      }
+    },
+    {
+      "code": "688265.SH",
+      "name": "南模生物",
+      "theme": "GPT-Ada点燃Physical-RSI，宇树G1-D部署态与垂类应用落地",
+      "cross_date": "2026-12-23",
+      "reason": "nonpositive_profit(2023)",
+      "net_profit_yuan": {
+        "2023": -20582607.05,
+        "2024": 6495504.05,
+        "2025": 31436529.76
+      }
+    },
+    {
+      "code": "002292.SZ",
+      "name": "奥飞娱乐",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "cross_date": "2026-12-23",
+      "reason": "nonpositive_profit(2024)",
+      "net_profit_yuan": {
+        "2023": 93642611.74,
+        "2024": -285288015.74,
+        "2025": 71874775.76
+      }
+    },
+    {
+      "code": "688137.SH",
+      "name": "近岸蛋白",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "cross_date": "2026-12-22",
+      "reason": "nonpositive_profit(2024,2025)",
+      "net_profit_yuan": {
+        "2023": 12843572.51,
+        "2024": -54416282.1,
+        "2025": -77783391.56
+      }
+    },
+    {
+      "code": "002021.SZ",
+      "name": "中捷资源",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "cross_date": "2026-12-22",
+      "reason": "nonpositive_profit(2025)",
+      "net_profit_yuan": {
+        "2023": 594637601.74,
+        "2024": 17684681.3,
+        "2025": -3660990.3
+      }
+    },
+    {
+      "code": "301231.SZ",
+      "name": "荣信文化",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "cross_date": "2026-12-18",
+      "reason": "nonpositive_profit(2024,2025)",
+      "net_profit_yuan": {
+        "2023": 9960465.8,
+        "2024": -44352080.29,
+        "2025": -18136057.21
+      }
+    }
+  ]
+}
