@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T02:06:39",
+ "generated_at": "2026-12-28T02:07:42",
  "source_pool": "data/roundtable_pool.json",
- "pool_periods": 103,
+ "pool_periods": 104,
  "pool_window": {
   "from": "2026-08-04",
-  "to": "2026-12-24"
+  "to": "2026-12-25"
  },
  "config": {
   "init_capital": 0,
@@ -23,18 +23,18 @@
    "buy": "入池第2个交易日开盘价",
    "sell": "入池第3个交易日收盘价",
    "stats": {
-    "trades": 301,
-    "wins": 136,
-    "losses": 163,
-    "win_rate": 45.2,
-    "pl_ratio": 1.31,
-    "avg_win": 662.92,
-    "avg_loss": 504.9,
-    "total_pnl": 7859.0,
-    "deployed": 3010000.0,
-    "total_return_pct": 0.26,
+    "trades": 304,
+    "wins": 138,
+    "losses": 164,
+    "win_rate": 45.4,
+    "pl_ratio": 1.33,
+    "avg_win": 669.8,
+    "avg_loss": 504.2,
+    "total_pnl": 9745.0,
+    "deployed": 3040000.0,
+    "total_return_pct": 0.32,
     "max_drawdown_amt": 27308.0,
-    "max_drawdown_pct": 0.91,
+    "max_drawdown_pct": 0.9,
     "max_drawdown_at": "2026-11-25",
     "best_trade": 3912.0,
     "worst_trade": -1927.0
@@ -140,7 +140,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "equity": [
     0.0,
@@ -243,7 +244,8 @@
     8579.0,
     6673.0,
     5773.0,
-    7859.0
+    7859.0,
+    9745.0
    ],
    "benchmark": {
     "name": "中证800",
@@ -353,10 +355,11 @@
      -1501.22,
      -1501.22,
      -1501.22,
+     -1501.22,
      -1501.22
     ],
     "total_return_pct": -0.05,
-    "excess_return_pct": 0.31
+    "excess_return_pct": 0.37
    },
    "daily": [
     {
@@ -957,6 +960,12 @@
      "date": "2026-12-22",
      "day_pnl": 2086.0,
      "cum_pnl": 7859.0,
+     "n": 3
+    },
+    {
+     "date": "2026-12-23",
+     "day_pnl": 1886.0,
+     "cum_pnl": 9745.0,
      "n": 3
     }
    ],
@@ -3368,6 +3377,30 @@
      "ret_pct": 3.74,
      "pnl": 374.0,
      "cum_pnl": 7859.0
+    },
+    {
+     "code": "002889",
+     "name": "东方嘉盛",
+     "entry_date": "2026-12-23",
+     "ret_pct": 10.42,
+     "pnl": 1042.0,
+     "cum_pnl": 8901.0
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "entry_date": "2026-12-23",
+     "ret_pct": 12.34,
+     "pnl": 1234.0,
+     "cum_pnl": 10135.0
+    },
+    {
+     "code": "688203",
+     "name": "海正生材",
+     "entry_date": "2026-12-23",
+     "ret_pct": -3.9,
+     "pnl": -390.0,
+     "cum_pnl": 9745.0
     }
    ]
   },
@@ -3379,18 +3412,18 @@
    "buy": "入池第2个交易日开盘价",
    "sell": "入池第4个交易日收盘价",
    "stats": {
-    "trades": 298,
-    "wins": 135,
-    "losses": 163,
-    "win_rate": 45.3,
-    "pl_ratio": 1.27,
-    "avg_win": 818.04,
-    "avg_loss": 642.86,
-    "total_pnl": 5649.0,
-    "deployed": 2980000.0,
-    "total_return_pct": 0.19,
+    "trades": 301,
+    "wins": 137,
+    "losses": 164,
+    "win_rate": 45.5,
+    "pl_ratio": 1.29,
+    "avg_win": 824.48,
+    "avg_loss": 639.45,
+    "total_pnl": 8085.0,
+    "deployed": 3010000.0,
+    "total_return_pct": 0.27,
     "max_drawdown_amt": 33035.0,
-    "max_drawdown_pct": 1.11,
+    "max_drawdown_pct": 1.1,
     "max_drawdown_at": "2026-11-24",
     "best_trade": 6422.0,
     "worst_trade": -2483.0
@@ -3495,7 +3528,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "equity": [
     0.0,
@@ -3597,7 +3631,8 @@
     8607.0,
     8321.0,
     5965.0,
-    5649.0
+    5649.0,
+    8085.0
    ],
    "benchmark": {
     "name": "中证800",
@@ -3706,10 +3741,11 @@
      -1501.22,
      -1501.22,
      -1501.22,
+     -1501.22,
      -1501.22
     ],
     "total_return_pct": -0.05,
-    "excess_return_pct": 0.24
+    "excess_return_pct": 0.32
    },
    "daily": [
     {
@@ -4304,6 +4340,12 @@
      "date": "2026-12-21",
      "day_pnl": -316.0,
      "cum_pnl": 5649.0,
+     "n": 3
+    },
+    {
+     "date": "2026-12-22",
+     "day_pnl": 2436.0,
+     "cum_pnl": 8085.0,
      "n": 3
     }
    ],
@@ -6691,6 +6733,30 @@
      "ret_pct": 1.49,
      "pnl": 149.0,
      "cum_pnl": 5649.0
+    },
+    {
+     "code": "000700",
+     "name": "模塑科技",
+     "entry_date": "2026-12-22",
+     "ret_pct": 9.22,
+     "pnl": 922.0,
+     "cum_pnl": 6571.0
+    },
+    {
+     "code": "000837",
+     "name": "秦川机床",
+     "entry_date": "2026-12-22",
+     "ret_pct": 15.97,
+     "pnl": 1597.0,
+     "cum_pnl": 8168.0
+    },
+    {
+     "code": "688215",
+     "name": "瑞晟智能",
+     "entry_date": "2026-12-22",
+     "ret_pct": -0.83,
+     "pnl": -83.0,
+     "cum_pnl": 8085.0
     }
    ]
   },
@@ -6702,18 +6768,18 @@
    "buy": "入池第2个交易日开盘价",
    "sell": "入池第6个交易日收盘价",
    "stats": {
-    "trades": 292,
-    "wins": 125,
-    "losses": 167,
-    "win_rate": 42.8,
-    "pl_ratio": 1.06,
-    "avg_win": 965.78,
-    "avg_loss": 907.01,
-    "total_pnl": -30749.0,
-    "deployed": 2920000.0,
-    "total_return_pct": -1.05,
+    "trades": 295,
+    "wins": 126,
+    "losses": 169,
+    "win_rate": 42.7,
+    "pl_ratio": 1.05,
+    "avg_win": 966.11,
+    "avg_loss": 918.75,
+    "total_pnl": -33538.0,
+    "deployed": 2950000.0,
+    "total_return_pct": -1.14,
     "max_drawdown_amt": 71749.0,
-    "max_drawdown_pct": 2.46,
+    "max_drawdown_pct": 2.43,
     "max_drawdown_at": "2026-12-04",
     "best_trade": 4475.0,
     "worst_trade": -3536.0
@@ -6816,7 +6882,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "equity": [
     0.0,
@@ -6916,7 +6983,8 @@
     -36297.0,
     -30597.0,
     -31775.0,
-    -30749.0
+    -30749.0,
+    -33538.0
    ],
    "benchmark": {
     "name": "中证800",
@@ -7023,10 +7091,11 @@
      -1501.22,
      -1501.22,
      -1501.22,
+     -1501.22,
      -1501.22
     ],
     "total_return_pct": -0.05,
-    "excess_return_pct": -1.0
+    "excess_return_pct": -1.09
    },
    "daily": [
     {
@@ -7609,6 +7678,12 @@
      "date": "2026-12-17",
      "day_pnl": 1026.0,
      "cum_pnl": -30749.0,
+     "n": 3
+    },
+    {
+     "date": "2026-12-18",
+     "day_pnl": -2789.0,
+     "cum_pnl": -33538.0,
      "n": 3
     }
    ],
@@ -9948,6 +10023,30 @@
      "ret_pct": -0.46,
      "pnl": -46.0,
      "cum_pnl": -30749.0
+    },
+    {
+     "code": "605011",
+     "name": "杭州热电",
+     "entry_date": "2026-12-18",
+     "ret_pct": -15.09,
+     "pnl": -1509.0,
+     "cum_pnl": -32258.0
+    },
+    {
+     "code": "688485",
+     "name": "九州一轨",
+     "entry_date": "2026-12-18",
+     "ret_pct": -22.88,
+     "pnl": -2288.0,
+     "cum_pnl": -34546.0
+    },
+    {
+     "code": "688667",
+     "name": "菱电电控",
+     "entry_date": "2026-12-18",
+     "ret_pct": 10.08,
+     "pnl": 1008.0,
+     "cum_pnl": -33538.0
     }
    ]
   },
@@ -9959,18 +10058,18 @@
    "buy": "入池第2个交易日开盘价",
    "sell": "入池第21个交易日收盘价",
    "stats": {
-    "trades": 250,
-    "wins": 88,
-    "losses": 162,
+    "trades": 253,
+    "wins": 89,
+    "losses": 164,
     "win_rate": 35.2,
-    "pl_ratio": 0.6,
-    "avg_win": 1069.56,
-    "avg_loss": 1793.41,
-    "total_pnl": -196411.0,
-    "deployed": 2500000.0,
-    "total_return_pct": -7.86,
+    "pl_ratio": 0.61,
+    "avg_win": 1109.04,
+    "avg_loss": 1804.6,
+    "total_pnl": -197250.0,
+    "deployed": 2530000.0,
+    "total_return_pct": -7.8,
     "max_drawdown_amt": 212241.0,
-    "max_drawdown_pct": 8.49,
+    "max_drawdown_pct": 8.39,
     "max_drawdown_at": "2026-11-16",
     "best_trade": 5453.0,
     "worst_trade": -5268.0
@@ -10059,7 +10158,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27"
    ],
    "equity": [
     0.0,
@@ -10145,7 +10245,8 @@
     -200963.0,
     -197599.0,
     -197187.0,
-    -196411.0
+    -196411.0,
+    -197250.0
    ],
    "benchmark": {
     "name": "中证800",
@@ -10238,10 +10339,11 @@
      -1674.7,
      -1671.76,
      -1851.42,
-     -1857.18
+     -1857.18,
+     -1446.58
     ],
-    "total_return_pct": -0.07,
-    "excess_return_pct": -7.79
+    "total_return_pct": -0.06,
+    "excess_return_pct": -7.74
    },
    "daily": [
     {
@@ -10740,6 +10842,12 @@
      "date": "2026-11-26",
      "day_pnl": 776.0,
      "cum_pnl": -196411.0,
+     "n": 3
+    },
+    {
+     "date": "2026-11-27",
+     "day_pnl": -839.0,
+     "cum_pnl": -197250.0,
      "n": 3
     }
    ],
@@ -12743,6 +12851,30 @@
      "ret_pct": 4.16,
      "pnl": 416.0,
      "cum_pnl": -196411.0
+    },
+    {
+     "code": "600722",
+     "name": "金牛化工",
+     "entry_date": "2026-11-27",
+     "ret_pct": -24.76,
+     "pnl": -2476.0,
+     "cum_pnl": -198887.0
+    },
+    {
+     "code": "600814",
+     "name": "杭州解百",
+     "entry_date": "2026-11-27",
+     "ret_pct": -29.47,
+     "pnl": -2947.0,
+     "cum_pnl": -201834.0
+    },
+    {
+     "code": "688203",
+     "name": "海正生材",
+     "entry_date": "2026-11-27",
+     "ret_pct": 45.84,
+     "pnl": 4584.0,
+     "cum_pnl": -197250.0
     }
    ]
   }
