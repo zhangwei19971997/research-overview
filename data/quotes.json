@@ -1,366 +1,360 @@
 {
- "date": "2026-12-25",
- "count": 60,
+ "date": "2026-12-28",
+ "count": 59,
  "quotes": {
   "600183": {
    "name": "生益科技",
-   "price": 54.28,
-   "change_percent": -4.12,
-   "date": "2026-12-25"
+   "price": 55.5,
+   "change_percent": 2.25,
+   "date": "2026-12-28"
   },
   "600519": {
    "name": "贵州茅台",
-   "price": 1531.49,
-   "change_percent": 0.31,
-   "date": "2026-12-25"
+   "price": 1528,
+   "change_percent": -0.23,
+   "date": "2026-12-28"
   },
   "601100": {
    "name": "恒立液压",
-   "price": 114.2,
-   "change_percent": -4.44,
-   "date": "2026-12-25"
+   "price": 112.83,
+   "change_percent": -1.2,
+   "date": "2026-12-28"
   },
   "601689": {
    "name": "拓普集团",
-   "price": 50.94,
-   "change_percent": -4.87,
-   "date": "2026-12-25"
+   "price": 49,
+   "change_percent": -3.81,
+   "date": "2026-12-28"
   },
   "603009": {
    "name": "北特科技",
-   "price": 79.3,
-   "change_percent": 0.11,
-   "date": "2026-12-25"
+   "price": 78.08,
+   "change_percent": -1.54,
+   "date": "2026-12-28"
   },
   "603179": {
    "name": "新泉股份",
-   "price": 50.38,
-   "change_percent": -3.96,
-   "date": "2026-12-25"
+   "price": 48.8,
+   "change_percent": -3.14,
+   "date": "2026-12-28"
   },
   "603259": {
    "name": "药明康德",
-   "price": 154.5,
-   "change_percent": -1.5,
-   "date": "2026-12-25"
+   "price": 155,
+   "change_percent": 0.32,
+   "date": "2026-12-28"
   },
   "605488": {
    "name": "福莱新材",
-   "price": 47.34,
-   "change_percent": -10.0,
-   "date": "2026-12-25"
+   "price": 47.21,
+   "change_percent": -0.27,
+   "date": "2026-12-28"
   },
   "688012": {
    "name": "中微公司",
-   "price": 244.33,
-   "change_percent": -3.46,
-   "date": "2026-12-25"
+   "price": 239.4,
+   "change_percent": -2.02,
+   "date": "2026-12-28"
   },
   "688041": {
    "name": "海光信息",
-   "price": 181.0,
-   "change_percent": -1.0,
-   "date": "2026-12-25"
+   "price": 176.11,
+   "change_percent": -2.7,
+   "date": "2026-12-28"
   },
   "688072": {
    "name": "拓荆科技",
-   "price": 516.0,
-   "change_percent": -5.4,
-   "date": "2026-12-25"
+   "price": 512.41,
+   "change_percent": -0.7,
+   "date": "2026-12-28"
   },
   "688256": {
    "name": "寒武纪",
-   "price": 854.0,
-   "change_percent": -3.92,
-   "date": "2026-12-25"
+   "price": 839.98,
+   "change_percent": -1.64,
+   "date": "2026-12-28"
   },
   "688498": {
    "name": "源杰科技",
-   "price": 654.0,
-   "change_percent": -8.79,
-   "date": "2026-12-25"
+   "price": 675.59,
+   "change_percent": 3.3,
+   "date": "2026-12-28"
   },
   "688585": {
    "name": "上纬新材",
-   "price": 151.27,
-   "change_percent": -12.98,
-   "date": "2026-12-25"
+   "price": 157.3,
+   "change_percent": 3.99,
+   "date": "2026-12-28"
   },
   "688981": {
    "name": "中芯国际",
-   "price": 115.5,
-   "change_percent": 1.76,
-   "date": "2026-12-25"
+   "price": 109.55,
+   "change_percent": -5.15,
+   "date": "2026-12-28"
   },
   "002050": {
    "name": "三花智控",
-   "price": 35.37,
-   "change_percent": -1.86,
-   "date": "2026-12-25"
+   "price": 34.21,
+   "change_percent": -3.28,
+   "date": "2026-12-28"
   },
   "002281": {
    "name": "光迅科技",
-   "price": 86.63,
-   "change_percent": -4.45,
-   "date": "2026-12-25"
+   "price": 88.78,
+   "change_percent": 2.48,
+   "date": "2026-12-28"
   },
   "002371": {
    "name": "北方华创",
-   "price": 493.1,
-   "change_percent": -3.88,
-   "date": "2026-12-25"
+   "price": 495.3,
+   "change_percent": 0.45,
+   "date": "2026-12-28"
   },
   "002463": {
    "name": "沪电股份",
-   "price": 66.56,
-   "change_percent": -2.96,
-   "date": "2026-12-25"
+   "price": 67.55,
+   "change_percent": 1.49,
+   "date": "2026-12-28"
   },
   "002837": {
    "name": "英维克",
-   "price": 30.05,
-   "change_percent": -4.27,
-   "date": "2026-12-25"
+   "price": 29.87,
+   "change_percent": -0.6,
+   "date": "2026-12-28"
   },
   "002916": {
    "name": "深南电路",
-   "price": 173.44,
-   "change_percent": -2.79,
-   "date": "2026-12-25"
+   "price": 175.52,
+   "change_percent": 1.2,
+   "date": "2026-12-28"
   },
   "300274": {
    "name": "阳光电源",
-   "price": 64.84,
-   "change_percent": -2.33,
-   "date": "2026-12-25"
+   "price": 64.2,
+   "change_percent": -0.99,
+   "date": "2026-12-28"
   },
   "300308": {
    "name": "中际旭创",
-   "price": 361.74,
-   "change_percent": -4.2,
-   "date": "2026-12-25"
+   "price": 369.02,
+   "change_percent": 2.01,
+   "date": "2026-12-28"
   },
   "300394": {
    "name": "天孚通信",
-   "price": 125.25,
-   "change_percent": -3.43,
-   "date": "2026-12-25"
+   "price": 127.1,
+   "change_percent": 1.48,
+   "date": "2026-12-28"
   },
   "300408": {
    "name": "三环集团",
-   "price": 58.01,
-   "change_percent": -3.27,
-   "date": "2026-12-25"
+   "price": 59.53,
+   "change_percent": 2.62,
+   "date": "2026-12-28"
   },
   "300413": {
    "name": "芒果超媒",
-   "price": 22.61,
-   "change_percent": -9.34,
-   "date": "2026-12-25"
+   "price": 22.53,
+   "change_percent": -0.35,
+   "date": "2026-12-28"
   },
   "300502": {
    "name": "新易盛",
-   "price": 156.36,
-   "change_percent": -3.36,
-   "date": "2026-12-25"
+   "price": 157.78,
+   "change_percent": 0.91,
+   "date": "2026-12-28"
   },
   "300604": {
    "name": "长川科技",
-   "price": 176.94,
-   "change_percent": -7.94,
-   "date": "2026-12-25"
+   "price": 178.76,
+   "change_percent": 1.03,
+   "date": "2026-12-28"
   },
   "300750": {
    "name": "宁德时代",
-   "price": 206.4,
-   "change_percent": 0.0,
-   "date": "2026-12-25"
+   "price": 208.88,
+   "change_percent": 1.2,
+   "date": "2026-12-28"
   },
   "301550": {
    "name": "斯菱智驱",
-   "price": 137.26,
-   "change_percent": -1.19,
-   "date": "2026-12-25"
+   "price": 130.91,
+   "change_percent": -4.63,
+   "date": "2026-12-28"
   },
   "600176": {
    "name": "中国巨石",
-   "price": 25.01,
-   "change_percent": -4.21,
-   "date": "2026-12-25"
+   "price": 25.6,
+   "change_percent": 2.36,
+   "date": "2026-12-28"
   },
   "603019": {
    "name": "中科曙光",
-   "price": 76.9,
-   "change_percent": -1.67,
-   "date": "2026-12-25"
+   "price": 77.22,
+   "change_percent": 0.42,
+   "date": "2026-12-28"
   },
   "603119": {
    "name": "浙江荣泰",
-   "price": 72.9,
-   "change_percent": -0.48,
-   "date": "2026-12-25"
+   "price": 68.84,
+   "change_percent": -5.57,
+   "date": "2026-12-28"
   },
   "603186": {
    "name": "华正新材",
-   "price": 112.82,
-   "change_percent": -5.8,
-   "date": "2026-12-25"
+   "price": 115.97,
+   "change_percent": 2.79,
+   "date": "2026-12-28"
   },
   "603228": {
    "name": "景旺电子",
-   "price": 47.48,
-   "change_percent": -3.81,
-   "date": "2026-12-25"
+   "price": 48.29,
+   "change_percent": 1.71,
+   "date": "2026-12-28"
   },
   "603256": {
    "name": "宏和科技",
-   "price": 59.6,
-   "change_percent": -4.99,
-   "date": "2026-12-25"
+   "price": 65.56,
+   "change_percent": 10,
+   "date": "2026-12-28"
   },
   "688017": {
    "name": "绿的谐波",
-   "price": 324.9,
-   "change_percent": -2.61,
-   "date": "2026-12-25"
+   "price": 323.37,
+   "change_percent": -0.47,
+   "date": "2026-12-28"
   },
   "688025": {
    "name": "杰普特",
-   "price": 242.18,
-   "change_percent": -8.52,
-   "date": "2026-12-25"
+   "price": 251.18,
+   "change_percent": 3.72,
+   "date": "2026-12-28"
   },
   "688120": {
    "name": "华海清科",
-   "price": 198.02,
-   "change_percent": -6.59,
-   "date": "2026-12-25"
+   "price": 195,
+   "change_percent": -1.53,
+   "date": "2026-12-28"
   },
   "688141": {
    "name": "杰华特",
-   "price": 52.25,
-   "change_percent": -4.58,
-   "date": "2026-12-25"
+   "price": 51.62,
+   "change_percent": -1.21,
+   "date": "2026-12-28"
   },
   "688200": {
    "name": "华峰测控",
-   "price": 220.74,
-   "change_percent": -4.17,
-   "date": "2026-12-25"
+   "price": 219.37,
+   "change_percent": -0.62,
+   "date": "2026-12-28"
   },
   "688279": {
    "name": "峰岹科技",
-   "price": 214.2,
-   "change_percent": -5.91,
-   "date": "2026-12-25"
+   "price": 205.41,
+   "change_percent": -4.1,
+   "date": "2026-12-28"
   },
   "688313": {
    "name": "仕佳光子",
-   "price": 75.83,
-   "change_percent": -6.45,
-   "date": "2026-12-25"
+   "price": 79.72,
+   "change_percent": 5.13,
+   "date": "2026-12-28"
   },
   "688322": {
    "name": "奥比中光-W",
-   "price": 105.28,
-   "change_percent": -4.12,
-   "date": "2026-12-25"
+   "price": 102.5,
+   "change_percent": -2.64,
+   "date": "2026-12-28"
   },
   "688361": {
    "name": "中科飞测",
-   "price": 262.94,
-   "change_percent": -5.75,
-   "date": "2026-12-25"
+   "price": 265.68,
+   "change_percent": 1.04,
+   "date": "2026-12-28"
   },
   "688630": {
    "name": "芯碁微装",
-   "price": 217.61,
-   "change_percent": -5.59,
-   "date": "2026-12-25"
+   "price": 222.85,
+   "change_percent": 2.41,
+   "date": "2026-12-28"
   },
   "688702": {
    "name": "盛科通信-U",
-   "price": 207.63,
-   "change_percent": -3.32,
-   "date": "2026-12-25"
+   "price": 208,
+   "change_percent": 0.18,
+   "date": "2026-12-28"
   },
   "688836": {
    "name": "宇树科技-W",
-   "price": 690.0,
-   "change_percent": -4.88,
-   "date": "2026-12-25"
+   "price": 692.16,
+   "change_percent": 0.31,
+   "date": "2026-12-28"
   },
   "000338": {
    "name": "潍柴动力",
-   "price": 18.64,
-   "change_percent": -1.53,
-   "date": "2026-12-25"
+   "price": 18.87,
+   "change_percent": 1.23,
+   "date": "2026-12-28"
   },
   "002046": {
    "name": "国机精工",
-   "price": 31.1,
-   "change_percent": -3.36,
-   "date": "2026-12-25"
+   "price": 31.28,
+   "change_percent": 0.58,
+   "date": "2026-12-28"
   },
   "002384": {
    "name": "东山精密",
-   "price": 64.01,
-   "change_percent": -4.9,
-   "date": "2026-12-25"
+   "price": 64.37,
+   "change_percent": 0.56,
+   "date": "2026-12-28"
   },
   "002436": {
    "name": "兴森科技",
-   "price": 24.73,
-   "change_percent": -3.81,
-   "date": "2026-12-25"
+   "price": 25.82,
+   "change_percent": 4.41,
+   "date": "2026-12-28"
   },
   "002472": {
    "name": "双环传动",
-   "price": 56.5,
-   "change_percent": -0.7,
-   "date": "2026-12-25"
+   "price": 55.56,
+   "change_percent": -1.66,
+   "date": "2026-12-28"
   },
   "002475": {
    "name": "立讯精密",
-   "price": 47.06,
-   "change_percent": -3.03,
-   "date": "2026-12-25"
+   "price": 45.07,
+   "change_percent": -4.23,
+   "date": "2026-12-28"
   },
   "002594": {
    "name": "比亚迪",
-   "price": 74.7,
-   "change_percent": 0.62,
-   "date": "2026-12-25"
+   "price": 73.35,
+   "change_percent": -1.81,
+   "date": "2026-12-28"
   },
   "002850": {
    "name": "科达利",
-   "price": 161.6,
-   "change_percent": -2.26,
-   "date": "2026-12-25"
+   "price": 154.19,
+   "change_percent": -4.59,
+   "date": "2026-12-28"
   },
   "300454": {
    "name": "深信服",
-   "price": 164.01,
-   "change_percent": 4.96,
-   "date": "2026-12-25"
+   "price": 167,
+   "change_percent": 1.82,
+   "date": "2026-12-28"
   },
   "300476": {
    "name": "胜宏科技",
-   "price": 109.48,
-   "change_percent": -5.38,
-   "date": "2026-12-25"
+   "price": 108.7,
+   "change_percent": -0.71,
+   "date": "2026-12-28"
   },
   "300570": {
    "name": "太辰光",
-   "price": 100.0,
-   "change_percent": -6.79,
-   "date": "2026-12-25"
-  },
-  "301529": {
-   "name": "福赛科技",
-   "price": 195.21,
-   "change_percent": -4.63,
-   "date": "2026-12-25"
+   "price": 104.55,
+   "change_percent": 4.55,
+   "date": "2026-12-28"
   }
  }
 }
