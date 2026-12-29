@@ -8,20 +8,20 @@
  * 重要：站点部署在 GitHub Pages 子路径（如 /research-overview/），SITE_ROOT 必须运行时推导，
  * 不能写死 "/"，否则子目录下的链接全部 404。
  *
- * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/江湖龙虎榜/江湖趋势榜）。
- * 2026-12-29：精简为四栏目（详见 site_skin.NAV_ITEMS）。
+ * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/江湖趋势榜/江湖龙虎榜）。
+ * 2026-12-29：精简为四栏目并调整顺序（详见 site_skin.NAV_ITEMS）。
  * 2026-12-25：精选池从导航移除，入选清单内嵌康庄大厅，入选清单/剔除明细并列进江湖趋势榜。
  */
 (function(){
   'use strict';
 
-  // 4 个导航项（与 site_skin.NAV_ITEMS 一致）。href 仅写相对站点根的文件名，
+  // 4 个导航项（与 site_skin.NAV_ITEMS 顺序一致）。href 仅写相对站点根的文件名，
   // 实际链接由 getSiteRoot() 拼出，兼容子路径部署。
   var items = [
     {key:'index',      text:'康庄大厅',   href:'index.html'},
     {key:'news',       text:'江湖传闻',   href:'news.html'},
-    {key:'scores',     text:'江湖龙虎榜', href:'scores/index.html'},
-    {key:'trend',      text:'江湖趋势榜', href:'trend.html'}
+    {key:'trend',      text:'江湖趋势榜', href:'trend.html'},
+    {key:'scores',     text:'江湖龙虎榜', href:'scores/index.html'}
   ];
 
   // 站点根目录：运行时推导，兼容 GitHub Pages 子路径部署
@@ -43,8 +43,8 @@
   var path = location.pathname.replace(/\/+$/,'/');
   function activeKey(){
     if (/\/news(\.html)?$/.test(path)) return 'news';
-    if (/\/scores(\.html)?$/.test(path) || /\/scores\//.test(path)) return 'scores';
     if (/\/trend(\.html)?$/.test(path)) return 'trend';
+    if (/\/scores(\.html)?$/.test(path) || /\/scores\//.test(path)) return 'scores';
     return 'index';
   }
   var ACTIVE = activeKey();
