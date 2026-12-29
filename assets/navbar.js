@@ -8,21 +8,19 @@
  * 重要：站点部署在 GitHub Pages 子路径（如 /research-overview/），SITE_ROOT 必须运行时推导，
  * 不能写死 "/"，否则子目录下的链接全部 404。
  *
- * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/期货收盘/江湖龙虎榜/组合圆桌/技术面判断/江湖趋势榜）。
+ * 栏目必须与 site_skin.NAV_ITEMS 保持同步（康庄大厅/江湖传闻/江湖龙虎榜/江湖趋势榜）。
+ * 2026-12-29：精简为四栏目（详见 site_skin.NAV_ITEMS）。
  * 2026-12-25：精选池从导航移除，入选清单内嵌康庄大厅，入选清单/剔除明细并列进江湖趋势榜。
  */
 (function(){
   'use strict';
 
-  // 7 个导航项（与 site_skin.NAV_ITEMS 一致）。href 仅写相对站点根的文件名，
+  // 4 个导航项（与 site_skin.NAV_ITEMS 一致）。href 仅写相对站点根的文件名，
   // 实际链接由 getSiteRoot() 拼出，兼容子路径部署。
   var items = [
     {key:'index',      text:'康庄大厅',   href:'index.html'},
     {key:'news',       text:'江湖传闻',   href:'news.html'},
-    {key:'futures',    text:'期货收盘',   href:'futures.html'},
     {key:'scores',     text:'江湖龙虎榜', href:'scores/index.html'},
-    {key:'roundtable', text:'组合圆桌',   href:'roundtable.html'},
-    {key:'techjudge',  text:'技术面判断', href:'techjudge.html'},
     {key:'trend',      text:'江湖趋势榜', href:'trend.html'}
   ];
 
@@ -30,7 +28,7 @@
   function getSiteRoot(){
     var p = location.pathname;
     // 已知落在站点根目录的文件名 / 子目录：命中其一即回退到其所在目录
-    var markers = ['scores/','assets/','index.html','news.html','futures.html','techjudge.html','roundtable.html','trend.html','selected.html'];
+    var markers = ['scores/','assets/','index.html','news.html','trend.html','selected.html'];
     for (var i=0;i<markers.length;i++){
       var m = p.indexOf(markers[i]);
       if (m !== -1) return p.slice(0, m);
@@ -45,16 +43,13 @@
   var path = location.pathname.replace(/\/+$/,'/');
   function activeKey(){
     if (/\/news(\.html)?$/.test(path)) return 'news';
-    if (/\/futures(\.html)?$/.test(path) || /\/futures\//.test(path)) return 'futures';
     if (/\/scores(\.html)?$/.test(path) || /\/scores\//.test(path)) return 'scores';
-    if (/\/roundtable(\.html)?$/.test(path)) return 'roundtable';
-    if (/\/techjudge(\.html)?$/.test(path)) return 'techjudge';
     if (/\/trend(\.html)?$/.test(path)) return 'trend';
     return 'index';
   }
   var ACTIVE = activeKey();
 
-  // —— 工具：构造 sidebar <aside> HTML（7 链接 + brand）——
+  // —— 工具：构造 sidebar <aside> HTML（4 链接 + brand）——
   function sidebarHTML(){
     var btns = items.map(function(it){
       var cls = 'nav-btn' + (it.key===ACTIVE ? ' on' : '');
@@ -112,7 +107,7 @@
       sep.className = 'nav-sep';
       sidebar.appendChild(sep);
     }
-    // 注入 7 个按钮
+    // 注入 4 个按钮
     var sep = sidebar.querySelector('.nav-sep');
     items.forEach(function(it){
       var a = document.createElement('a');
