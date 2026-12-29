@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "strategy": "趋势打分 · 精选池 Top5 收束",
+    "source_file": "C:/Users/Administrator/.workbuddy/sites/research-overview/data/jianghu_trend.json",
+    "source_as_of": "2026-12-28",
+    "as_of": "2026-12-28",
+    "generated_at": "2026-12-29 14:37:18",
+    "base_pool_size": 32,
+    "hard_pass_size": 32,
+    "top": 5,
+    "selected_size": 5,
+    "underfilled": false,
+    "score_source": "builtin_trend_score",
+    "score_source_as_of": "",
+    "external_matched": 0,
+    "kline_source": "东方财富 push2his → 新浪日K 兜底",
+    "kline_coverage": 32,
+    "liquidity_checked": 0,
+    "liquidity_skipped": 32,
+    "data_gaps": [
+      "amount_missing_in_sina_fallback"
+    ],
+    "prior_source": "C:/Users/Administrator/.workbuddy/sites/research-overview\\data\\roundtable_pool.json",
+    "funnel": {
+      "base_pool": 32,
+      "hard_pass": 32,
+      "after_liquidity": 32,
+      "hard_rejected": 0,
+      "portfolio_rejected": 27,
+      "selected": 5
+    },
+    "constraints": {
+      "max_per_group": 2,
+      "corr_threshold": 0.8,
+      "max_5d_chg": 25.0,
+      "min_amount": 200000000.0,
+      "prior_penalty": 5.0
+    }
+  },
+  "stocks": [
+    {
+      "code": "002889.SZ",
+      "name": "东方嘉盛",
+      "theme": "银企直连AI攻击引爆网安预算上修与量子安全/PQC",
+      "source_date": "2026-12-28",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-28",
+      "close": 16.5,
+      "ma6": 16.292,
+      "ma18": 15.297,
+      "ma18_prev": 15.211,
+      "ma18_delta": 0.0861,
+      "bias6": 1.28,
+      "bias18": 7.87,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "002889",
+      "group": "算力/AI",
+      "last_bar_date": "2026-12-28",
+      "amount_20d_avg": null,
+      "ret_5d": 10.52,
+      "trend_score": 75.97,
+      "base_score": null,
+      "score": 75.97,
+      "score_source": "builtin_trend_score",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（16.29）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 1
+    },
+    {
+      "code": "002645.SZ",
+      "name": "华宏科技",
+      "theme": "谐波减速器新型号涨价30-50%与设备先行：车齿机/滚齿机卡脖子",
+      "source_date": "2026-12-28",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-28",
+      "close": 14.89,
+      "ma6": 12.897,
+      "ma18": 12.413,
+      "ma18_prev": 12.308,
+      "ma18_delta": 0.105,
+      "bias6": 15.46,
+      "bias18": 19.96,
+      "cross_date": "2026-12-25",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "002645",
+      "group": "机器人",
+      "last_bar_date": "2026-12-28",
+      "amount_20d_avg": null,
+      "ret_5d": 21.85,
+      "trend_score": 74.57,
+      "base_score": null,
+      "score": 74.57,
+      "score_source": "builtin_trend_score",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（12.90）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 2
+    },
+    {
+      "code": "002474.SZ",
+      "name": "榕基软件",
+      "theme": "谐波减速器新型号涨价30-50%与设备先行：车齿机/滚齿机卡脖子",
+      "source_date": "2026-12-28",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-28",
+      "close": 6.94,
+      "ma6": 5.993,
+      "ma18": 5.753,
+      "ma18_prev": 5.683,
+      "ma18_delta": 0.0706,
+      "bias6": 15.8,
+      "bias18": 20.63,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "002474",
+      "group": "机器人",
+      "last_bar_date": "2026-12-28",
+      "amount_20d_avg": null,
+      "ret_5d": 18.23,
+      "trend_score": 72.37,
+      "base_score": null,
+      "score": 72.37,
+      "score_source": "builtin_trend_score",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（5.99）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 3
+    },
+    {
+      "code": "000425.SZ",
+      "name": "徐工机械",
+      "theme": "造船周期高位、平陆运河北部湾港与油运/集运红利",
+      "source_date": "2026-12-28",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-28",
+      "close": 6.72,
+      "ma6": 6.527,
+      "ma18": 6.319,
+      "ma18_prev": 6.29,
+      "ma18_delta": 0.0289,
+      "bias6": 2.96,
+      "bias18": 6.35,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "000425",
+      "group": "航运/物流",
+      "last_bar_date": "2026-12-28",
+      "amount_20d_avg": null,
+      "ret_5d": 7.69,
+      "trend_score": 70.74,
+      "base_score": null,
+      "score": 70.74,
+      "score_source": "builtin_trend_score",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（6.53）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 4
+    },
+    {
+      "code": "601919.SH",
+      "name": "中远海控",
+      "theme": "美国精准打击古巴：地缘航运溢价重估与原油/军贸联动",
+      "source_date": "2026-12-28",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-28",
+      "close": 18.85,
+      "ma6": 18.265,
+      "ma18": 17.865,
+      "ma18_prev": 17.818,
+      "ma18_delta": 0.0472,
+      "bias6": 3.2,
+      "bias18": 5.51,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 2,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "601919",
+      "group": "航运/物流",
+      "last_bar_date": "2026-12-28",
+      "amount_20d_avg": null,
+      "ret_5d": 7.04,
+      "trend_score": 64.62,
+      "base_score": null,
+      "score": 64.62,
+      "score_source": "builtin_trend_score",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（18.27）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 5
+    }
+  ],
+  "rejected": [
+    {
+      "code": "920505.BJ",
+      "name": "九菱科技",
+      "stage": "portfolio",
+      "reason": "chase_high"
+    },
+    {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "000908.SZ",
+      "name": "石药景峰",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "600111.SH",
+      "name": "北方稀土",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603969.SH",
+      "name": "银龙股份",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "301550.SZ",
+      "name": "斯菱智驱",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603026.SH",
+      "name": "石大胜华",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002292.SZ",
+      "name": "奥飞娱乐",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603138.SH",
+      "name": "海量数据",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002389.SZ",
+      "name": "航天彩虹",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002279.SZ",
+      "name": "久其软件",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603976.SH",
+      "name": "正川股份",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "688244.SH",
+      "name": "永信至诚",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002903.SZ",
+      "name": "宇环数控",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "000768.SZ",
+      "name": "中航西飞",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002633.SZ",
+      "name": "申科股份",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "920627.BJ",
+      "name": "力王股份",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "601607.SH",
+      "name": "上海医药",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "600893.SH",
+      "name": "航发动力",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "688303.SH",
+      "name": "大全能源",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "300207.SZ",
+      "name": "欣旺达",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "600392.SH",
+      "name": "盛和资源",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "600026.SH",
+      "name": "中远海能",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002021.SZ",
+      "name": "中捷资源",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "688116.SH",
+      "name": "天奈科技",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603259.SH",
+      "name": "药明康德",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    }
+  ]
+}
