@@ -1,0 +1,1020 @@
+{
+  "meta": {
+    "strategy": "趋势打分 · 八指标排名积分 Top5 收束",
+    "source_file": "C:/Users/Administrator/.workbuddy/sites/research-overview/data/jianghu_trend.json",
+    "source_as_of": "2026-12-29",
+    "as_of": "2026-12-29",
+    "generated_at": "2026-12-30 15:32:22",
+    "base_pool_size": 14,
+    "hard_pass_size": 14,
+    "top": 5,
+    "selected_size": 4,
+    "underfilled": true,
+    "score_source": "rank8_metrics",
+    "scoring_rule": "每项在硬过滤候选池内排名，第一名10分、最后一名0分，并列取均值；总分满分80",
+    "financial_report_as_of": "2026-09-30",
+    "metric_directions": {
+      "roe": "higher_better",
+      "deduct_np_yoy": "higher_better",
+      "gross_margin": "higher_better",
+      "debt_ratio": "lower_better",
+      "pe_ttm": "higher_better",
+      "vol_ratio": "higher_better",
+      "rsi12": "higher_better",
+      "bias18": "higher_better"
+    },
+    "metric_coverage": {
+      "roe": 14,
+      "deduct_np_yoy": 14,
+      "gross_margin": 12,
+      "debt_ratio": 14,
+      "pe_ttm": 14,
+      "vol_ratio": 14,
+      "rsi12": 14,
+      "bias18": 14,
+      "roe_ranked": 14,
+      "deduct_np_yoy_ranked": 14,
+      "gross_margin_ranked": 12,
+      "debt_ratio_ranked": 14,
+      "pe_ttm_ranked": 14,
+      "vol_ratio_ranked": 14,
+      "rsi12_ranked": 14,
+      "bias18_ranked": 14
+    },
+    "kline_source": "东方财富 push2his → 新浪日K 兜底",
+    "kline_coverage": 14,
+    "liquidity_checked": 0,
+    "liquidity_skipped": 14,
+    "data_gaps": [
+      "amount_missing_in_sina_fallback"
+    ],
+    "prior_source": "C:/Users/Administrator/.workbuddy/sites/research-overview\\data\\roundtable_pool.json",
+    "funnel": {
+      "base_pool": 14,
+      "hard_pass": 14,
+      "after_liquidity": 14,
+      "hard_rejected": 0,
+      "portfolio_rejected": 10,
+      "selected": 4
+    },
+    "constraints": {
+      "max_per_group": 2,
+      "corr_threshold": 0.8,
+      "max_5d_chg": 25.0,
+      "min_amount": 200000000.0,
+      "prior_penalty": 0.0
+    }
+  },
+  "score_table": {
+    "rule": "池内排名积分：第一名 10.00，最后一名 0.00，并列取均值",
+    "max_per_metric": 10.0,
+    "max_total": 80.0,
+    "pool_size": 14,
+    "metrics": [
+      {
+        "key": "roe",
+        "label": "ROE",
+        "desc": "加权净资产收益率（%）",
+        "higher_better": true,
+        "source": "东财F10 ROEJQ"
+      },
+      {
+        "key": "deduct_np_yoy",
+        "label": "扣非净利增长",
+        "desc": "扣非归母净利润同比（%）",
+        "higher_better": true,
+        "source": "东财F10 KCFJCXSYJLRTZ"
+      },
+      {
+        "key": "gross_margin",
+        "label": "毛利率",
+        "desc": "销售毛利率（%）",
+        "higher_better": true,
+        "source": "东财F10 XSMLL"
+      },
+      {
+        "key": "debt_ratio",
+        "label": "资产负债率",
+        "desc": "资产负债率（%，负向）",
+        "higher_better": false,
+        "source": "东财F10 ZCFZL"
+      },
+      {
+        "key": "pe_ttm",
+        "label": "PE(TTM)",
+        "desc": "滚动市盈率（倍）",
+        "higher_better": true,
+        "source": "腾讯行情PE(TTM)折算T-1"
+      },
+      {
+        "key": "vol_ratio",
+        "label": "量比",
+        "desc": "T-1量 / 前5日均量",
+        "higher_better": true,
+        "source": "前复权日K自算"
+      },
+      {
+        "key": "rsi12",
+        "label": "RSI",
+        "desc": "12日RSI（Wilder）",
+        "higher_better": true,
+        "source": "前复权日K自算"
+      },
+      {
+        "key": "bias18",
+        "label": "乖离率",
+        "desc": "18日乖离率（%）",
+        "higher_better": true,
+        "source": "母池bias18 / 日K自算"
+      }
+    ],
+    "rows": [
+      {
+        "score_rank": 1,
+        "code": "603969.SH",
+        "name": "银龙股份",
+        "group": "其他",
+        "total": 55.32,
+        "scores": {
+          "roe": 6.92,
+          "deduct_np_yoy": 4.62,
+          "gross_margin": 4.55,
+          "debt_ratio": 6.92,
+          "pe_ttm": 3.85,
+          "vol_ratio": 10.0,
+          "rsi12": 10.0,
+          "bias18": 8.46
+        },
+        "ranks": {
+          "roe": 5.0,
+          "deduct_np_yoy": 8.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 5.0,
+          "pe_ttm": 9.0,
+          "vol_ratio": 1.0,
+          "rsi12": 1.0,
+          "bias18": 3.0
+        },
+        "values": {
+          "roe": 10.81,
+          "deduct_np_yoy": 18.559466904011,
+          "gross_margin": 27.9246444486,
+          "debt_ratio": 37.228995684,
+          "pe_ttm": 12.64,
+          "vol_ratio": 4.913,
+          "rsi12": 74.06,
+          "bias18": 17.13
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 2,
+        "code": "688308.SH",
+        "name": "欧科亿",
+        "group": "算力/AI",
+        "total": 52.3,
+        "scores": {
+          "roe": 8.46,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 10.0,
+          "debt_ratio": 4.62,
+          "pe_ttm": 5.38,
+          "vol_ratio": 5.38,
+          "rsi12": 2.31,
+          "bias18": 6.15
+        },
+        "ranks": {
+          "roe": 3.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 1.0,
+          "debt_ratio": 8.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 7.0,
+          "rsi12": 11.0,
+          "bias18": 6.0
+        },
+        "values": {
+          "roe": 13.77,
+          "deduct_np_yoy": 1270.58348599707,
+          "gross_margin": 41.7396005215,
+          "debt_ratio": 39.216824238,
+          "pe_ttm": 17.79,
+          "vol_ratio": 1.523,
+          "rsi12": 59.79,
+          "bias18": 11.3
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 3,
+        "code": "300996.SZ",
+        "name": "普联软件",
+        "group": "其他",
+        "total": 51.11,
+        "scores": {
+          "roe": 0.77,
+          "deduct_np_yoy": 1.54,
+          "gross_margin": 7.27,
+          "debt_ratio": 9.23,
+          "pe_ttm": 9.23,
+          "vol_ratio": 8.46,
+          "rsi12": 6.92,
+          "bias18": 7.69
+        },
+        "ranks": {
+          "roe": 13.0,
+          "deduct_np_yoy": 12.0,
+          "gross_margin": 4.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 5.0,
+          "bias18": 4.0
+        },
+        "values": {
+          "roe": 0.18,
+          "deduct_np_yoy": -6.867585606184,
+          "gross_margin": 30.7938210843,
+          "debt_ratio": 26.3039851369,
+          "pe_ttm": 61.23,
+          "vol_ratio": 2.639,
+          "rsi12": 66.86,
+          "bias18": 16.76
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 4,
+        "code": "301261.SZ",
+        "name": "恒工精密",
+        "group": "算力/AI",
+        "total": 50.42,
+        "scores": {
+          "roe": 3.08,
+          "deduct_np_yoy": 6.92,
+          "gross_margin": 2.73,
+          "debt_ratio": 6.15,
+          "pe_ttm": 10.0,
+          "vol_ratio": 3.85,
+          "rsi12": 8.46,
+          "bias18": 9.23
+        },
+        "ranks": {
+          "roe": 10.0,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 9.0,
+          "debt_ratio": 6.0,
+          "pe_ttm": 1.0,
+          "vol_ratio": 9.0,
+          "rsi12": 3.0,
+          "bias18": 2.0
+        },
+        "values": {
+          "roe": 8.3,
+          "deduct_np_yoy": 106.856127873315,
+          "gross_margin": 22.4852321744,
+          "debt_ratio": 37.3796624589,
+          "pe_ttm": 67.66,
+          "vol_ratio": 1.046,
+          "rsi12": 71.25,
+          "bias18": 17.87
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 5,
+        "code": "600026.SH",
+        "name": "中远海能",
+        "group": "算力/AI",
+        "total": 43.72,
+        "scores": {
+          "roe": 10.0,
+          "deduct_np_yoy": 8.46,
+          "gross_margin": 9.09,
+          "debt_ratio": 3.08,
+          "pe_ttm": 3.08,
+          "vol_ratio": 2.31,
+          "rsi12": 3.85,
+          "bias18": 3.85
+        },
+        "ranks": {
+          "roe": 1.0,
+          "deduct_np_yoy": 3.0,
+          "gross_margin": 2.0,
+          "debt_ratio": 10.0,
+          "pe_ttm": 10.0,
+          "vol_ratio": 11.0,
+          "rsi12": 9.0,
+          "bias18": 9.0
+        },
+        "values": {
+          "roe": 14.7934,
+          "deduct_np_yoy": 192.809651954598,
+          "gross_margin": 40.7620438836,
+          "debt_ratio": 47.6650613258,
+          "pe_ttm": 11.09,
+          "vol_ratio": 0.972,
+          "rsi12": 61.01,
+          "bias18": 5.93
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 6,
+        "code": "002396.SZ",
+        "name": "星网锐捷",
+        "group": "算力/AI",
+        "total": 43.28,
+        "scores": {
+          "roe": 4.62,
+          "deduct_np_yoy": 6.15,
+          "gross_margin": 6.36,
+          "debt_ratio": 2.31,
+          "pe_ttm": 7.69,
+          "vol_ratio": 6.15,
+          "rsi12": 4.62,
+          "bias18": 5.38
+        },
+        "ranks": {
+          "roe": 8.0,
+          "deduct_np_yoy": 6.0,
+          "gross_margin": 5.0,
+          "debt_ratio": 11.0,
+          "pe_ttm": 4.0,
+          "vol_ratio": 6.0,
+          "rsi12": 8.0,
+          "bias18": 7.0
+        },
+        "values": {
+          "roe": 8.79,
+          "deduct_np_yoy": 59.689765633191,
+          "gross_margin": 30.6182679326,
+          "debt_ratio": 54.9734252393,
+          "pe_ttm": 28.35,
+          "vol_ratio": 1.547,
+          "rsi12": 61.34,
+          "bias18": 6.89
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 7,
+        "code": "688244.SH",
+        "name": "永信至诚",
+        "group": "算力/AI",
+        "total": 42.79,
+        "scores": {
+          "roe": 0.0,
+          "deduct_np_yoy": 0.0,
+          "gross_margin": 8.18,
+          "debt_ratio": 10.0,
+          "pe_ttm": 0.0,
+          "vol_ratio": 6.92,
+          "rsi12": 7.69,
+          "bias18": 10.0
+        },
+        "ranks": {
+          "roe": 14.0,
+          "deduct_np_yoy": 14.0,
+          "gross_margin": 3.0,
+          "debt_ratio": 1.0,
+          "pe_ttm": 14.0,
+          "vol_ratio": 5.0,
+          "rsi12": 4.0,
+          "bias18": 1.0
+        },
+        "values": {
+          "roe": -9.96,
+          "deduct_np_yoy": -63.330017533719,
+          "gross_margin": 36.8677994991,
+          "debt_ratio": 12.8002793764,
+          "pe_ttm": -33.33,
+          "vol_ratio": 1.896,
+          "rsi12": 70.1,
+          "bias18": 31.18
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 8,
+        "code": "600392.SH",
+        "name": "盛和资源",
+        "group": "算力/AI",
+        "total": 39.22,
+        "scores": {
+          "roe": 3.85,
+          "deduct_np_yoy": 5.38,
+          "gross_margin": 0.0,
+          "debt_ratio": 5.38,
+          "pe_ttm": 6.92,
+          "vol_ratio": 4.62,
+          "rsi12": 6.15,
+          "bias18": 6.92
+        },
+        "ranks": {
+          "roe": 9.0,
+          "deduct_np_yoy": 7.0,
+          "gross_margin": 12.0,
+          "debt_ratio": 7.0,
+          "pe_ttm": 5.0,
+          "vol_ratio": 8.0,
+          "rsi12": 6.0,
+          "bias18": 5.0
+        },
+        "values": {
+          "roe": 8.76,
+          "deduct_np_yoy": 44.825918518121,
+          "gross_margin": 11.7190777806,
+          "debt_ratio": 38.6006381567,
+          "pe_ttm": 24.54,
+          "vol_ratio": 1.494,
+          "rsi12": 65.7,
+          "bias18": 12.33
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 9,
+        "code": "603026.SH",
+        "name": "石大胜华",
+        "group": "其他",
+        "total": 38.75,
+        "scores": {
+          "roe": 6.15,
+          "deduct_np_yoy": 9.23,
+          "gross_margin": 1.82,
+          "debt_ratio": 1.54,
+          "pe_ttm": 4.62,
+          "vol_ratio": 9.23,
+          "rsi12": 1.54,
+          "bias18": 4.62
+        },
+        "ranks": {
+          "roe": 6.0,
+          "deduct_np_yoy": 2.0,
+          "gross_margin": 10.0,
+          "debt_ratio": 12.0,
+          "pe_ttm": 8.0,
+          "vol_ratio": 2.0,
+          "rsi12": 12.0,
+          "bias18": 8.0
+        },
+        "values": {
+          "roe": 10.54,
+          "deduct_np_yoy": 937.512092236992,
+          "gross_margin": 16.9199917346,
+          "debt_ratio": 57.0573384119,
+          "pe_ttm": 16.32,
+          "vol_ratio": 3.849,
+          "rsi12": 58.18,
+          "bias18": 6.11
+        },
+        "selected": false,
+        "reject_reason": "group_cap:其他"
+      },
+      {
+        "score_rank": 10,
+        "code": "600111.SH",
+        "name": "北方稀土",
+        "group": "算力/AI",
+        "total": 37.83,
+        "scores": {
+          "roe": 9.23,
+          "deduct_np_yoy": 7.69,
+          "gross_margin": 0.91,
+          "debt_ratio": 8.46,
+          "pe_ttm": 8.46,
+          "vol_ratio": 0.0,
+          "rsi12": 0.77,
+          "bias18": 2.31
+        },
+        "ranks": {
+          "roe": 2.0,
+          "deduct_np_yoy": 4.0,
+          "gross_margin": 11.0,
+          "debt_ratio": 3.0,
+          "pe_ttm": 3.0,
+          "vol_ratio": 14.0,
+          "rsi12": 13.0,
+          "bias18": 11.0
+        },
+        "values": {
+          "roe": 13.9,
+          "deduct_np_yoy": 168.344674168779,
+          "gross_margin": 15.7333117426,
+          "debt_ratio": 33.1327291544,
+          "pe_ttm": 29.33,
+          "vol_ratio": 0.736,
+          "rsi12": 56.78,
+          "bias18": 3.28
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 11,
+        "code": "601919.SH",
+        "name": "中远海控",
+        "group": "算力/AI",
+        "total": 35.19,
+        "scores": {
+          "roe": 7.69,
+          "deduct_np_yoy": 3.85,
+          "gross_margin": 3.64,
+          "debt_ratio": 3.85,
+          "pe_ttm": 2.31,
+          "vol_ratio": 1.54,
+          "rsi12": 9.23,
+          "bias18": 3.08
+        },
+        "ranks": {
+          "roe": 4.0,
+          "deduct_np_yoy": 9.0,
+          "gross_margin": 8.0,
+          "debt_ratio": 9.0,
+          "pe_ttm": 11.0,
+          "vol_ratio": 12.0,
+          "rsi12": 2.0,
+          "bias18": 10.0
+        },
+        "values": {
+          "roe": 12.74,
+          "deduct_np_yoy": 13.361968077413,
+          "gross_margin": 23.4306429728,
+          "debt_ratio": 41.3630576736,
+          "pe_ttm": 8.32,
+          "vol_ratio": 0.929,
+          "rsi12": 71.4,
+          "bias18": 5.18
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 12,
+        "code": "002142.SZ",
+        "name": "宁波银行",
+        "group": "算力/AI",
+        "total": 24.61,
+        "scores": {
+          "roe": 5.38,
+          "deduct_np_yoy": 3.08,
+          "gross_margin": null,
+          "debt_ratio": 0.77,
+          "pe_ttm": 0.77,
+          "vol_ratio": 7.69,
+          "rsi12": 5.38,
+          "bias18": 1.54
+        },
+        "ranks": {
+          "roe": 7.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": null,
+          "debt_ratio": 13.0,
+          "pe_ttm": 13.0,
+          "vol_ratio": 4.0,
+          "rsi12": 7.0,
+          "bias18": 12.0
+        },
+        "values": {
+          "roe": 10.4925,
+          "deduct_np_yoy": 12.104912202712,
+          "gross_margin": null,
+          "debt_ratio": 92.9851557859,
+          "pe_ttm": 7.48,
+          "vol_ratio": 2.013,
+          "rsi12": 64.28,
+          "bias18": 3.0
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 13,
+        "code": "600941.SH",
+        "name": "中国移动",
+        "group": "算力/AI",
+        "total": 23.14,
+        "scores": {
+          "roe": 2.31,
+          "deduct_np_yoy": 0.77,
+          "gross_margin": 5.45,
+          "debt_ratio": 7.69,
+          "pe_ttm": 6.15,
+          "vol_ratio": 0.77,
+          "rsi12": 0.0,
+          "bias18": 0.0
+        },
+        "ranks": {
+          "roe": 11.0,
+          "deduct_np_yoy": 13.0,
+          "gross_margin": 6.0,
+          "debt_ratio": 4.0,
+          "pe_ttm": 6.0,
+          "vol_ratio": 13.0,
+          "rsi12": 14.0,
+          "bias18": 14.0
+        },
+        "values": {
+          "roe": 7.5,
+          "deduct_np_yoy": -8.12324929972,
+          "gross_margin": 29.0963033212,
+          "debt_ratio": 33.7472750806,
+          "pe_ttm": 17.8,
+          "vol_ratio": 0.839,
+          "rsi12": 51.39,
+          "bias18": 0.22
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      },
+      {
+        "score_rank": 14,
+        "code": "601658.SH",
+        "name": "邮储银行",
+        "group": "算力/AI",
+        "total": 12.32,
+        "scores": {
+          "roe": 1.54,
+          "deduct_np_yoy": 2.31,
+          "gross_margin": null,
+          "debt_ratio": 0.0,
+          "pe_ttm": 1.54,
+          "vol_ratio": 3.08,
+          "rsi12": 3.08,
+          "bias18": 0.77
+        },
+        "ranks": {
+          "roe": 12.0,
+          "deduct_np_yoy": 11.0,
+          "gross_margin": null,
+          "debt_ratio": 14.0,
+          "pe_ttm": 12.0,
+          "vol_ratio": 10.0,
+          "rsi12": 10.0,
+          "bias18": 13.0
+        },
+        "values": {
+          "roe": 7.395,
+          "deduct_np_yoy": 1.556557078101,
+          "gross_margin": null,
+          "debt_ratio": 93.8234623841,
+          "pe_ttm": 7.7,
+          "vol_ratio": 1.019,
+          "rsi12": 59.89,
+          "bias18": 2.42
+        },
+        "selected": false,
+        "reject_reason": "group_cap:算力/AI"
+      }
+    ]
+  },
+  "stocks": [
+    {
+      "code": "603969.SH",
+      "name": "银龙股份",
+      "theme": "其他",
+      "source_date": "2026-12-29",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-29",
+      "close": 6.09,
+      "ma6": 5.365,
+      "ma18": 5.199,
+      "ma18_prev": 5.152,
+      "ma18_delta": 0.0472,
+      "bias6": 13.51,
+      "bias18": 17.13,
+      "cross_date": "2026-12-28",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "603969",
+      "group": "其他",
+      "last_bar_date": "2026-12-29",
+      "amount_20d_avg": null,
+      "ret_5d": 18.95,
+      "metrics": {
+        "value": {
+          "roe": 10.81,
+          "deduct_np_yoy": 18.559466904011,
+          "gross_margin": 27.9246444486,
+          "debt_ratio": 37.228995684,
+          "pe_ttm": 12.64,
+          "vol_ratio": 4.913,
+          "rsi12": 74.06,
+          "bias18": 17.13
+        },
+        "score": {
+          "roe": 6.92,
+          "deduct_np_yoy": 4.62,
+          "gross_margin": 4.55,
+          "debt_ratio": 6.92,
+          "pe_ttm": 3.85,
+          "vol_ratio": 10.0,
+          "rsi12": 10.0,
+          "bias18": 8.46
+        },
+        "rank": {
+          "roe": 5.0,
+          "deduct_np_yoy": 8.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 5.0,
+          "pe_ttm": 9.0,
+          "vol_ratio": 1.0,
+          "rsi12": 1.0,
+          "bias18": 3.0
+        }
+      },
+      "score": 55.32,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（5.37）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 1
+    },
+    {
+      "code": "688308.SH",
+      "name": "欧科亿",
+      "theme": "物理AI制造瓶颈向设备传导：谐波涨价30-50%、滚齿/车齿机排至28Q1与刀具耗材",
+      "source_date": "2026-12-29",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-29",
+      "close": 49.97,
+      "ma6": 45.138,
+      "ma18": 44.896,
+      "ma18_prev": 44.863,
+      "ma18_delta": 0.0322,
+      "bias6": 10.7,
+      "bias18": 11.3,
+      "cross_date": "2026-12-29",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "688308",
+      "group": "算力/AI",
+      "last_bar_date": "2026-12-29",
+      "amount_20d_avg": null,
+      "ret_5d": 16.4,
+      "metrics": {
+        "value": {
+          "roe": 13.77,
+          "deduct_np_yoy": 1270.58348599707,
+          "gross_margin": 41.7396005215,
+          "debt_ratio": 39.216824238,
+          "pe_ttm": 17.79,
+          "vol_ratio": 1.523,
+          "rsi12": 59.79,
+          "bias18": 11.3
+        },
+        "score": {
+          "roe": 8.46,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 10.0,
+          "debt_ratio": 4.62,
+          "pe_ttm": 5.38,
+          "vol_ratio": 5.38,
+          "rsi12": 2.31,
+          "bias18": 6.15
+        },
+        "rank": {
+          "roe": 3.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 1.0,
+          "debt_ratio": 8.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 7.0,
+          "rsi12": 11.0,
+          "bias18": 6.0
+        }
+      },
+      "score": 52.3,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（45.14）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 2
+    },
+    {
+      "code": "300996.SZ",
+      "name": "普联软件",
+      "theme": "可控核聚变催化密集：诺瓦一号点亮、EAST氘氚临近与CFEDR/1月大会",
+      "source_date": "2026-12-29",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-29",
+      "close": 11.58,
+      "ma6": 10.053,
+      "ma18": 9.918,
+      "ma18_prev": 9.858,
+      "ma18_delta": 0.06,
+      "bias6": 15.19,
+      "bias18": 16.76,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "300996",
+      "group": "其他",
+      "last_bar_date": "2026-12-29",
+      "amount_20d_avg": null,
+      "ret_5d": 15.34,
+      "metrics": {
+        "value": {
+          "roe": 0.18,
+          "deduct_np_yoy": -6.867585606184,
+          "gross_margin": 30.7938210843,
+          "debt_ratio": 26.3039851369,
+          "pe_ttm": 61.23,
+          "vol_ratio": 2.639,
+          "rsi12": 66.86,
+          "bias18": 16.76
+        },
+        "score": {
+          "roe": 0.77,
+          "deduct_np_yoy": 1.54,
+          "gross_margin": 7.27,
+          "debt_ratio": 9.23,
+          "pe_ttm": 9.23,
+          "vol_ratio": 8.46,
+          "rsi12": 6.92,
+          "bias18": 7.69
+        },
+        "rank": {
+          "roe": 13.0,
+          "deduct_np_yoy": 12.0,
+          "gross_margin": 4.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 5.0,
+          "bias18": 4.0
+        }
+      },
+      "score": 51.11,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（10.05）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 3
+    },
+    {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "theme": "物理AI制造瓶颈向设备传导：谐波涨价30-50%、滚齿/车齿机排至28Q1与刀具耗材",
+      "source_date": "2026-12-29",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-29",
+      "close": 92.65,
+      "ma6": 84.813,
+      "ma18": 78.601,
+      "ma18_prev": 77.998,
+      "ma18_delta": 0.6028,
+      "bias6": 9.24,
+      "bias18": 17.87,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 3,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "301261",
+      "group": "算力/AI",
+      "last_bar_date": "2026-12-29",
+      "amount_20d_avg": null,
+      "ret_5d": 20.95,
+      "metrics": {
+        "value": {
+          "roe": 8.3,
+          "deduct_np_yoy": 106.856127873315,
+          "gross_margin": 22.4852321744,
+          "debt_ratio": 37.3796624589,
+          "pe_ttm": 67.66,
+          "vol_ratio": 1.046,
+          "rsi12": 71.25,
+          "bias18": 17.87
+        },
+        "score": {
+          "roe": 3.08,
+          "deduct_np_yoy": 6.92,
+          "gross_margin": 2.73,
+          "debt_ratio": 6.15,
+          "pe_ttm": 10.0,
+          "vol_ratio": 3.85,
+          "rsi12": 8.46,
+          "bias18": 9.23
+        },
+        "rank": {
+          "roe": 10.0,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 9.0,
+          "debt_ratio": 6.0,
+          "pe_ttm": 1.0,
+          "vol_ratio": 9.0,
+          "rsi12": 3.0,
+          "bias18": 2.0
+        }
+      },
+      "score": 50.42,
+      "score_source": "rank8_metrics",
+      "prior_stat": {
+        "n": 3,
+        "win_rate": 0.667,
+        "pl_ratio": 1.98
+      },
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（84.81）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 4
+    }
+  ],
+  "rejected": [
+    {
+      "code": "600026.SH",
+      "name": "中远海能",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "002396.SZ",
+      "name": "星网锐捷",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "688244.SH",
+      "name": "永信至诚",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "600392.SH",
+      "name": "盛和资源",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "603026.SH",
+      "name": "石大胜华",
+      "stage": "portfolio",
+      "reason": "group_cap:其他"
+    },
+    {
+      "code": "600111.SH",
+      "name": "北方稀土",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "601919.SH",
+      "name": "中远海控",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "002142.SZ",
+      "name": "宁波银行",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    },
+    {
+      "code": "601658.SH",
+      "name": "邮储银行",
+      "stage": "portfolio",
+      "reason": "group_cap:算力/AI"
+    }
+  ]
+}
