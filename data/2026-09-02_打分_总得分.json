@@ -1,56 +1,588 @@
 {
-  "date": "",
+  "version": "4.0.0",
+  "date": "2026-09-02",
   "pool_name": "调研基地_2026-09-02",
   "data_as_of": "2026-09-02",
-  "generated_at": "2026-09-04 13:52",
-  "weight_profile": "strong",
+  "generated_at": "2026-12-30 16:51:26",
+  "score_source": "rank8_metrics",
+  "scoring_rule": "八指标池内排名积分：第一名10分、最后一名0分，并列取均值；总分满分80",
+  "max_per_metric": 10.0,
+  "max_total": 80.0,
+  "metric_directions": {
+    "roe": "higher_better",
+    "deduct_np_yoy": "higher_better",
+    "gross_margin": "higher_better",
+    "debt_ratio": "lower_better",
+    "pe_ttm": "higher_better",
+    "vol_ratio": "higher_better",
+    "rsi12": "higher_better",
+    "bias18": "higher_better"
+  },
+  "metric_coverage": {
+    "roe": 10,
+    "deduct_np_yoy": 10,
+    "gross_margin": 8,
+    "debt_ratio": 10,
+    "pe_ttm": 10,
+    "vol_ratio": 10,
+    "rsi12": 10,
+    "bias18": 10
+  },
+  "financial_report_as_of": "2026-06-30",
+  "data_gaps": [
+    "gross_margin_missing",
+    "backfill_replay_no_realtime_fallback"
+  ],
+  "kline_source": "历史回放: 日K按data_as_of截断(缓存优先+新浪补抓); 禁用实时量比/动态PE回落",
   "grade_thresholds": null,
+  "score_table": {
+    "rule": "池内排名积分：第一名 10.00，最后一名 0.00，并列取均值",
+    "max_per_metric": 10.0,
+    "max_total": 80.0,
+    "pool_size": 10,
+    "metrics": [
+      {
+        "key": "roe",
+        "label": "ROE",
+        "desc": "加权净资产收益率（%）",
+        "higher_better": true,
+        "source": "东财F10 RPT_F10_FINANCE_MAINFINADATA.ROEJQ"
+      },
+      {
+        "key": "deduct_np_yoy",
+        "label": "扣非净利增长",
+        "desc": "扣非归母净利润同比（%）",
+        "higher_better": true,
+        "source": "东财F10 KCFJCXSYJLRTZ"
+      },
+      {
+        "key": "gross_margin",
+        "label": "毛利率",
+        "desc": "销售毛利率（%）",
+        "higher_better": true,
+        "source": "东财F10 XSMLL"
+      },
+      {
+        "key": "debt_ratio",
+        "label": "资产负债率",
+        "desc": "资产负债率（%，负向 ↓）",
+        "higher_better": false,
+        "source": "东财F10 ZCFZL"
+      },
+      {
+        "key": "pe_ttm",
+        "label": "PE(TTM)",
+        "desc": "滚动市盈率，折算 T-1 收盘",
+        "higher_better": true,
+        "source": "腾讯行情 PE(TTM) × close(T-1)/price_rt"
+      },
+      {
+        "key": "vol_ratio",
+        "label": "量比",
+        "desc": "T-1 成交量 / 前 5 日均量",
+        "higher_better": true,
+        "source": "前复权日 K 自算"
+      },
+      {
+        "key": "rsi12",
+        "label": "RSI",
+        "desc": "12 日 RSI（Wilder）",
+        "higher_better": true,
+        "source": "前复权日 K 自算"
+      },
+      {
+        "key": "bias18",
+        "label": "乖离率",
+        "desc": "18 日乖离率（%）",
+        "higher_better": true,
+        "source": "前复权日 K 自算"
+      }
+    ],
+    "rows": [
+      {
+        "score_rank": 1,
+        "code": "603270",
+        "name": "金帝股份",
+        "theme": "液冷散热/AIDC",
+        "total": 46.81,
+        "grade": "B",
+        "scores": {
+          "roe": 4.44,
+          "deduct_np_yoy": 2.22,
+          "gross_margin": 5.71,
+          "debt_ratio": 2.22,
+          "pe_ttm": 4.44,
+          "vol_ratio": 8.89,
+          "rsi12": 8.89,
+          "bias18": 10.0
+        },
+        "ranks": {
+          "roe": 6.0,
+          "deduct_np_yoy": 8.0,
+          "gross_margin": 4.0,
+          "debt_ratio": 8.0,
+          "pe_ttm": 6.0,
+          "vol_ratio": 2.0,
+          "rsi12": 2.0,
+          "bias18": 1.0
+        },
+        "values": {
+          "roe": 2.95,
+          "deduct_np_yoy": -12.420588456351,
+          "gross_margin": 26.5783739896,
+          "debt_ratio": 65.731297853,
+          "pe_ttm": 37.47,
+          "vol_ratio": 2.434,
+          "rsi12": 65.14,
+          "bias18": 11.38
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 2,
+        "code": "688150",
+        "name": "莱特光电",
+        "theme": "OLED材料",
+        "total": 46.66,
+        "grade": "B",
+        "scores": {
+          "roe": 7.78,
+          "deduct_np_yoy": 3.33,
+          "gross_margin": 10.0,
+          "debt_ratio": 10.0,
+          "pe_ttm": 6.67,
+          "vol_ratio": 2.22,
+          "rsi12": 3.33,
+          "bias18": 3.33
+        },
+        "ranks": {
+          "roe": 3.0,
+          "deduct_np_yoy": 7.0,
+          "gross_margin": 1.0,
+          "debt_ratio": 1.0,
+          "pe_ttm": 4.0,
+          "vol_ratio": 8.0,
+          "rsi12": 7.0,
+          "bias18": 7.0
+        },
+        "values": {
+          "roe": 5.54,
+          "deduct_np_yoy": -11.899119454448,
+          "gross_margin": 71.2396948713,
+          "debt_ratio": 14.8445904145,
+          "pe_ttm": 72.15,
+          "vol_ratio": 0.783,
+          "rsi12": 42.78,
+          "bias18": -5.42
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 3,
+        "code": "300888",
+        "name": "集泰股份",
+        "theme": "液冷散热/AIDC",
+        "total": 46.36,
+        "grade": "B",
+        "scores": {
+          "roe": 6.67,
+          "deduct_np_yoy": 4.44,
+          "gross_margin": 8.57,
+          "debt_ratio": 6.67,
+          "pe_ttm": 2.22,
+          "vol_ratio": 6.67,
+          "rsi12": 5.56,
+          "bias18": 5.56
+        },
+        "ranks": {
+          "roe": 4.0,
+          "deduct_np_yoy": 6.0,
+          "gross_margin": 2.0,
+          "debt_ratio": 4.0,
+          "pe_ttm": 8.0,
+          "vol_ratio": 4.0,
+          "rsi12": 5.0,
+          "bias18": 5.0
+        },
+        "values": {
+          "roe": 4.36,
+          "deduct_np_yoy": 0.369652131327,
+          "gross_margin": 48.9963513201,
+          "debt_ratio": 34.1568608975,
+          "pe_ttm": 22.06,
+          "vol_ratio": 0.858,
+          "rsi12": 48.79,
+          "bias18": -0.16
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 4,
+        "code": "300408",
+        "name": "三环集团",
+        "theme": "AI服务器/MLCC紧缺",
+        "total": 43.81,
+        "grade": "B",
+        "scores": {
+          "roe": 8.89,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 7.14,
+          "debt_ratio": 8.89,
+          "pe_ttm": 5.56,
+          "vol_ratio": 1.11,
+          "rsi12": 1.11,
+          "bias18": 1.11
+        },
+        "ranks": {
+          "roe": 2.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 3.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 5.0,
+          "vol_ratio": 9.0,
+          "rsi12": 9.0,
+          "bias18": 9.0
+        },
+        "values": {
+          "roe": 8.61,
+          "deduct_np_yoy": 69.655658813911,
+          "gross_margin": 44.3196613034,
+          "debt_ratio": 20.3582833407,
+          "pe_ttm": 47.59,
+          "vol_ratio": 0.743,
+          "rsi12": 40.3,
+          "bias18": -8.2
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 5,
+        "code": "002475",
+        "name": "立讯精密",
+        "theme": "",
+        "total": 38.9,
+        "grade": "C",
+        "scores": {
+          "roe": 10.0,
+          "deduct_np_yoy": 5.56,
+          "gross_margin": 0.0,
+          "debt_ratio": 1.11,
+          "pe_ttm": 3.33,
+          "vol_ratio": 5.56,
+          "rsi12": 6.67,
+          "bias18": 6.67
+        },
+        "ranks": {
+          "roe": 1.0,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 8.0,
+          "debt_ratio": 9.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 5.0,
+          "rsi12": 4.0,
+          "bias18": 4.0
+        },
+        "values": {
+          "roe": 8.76,
+          "deduct_np_yoy": 6.472875651221,
+          "gross_margin": 11.7785360877,
+          "debt_ratio": 67.4394845184,
+          "pe_ttm": 24.38,
+          "vol_ratio": 0.854,
+          "rsi12": 50.45,
+          "bias18": 1.67
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 6,
+        "code": "000636",
+        "name": "风华高科",
+        "theme": "",
+        "total": 38.42,
+        "grade": "C",
+        "scores": {
+          "roe": 2.22,
+          "deduct_np_yoy": 8.89,
+          "gross_margin": 2.86,
+          "debt_ratio": 7.78,
+          "pe_ttm": 8.89,
+          "vol_ratio": 7.78,
+          "rsi12": 0.0,
+          "bias18": 0.0
+        },
+        "ranks": {
+          "roe": 8.0,
+          "deduct_np_yoy": 2.0,
+          "gross_margin": 6.0,
+          "debt_ratio": 3.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 10.0,
+          "bias18": 10.0
+        },
+        "values": {
+          "roe": 2.3,
+          "deduct_np_yoy": 68.836636762562,
+          "gross_margin": 18.7570541492,
+          "debt_ratio": 25.2264347597,
+          "pe_ttm": 82.01,
+          "vol_ratio": 0.959,
+          "rsi12": 39.77,
+          "bias18": -12.99
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 7,
+        "code": "002639",
+        "name": "雪人集团",
+        "theme": "",
+        "total": 37.62,
+        "grade": "C",
+        "scores": {
+          "roe": 0.0,
+          "deduct_np_yoy": 0.0,
+          "gross_margin": 4.29,
+          "debt_ratio": 4.44,
+          "pe_ttm": 0.0,
+          "vol_ratio": 10.0,
+          "rsi12": 10.0,
+          "bias18": 8.89
+        },
+        "ranks": {
+          "roe": 10.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 5.0,
+          "debt_ratio": 6.0,
+          "pe_ttm": 10.0,
+          "vol_ratio": 1.0,
+          "rsi12": 1.0,
+          "bias18": 2.0
+        },
+        "values": {
+          "roe": 0.24,
+          "deduct_np_yoy": -105.07134118245,
+          "gross_margin": 19.8734935842,
+          "debt_ratio": 49.4299953038,
+          "pe_ttm": -394.41,
+          "vol_ratio": 3.083,
+          "rsi12": 69.18,
+          "bias18": 10.26
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 8,
+        "code": "601099",
+        "name": "太平洋航运",
+        "theme": "干散货海运",
+        "total": 36.67,
+        "grade": "C",
+        "scores": {
+          "roe": 1.11,
+          "deduct_np_yoy": 6.67,
+          "gross_margin": null,
+          "debt_ratio": 3.33,
+          "pe_ttm": 10.0,
+          "vol_ratio": 0.0,
+          "rsi12": 7.78,
+          "bias18": 7.78
+        },
+        "ranks": {
+          "roe": 9.0,
+          "deduct_np_yoy": 4.0,
+          "gross_margin": null,
+          "debt_ratio": 7.0,
+          "pe_ttm": 1.0,
+          "vol_ratio": 10.0,
+          "rsi12": 3.0,
+          "bias18": 3.0
+        },
+        "values": {
+          "roe": 1.44,
+          "deduct_np_yoy": 16.62952440473,
+          "gross_margin": null,
+          "debt_ratio": 53.7173347454,
+          "pe_ttm": 196.92,
+          "vol_ratio": 0.627,
+          "rsi12": 56.96,
+          "bias18": 2.79
+        },
+        "metric_count": 7
+      },
+      {
+        "score_rank": 9,
+        "code": "603678",
+        "name": "火炬电子",
+        "theme": "AI服务器/MLCC紧缺",
+        "total": 29.21,
+        "grade": "D",
+        "scores": {
+          "roe": 5.56,
+          "deduct_np_yoy": 1.11,
+          "gross_margin": 1.43,
+          "debt_ratio": 5.56,
+          "pe_ttm": 7.78,
+          "vol_ratio": 3.33,
+          "rsi12": 2.22,
+          "bias18": 2.22
+        },
+        "ranks": {
+          "roe": 5.0,
+          "deduct_np_yoy": 9.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 5.0,
+          "pe_ttm": 3.0,
+          "vol_ratio": 7.0,
+          "rsi12": 8.0,
+          "bias18": 8.0
+        },
+        "values": {
+          "roe": 3.86,
+          "deduct_np_yoy": -46.966686155041,
+          "gross_margin": 18.7438303614,
+          "debt_ratio": 36.0216807549,
+          "pe_ttm": 74.23,
+          "vol_ratio": 0.806,
+          "rsi12": 42.0,
+          "bias18": -6.81
+        },
+        "metric_count": 8
+      },
+      {
+        "score_rank": 10,
+        "code": "601456",
+        "name": "海通发展",
+        "theme": "干散货海运",
+        "total": 25.54,
+        "grade": "D",
+        "scores": {
+          "roe": 3.33,
+          "deduct_np_yoy": 7.78,
+          "gross_margin": null,
+          "debt_ratio": 0.0,
+          "pe_ttm": 1.11,
+          "vol_ratio": 4.44,
+          "rsi12": 4.44,
+          "bias18": 4.44
+        },
+        "ranks": {
+          "roe": 7.0,
+          "deduct_np_yoy": 3.0,
+          "gross_margin": null,
+          "debt_ratio": 10.0,
+          "pe_ttm": 9.0,
+          "vol_ratio": 6.0,
+          "rsi12": 6.0,
+          "bias18": 6.0
+        },
+        "values": {
+          "roe": 2.69,
+          "deduct_np_yoy": 25.455204314934,
+          "gross_margin": null,
+          "debt_ratio": 78.5089909723,
+          "pe_ttm": 21.35,
+          "vol_ratio": 0.822,
+          "rsi12": 46.35,
+          "bias18": -0.44
+        },
+        "metric_count": 7
+      }
+    ]
+  },
   "stocks": [
     {
       "rank": 1,
       "total_rank": 1,
-      "code": "300408",
-      "name": "三环集团",
-      "theme": "AI服务器/MLCC紧缺",
-      "pct_chg": -1.24,
-      "flag": "",
-      "s_trend": 8.78,
-      "s_momentum": 9.5,
-      "s_volprice": 5.4,
-      "s_capital": 9.5,
-      "s_breakout": 13.33,
-      "tech_score": 39.53,
-      "s_pead": 4.5,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 4.5,
-      "s_lev": 2.5,
-      "fund_score": 13.4,
-      "total_score": 52.93,
-      "grade": "B+ 中上"
+      "code": "603270",
+      "name": "金帝股份",
+      "theme": "液冷散热/AIDC",
+      "pct_chg": 10.01,
+      "flag": "T-1涨停",
+      "total_score": 46.81,
+      "tech_score": 46.81,
+      "grade": "B",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 2.95,
+          "deduct_np_yoy": -12.420588456351,
+          "gross_margin": 26.5783739896,
+          "debt_ratio": 65.731297853,
+          "pe_ttm": 37.47,
+          "vol_ratio": 2.434,
+          "rsi12": 65.14,
+          "bias18": 11.38
+        },
+        "score": {
+          "roe": 4.44,
+          "deduct_np_yoy": 2.22,
+          "gross_margin": 5.71,
+          "debt_ratio": 2.22,
+          "pe_ttm": 4.44,
+          "vol_ratio": 8.89,
+          "rsi12": 8.89,
+          "bias18": 10.0
+        },
+        "rank": {
+          "roe": 6.0,
+          "deduct_np_yoy": 8.0,
+          "gross_margin": 4.0,
+          "debt_ratio": 8.0,
+          "pe_ttm": 6.0,
+          "vol_ratio": 2.0,
+          "rsi12": 2.0,
+          "bias18": 1.0
+        }
+      }
     },
     {
       "rank": 2,
       "total_rank": 2,
-      "code": "000636",
-      "name": "风华高科",
-      "theme": "",
-      "pct_chg": -4.03,
+      "code": "688150",
+      "name": "莱特光电",
+      "theme": "OLED材料",
+      "pct_chg": -2.99,
       "flag": "",
-      "s_trend": 8.4,
-      "s_momentum": 10.5,
-      "s_volprice": 8.1,
-      "s_capital": 2.0,
-      "s_breakout": 15.67,
-      "tech_score": 37.97,
-      "s_pead": 5.0,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 1.5,
-      "s_lev": 2.5,
-      "fund_score": 11.4,
-      "total_score": 49.37,
-      "grade": "B  中等"
+      "total_score": 46.66,
+      "tech_score": 46.66,
+      "grade": "B",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 5.54,
+          "deduct_np_yoy": -11.899119454448,
+          "gross_margin": 71.2396948713,
+          "debt_ratio": 14.8445904145,
+          "pe_ttm": 72.15,
+          "vol_ratio": 0.783,
+          "rsi12": 42.78,
+          "bias18": -5.42
+        },
+        "score": {
+          "roe": 7.78,
+          "deduct_np_yoy": 3.33,
+          "gross_margin": 10.0,
+          "debt_ratio": 10.0,
+          "pe_ttm": 6.67,
+          "vol_ratio": 2.22,
+          "rsi12": 3.33,
+          "bias18": 3.33
+        },
+        "rank": {
+          "roe": 3.0,
+          "deduct_np_yoy": 7.0,
+          "gross_margin": 1.0,
+          "debt_ratio": 1.0,
+          "pe_ttm": 4.0,
+          "vol_ratio": 8.0,
+          "rsi12": 7.0,
+          "bias18": 7.0
+        }
+      }
     },
     {
       "rank": 3,
@@ -58,114 +590,229 @@
       "code": "300888",
       "name": "集泰股份",
       "theme": "液冷散热/AIDC",
-      "pct_chg": 2.06,
+      "pct_chg": -1.67,
       "flag": "",
-      "s_trend": 8.03,
-      "s_momentum": 15.0,
-      "s_volprice": 7.8,
-      "s_capital": 5.5,
-      "s_breakout": NaN,
-      "tech_score": 36.33,
-      "s_pead": 2.5,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 3.5,
-      "s_lev": 2.5,
-      "fund_score": 11.0,
-      "total_score": 47.33,
-      "grade": "B  中等"
+      "total_score": 46.36,
+      "tech_score": 46.36,
+      "grade": "B",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 4.36,
+          "deduct_np_yoy": 0.369652131327,
+          "gross_margin": 48.9963513201,
+          "debt_ratio": 34.1568608975,
+          "pe_ttm": 22.06,
+          "vol_ratio": 0.858,
+          "rsi12": 48.79,
+          "bias18": -0.16
+        },
+        "score": {
+          "roe": 6.67,
+          "deduct_np_yoy": 4.44,
+          "gross_margin": 8.57,
+          "debt_ratio": 6.67,
+          "pe_ttm": 2.22,
+          "vol_ratio": 6.67,
+          "rsi12": 5.56,
+          "bias18": 5.56
+        },
+        "rank": {
+          "roe": 4.0,
+          "deduct_np_yoy": 6.0,
+          "gross_margin": 2.0,
+          "debt_ratio": 4.0,
+          "pe_ttm": 8.0,
+          "vol_ratio": 4.0,
+          "rsi12": 5.0,
+          "bias18": 5.0
+        }
+      }
     },
     {
       "rank": 4,
       "total_rank": 4,
-      "code": "601456",
-      "name": "海通发展",
-      "theme": "干散货海运",
-      "pct_chg": 0.79,
+      "code": "300408",
+      "name": "三环集团",
+      "theme": "AI服务器/MLCC紧缺",
+      "pct_chg": -1.24,
       "flag": "",
-      "s_trend": 8.25,
-      "s_momentum": 13.5,
-      "s_volprice": 7.5,
-      "s_capital": 7.0,
-      "s_breakout": NaN,
-      "tech_score": 36.25,
-      "s_pead": 4.0,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 2.0,
-      "s_lev": 2.5,
-      "fund_score": 11.0,
-      "total_score": 47.25,
-      "grade": "B  中等"
+      "total_score": 43.81,
+      "tech_score": 43.81,
+      "grade": "B",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 8.61,
+          "deduct_np_yoy": 69.655658813911,
+          "gross_margin": 44.3196613034,
+          "debt_ratio": 20.3582833407,
+          "pe_ttm": 47.59,
+          "vol_ratio": 0.743,
+          "rsi12": 40.3,
+          "bias18": -8.2
+        },
+        "score": {
+          "roe": 8.89,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 7.14,
+          "debt_ratio": 8.89,
+          "pe_ttm": 5.56,
+          "vol_ratio": 1.11,
+          "rsi12": 1.11,
+          "bias18": 1.11
+        },
+        "rank": {
+          "roe": 2.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 3.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 5.0,
+          "vol_ratio": 9.0,
+          "rsi12": 9.0,
+          "bias18": 9.0
+        }
+      }
     },
     {
       "rank": 5,
       "total_rank": 5,
-      "code": "603270",
-      "name": "金帝股份",
-      "theme": "液冷散热/AIDC",
-      "pct_chg": -4.09,
+      "code": "002475",
+      "name": "立讯精密",
+      "theme": "",
+      "pct_chg": 0.28,
       "flag": "",
-      "s_trend": 9.38,
-      "s_momentum": 11.7,
-      "s_volprice": 12.3,
-      "s_capital": 2.0,
-      "s_breakout": NaN,
-      "tech_score": 35.38,
-      "s_pead": 1.5,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 2.5,
-      "s_lev": 2.5,
-      "fund_score": 9.4,
-      "total_score": 44.78,
-      "grade": "B  中等"
+      "total_score": 38.9,
+      "tech_score": 38.9,
+      "grade": "C",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 8.76,
+          "deduct_np_yoy": 6.472875651221,
+          "gross_margin": 11.7785360877,
+          "debt_ratio": 67.4394845184,
+          "pe_ttm": 24.38,
+          "vol_ratio": 0.854,
+          "rsi12": 50.45,
+          "bias18": 1.67
+        },
+        "score": {
+          "roe": 10.0,
+          "deduct_np_yoy": 5.56,
+          "gross_margin": 0.0,
+          "debt_ratio": 1.11,
+          "pe_ttm": 3.33,
+          "vol_ratio": 5.56,
+          "rsi12": 6.67,
+          "bias18": 6.67
+        },
+        "rank": {
+          "roe": 1.0,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 8.0,
+          "debt_ratio": 9.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 5.0,
+          "rsi12": 4.0,
+          "bias18": 4.0
+        }
+      }
     },
     {
       "rank": 6,
       "total_rank": 6,
+      "code": "000636",
+      "name": "风华高科",
+      "theme": "",
+      "pct_chg": -4.03,
+      "flag": "",
+      "total_score": 38.42,
+      "tech_score": 38.42,
+      "grade": "C",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 2.3,
+          "deduct_np_yoy": 68.836636762562,
+          "gross_margin": 18.7570541492,
+          "debt_ratio": 25.2264347597,
+          "pe_ttm": 82.01,
+          "vol_ratio": 0.959,
+          "rsi12": 39.77,
+          "bias18": -12.99
+        },
+        "score": {
+          "roe": 2.22,
+          "deduct_np_yoy": 8.89,
+          "gross_margin": 2.86,
+          "debt_ratio": 7.78,
+          "pe_ttm": 8.89,
+          "vol_ratio": 7.78,
+          "rsi12": 0.0,
+          "bias18": 0.0
+        },
+        "rank": {
+          "roe": 8.0,
+          "deduct_np_yoy": 2.0,
+          "gross_margin": 6.0,
+          "debt_ratio": 3.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 10.0,
+          "bias18": 10.0
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "total_rank": 7,
       "code": "002639",
       "name": "雪人集团",
       "theme": "",
       "pct_chg": 10.03,
       "flag": "T-1涨停",
-      "s_trend": 7.35,
-      "s_momentum": 15.36,
-      "s_volprice": 13.8,
-      "s_capital": 9.5,
-      "s_breakout": 11.0,
-      "tech_score": 37.06,
-      "s_pead": 0.5,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 0.5,
-      "s_lev": 2.5,
-      "fund_score": 7.0,
-      "total_score": 44.06,
-      "grade": "B  中等"
-    },
-    {
-      "rank": 7,
-      "total_rank": 7,
-      "code": "688150",
-      "name": "莱特光电",
-      "theme": "OLED材料",
-      "pct_chg": -2.82,
-      "flag": "",
-      "s_trend": 8.25,
-      "s_momentum": 8.1,
-      "s_volprice": 6.9,
-      "s_capital": 8.0,
-      "s_breakout": NaN,
-      "tech_score": 31.25,
-      "s_pead": 1.0,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 4.0,
-      "s_lev": 2.5,
-      "fund_score": 10.2,
-      "total_score": 41.45,
-      "grade": "C  偏弱"
+      "total_score": 37.62,
+      "tech_score": 37.62,
+      "grade": "C",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 0.24,
+          "deduct_np_yoy": -105.07134118245,
+          "gross_margin": 19.8734935842,
+          "debt_ratio": 49.4299953038,
+          "pe_ttm": -394.41,
+          "vol_ratio": 3.083,
+          "rsi12": 69.18,
+          "bias18": 10.26
+        },
+        "score": {
+          "roe": 0.0,
+          "deduct_np_yoy": 0.0,
+          "gross_margin": 4.29,
+          "debt_ratio": 4.44,
+          "pe_ttm": 0.0,
+          "vol_ratio": 10.0,
+          "rsi12": 10.0,
+          "bias18": 8.89
+        },
+        "rank": {
+          "roe": 10.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 5.0,
+          "debt_ratio": 6.0,
+          "pe_ttm": 10.0,
+          "vol_ratio": 1.0,
+          "rsi12": 1.0,
+          "bias18": 2.0
+        }
+      }
     },
     {
       "rank": 8,
@@ -173,68 +820,137 @@
       "code": "601099",
       "name": "太平洋航运",
       "theme": "干散货海运",
-      "pct_chg": 0.56,
+      "pct_chg": -2.73,
       "flag": "",
-      "s_trend": 8.7,
-      "s_momentum": 9.8,
-      "s_volprice": 6.6,
-      "s_capital": 5.5,
-      "s_breakout": NaN,
-      "tech_score": 30.6,
-      "s_pead": 3.5,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 1.0,
-      "s_lev": 2.5,
-      "fund_score": 9.8,
-      "total_score": 40.4,
-      "grade": "C  偏弱"
+      "total_score": 36.67,
+      "tech_score": 36.67,
+      "grade": "C",
+      "score_source": "rank8_metrics",
+      "metric_count": 7,
+      "metrics": {
+        "value": {
+          "roe": 1.44,
+          "deduct_np_yoy": 16.62952440473,
+          "gross_margin": null,
+          "debt_ratio": 53.7173347454,
+          "pe_ttm": 196.92,
+          "vol_ratio": 0.627,
+          "rsi12": 56.96,
+          "bias18": 2.79
+        },
+        "score": {
+          "roe": 1.11,
+          "deduct_np_yoy": 6.67,
+          "gross_margin": null,
+          "debt_ratio": 3.33,
+          "pe_ttm": 10.0,
+          "vol_ratio": 0.0,
+          "rsi12": 7.78,
+          "bias18": 7.78
+        },
+        "rank": {
+          "roe": 9.0,
+          "deduct_np_yoy": 4.0,
+          "gross_margin": null,
+          "debt_ratio": 7.0,
+          "pe_ttm": 1.0,
+          "vol_ratio": 10.0,
+          "rsi12": 3.0,
+          "bias18": 3.0
+        }
+      }
     },
     {
       "rank": 9,
       "total_rank": 9,
-      "code": "002475",
-      "name": "立讯精密",
-      "theme": "",
-      "pct_chg": -2.26,
+      "code": "603678",
+      "name": "火炬电子",
+      "theme": "AI服务器/MLCC紧缺",
+      "pct_chg": -2.0,
       "flag": "",
-      "s_trend": 8.03,
-      "s_momentum": 6.8,
-      "s_volprice": 6.0,
-      "s_capital": 2.5,
-      "s_breakout": NaN,
-      "tech_score": 23.32,
-      "s_pead": 3.0,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 5.0,
-      "s_lev": 2.5,
-      "fund_score": 12.6,
-      "total_score": 35.92,
-      "grade": "C  偏弱"
+      "total_score": 29.21,
+      "tech_score": 29.21,
+      "grade": "D",
+      "score_source": "rank8_metrics",
+      "metric_count": 8,
+      "metrics": {
+        "value": {
+          "roe": 3.86,
+          "deduct_np_yoy": -46.966686155041,
+          "gross_margin": 18.7438303614,
+          "debt_ratio": 36.0216807549,
+          "pe_ttm": 74.23,
+          "vol_ratio": 0.806,
+          "rsi12": 42.0,
+          "bias18": -6.81
+        },
+        "score": {
+          "roe": 5.56,
+          "deduct_np_yoy": 1.11,
+          "gross_margin": 1.43,
+          "debt_ratio": 5.56,
+          "pe_ttm": 7.78,
+          "vol_ratio": 3.33,
+          "rsi12": 2.22,
+          "bias18": 2.22
+        },
+        "rank": {
+          "roe": 5.0,
+          "deduct_np_yoy": 9.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 5.0,
+          "pe_ttm": 3.0,
+          "vol_ratio": 7.0,
+          "rsi12": 8.0,
+          "bias18": 8.0
+        }
+      }
     },
     {
       "rank": 10,
       "total_rank": 10,
-      "code": "603678",
-      "name": "火炬电子",
-      "theme": "AI服务器/MLCC紧缺",
-      "pct_chg": -4.37,
+      "code": "601456",
+      "name": "海通发展",
+      "theme": "干散货海运",
+      "pct_chg": -1.67,
       "flag": "",
-      "s_trend": 7.35,
-      "s_momentum": 5.9,
-      "s_volprice": 8.1,
-      "s_capital": 3.5,
-      "s_breakout": NaN,
-      "tech_score": 24.85,
-      "s_pead": 2.0,
-      "s_consensus": 2.5,
-      "s_rating": 2.75,
-      "s_quality": 3.0,
-      "s_lev": 2.5,
-      "fund_score": 10.2,
-      "total_score": 35.05,
-      "grade": "C  偏弱"
+      "total_score": 25.54,
+      "tech_score": 25.54,
+      "grade": "D",
+      "score_source": "rank8_metrics",
+      "metric_count": 7,
+      "metrics": {
+        "value": {
+          "roe": 2.69,
+          "deduct_np_yoy": 25.455204314934,
+          "gross_margin": null,
+          "debt_ratio": 78.5089909723,
+          "pe_ttm": 21.35,
+          "vol_ratio": 0.822,
+          "rsi12": 46.35,
+          "bias18": -0.44
+        },
+        "score": {
+          "roe": 3.33,
+          "deduct_np_yoy": 7.78,
+          "gross_margin": null,
+          "debt_ratio": 0.0,
+          "pe_ttm": 1.11,
+          "vol_ratio": 4.44,
+          "rsi12": 4.44,
+          "bias18": 4.44
+        },
+        "rank": {
+          "roe": 7.0,
+          "deduct_np_yoy": 3.0,
+          "gross_margin": null,
+          "debt_ratio": 10.0,
+          "pe_ttm": 9.0,
+          "vol_ratio": 6.0,
+          "rsi12": 6.0,
+          "bias18": 6.0
+        }
+      }
     }
   ]
 }
