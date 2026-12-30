@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>股票池打分报告 - 调研基地_2026-12-30</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f5f7fa; 
+            color: #1f2933; 
+            line-height: 1.6;
+        }
+        .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+        .header { 
+            background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);
+            color: white; padding: 30px; border-radius: 12px; margin-bottom: 20px;
+        }
+        .header h1 { font-size: 28px; margin-bottom: 8px; }
+        .header .meta { opacity: 0.9; font-size: 14px; }
+        .section { 
+            background: white; border-radius: 12px; padding: 24px; margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .section-title { 
+            font-size: 18px; font-weight: 600; margin-bottom: 16px; 
+            padding-bottom: 12px; border-bottom: 2px solid #e5e7eb;
+        }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        th { 
+            background: #f8fafc; color: #64748b; font-weight: 600; 
+            text-align: left; padding: 12px 8px; border-bottom: 2px solid #e2e8f0;
+        }
+        td { padding: 10px 8px; border-bottom: 1px solid #f1f5f9; }
+        tr:hover { background: #f8fafc; }
+        .rank-cell { font-weight: 600; color: #64748b; width: 50px; }
+        .code-cell a { color: #2563eb; text-decoration: none; }
+        .code-cell a:hover { text-decoration: underline; }
+        .name-cell { font-weight: 500; }
+        .theme-cell { color: #64748b; font-size: 12px; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .score-cell { font-weight: 600; color: #1e3a5f; font-size: 15px; }
+        .grade-cell { font-weight: 600; font-size: 12px; }
+        .dim-cell { color: #64748b; font-size: 12px; }
+        
+        /* Top Stock Cards */
+        .top-stock-card {
+            background: #fafbfc; border: 1px solid #e5e7eb; border-radius: 12px;
+            padding: 20px; margin-bottom: 16px;
+        }
+        .stock-header {
+            display: flex; align-items: center; gap: 16px; margin-bottom: 16px;
+        }
+        .stock-rank {
+            width: 48px; height: 48px; border-radius: 50%;
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            color: white; display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 18px;
+        }
+        .stock-basic { flex: 1; }
+        .stock-name { font-size: 20px; font-weight: 600; color: #1f2933; }
+        .stock-code { font-size: 13px; color: #64748b; font-family: monospace; }
+        .stock-theme { 
+            background: #e0e7ff; color: #4338ca; padding: 4px 12px; border-radius: 20px;
+            font-size: 12px; font-weight: 500;
+        }
+        .stock-price-row {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 12px 0; border-bottom: 1px solid #e5e7eb; margin-bottom: 12px;
+        }
+        .price-main { display: flex; align-items: baseline; gap: 12px; }
+        .price-value { font-size: 28px; font-weight: 700; color: #1f2933; }
+        .price-change { font-size: 16px; font-weight: 600; }
+        .stock-meta { display: flex; gap: 16px; }
+        .meta-item { font-size: 12px; color: #64748b; }
+        .stock-scores { margin-bottom: 12px; }
+        .score-bar {
+            display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
+        }
+        .score-fill {
+            height: 8px; border-radius: 4px; min-width: 4px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+        }
+        .score-label { font-size: 12px; color: #64748b; width: 80px; }
+        .stock-financials {
+            display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 12px;
+            padding: 12px; background: white; border-radius: 8px;
+        }
+        .fin-item { display: flex; flex-direction: column; align-items: center; }
+        .fin-label { font-size: 11px; color: #64748b; }
+        .fin-value { font-size: 16px; font-weight: 600; }
+        .stock-technical {
+            display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px;
+            margin-bottom: 12px;
+        }
+        .tech-item {
+            text-align: center; padding: 8px; background: white; border-radius: 6px;
+        }
+        .tech-label { font-size: 11px; color: #64748b; }
+        .tech-value { font-size: 14px; font-weight: 600; color: #1f2933; }
+        .tech-diagnosis {
+            padding: 12px; background: white; border-radius: 8px; margin-bottom: 12px;
+        }
+        .diagnosis-title { font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 8px; }
+        .diagnosis-items { display: flex; gap: 8px; flex-wrap: wrap; }
+        .diagnosis-tag {
+            background: #dbeafe; color: #1e40af; padding: 4px 10px; border-radius: 12px;
+            font-size: 12px;
+        }
+        .analysis-text {
+            padding: 16px; background: #f0f9ff; border-left: 3px solid #0ea5e9;
+            border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.8; color: #334155;
+            margin-bottom: 12px;
+        }
+        .stock-footer {
+            display: flex; justify-content: flex-end; align-items: center;
+            padding-top: 12px; border-top: 1px solid #e5e7eb;
+        }
+        .final-score { display: flex; align-items: center; gap: 12px; }
+        .score-value { font-size: 24px; font-weight: 700; color: #1e3a5f; }
+        .score-grade { font-size: 14px; font-weight: 600; }
+        
+        /* Scrollable table */
+        .table-container { overflow-x: auto; }
+        
+        /* Topbar (navigation) */
+        .topbar { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+        .back-link {
+            display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+            background: #fff; border: 1px solid #e2e8f0; border-radius: 10px;
+            color: #475569; font-size: 13px; text-decoration: none; transition: all .15s;
+        }
+        .back-link:hover { border-color: #2563eb; color: #2563eb; }
+        
+        /* Link card to standalone table subpage */
+        .table-link-card {
+            display: flex; align-items: center; gap: 16px; padding: 18px 20px;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border: 1px solid #bae6fd; border-radius: 12px; text-decoration: none;
+            color: #0c4a6e; transition: all .15s;
+        }
+        .table-link-card:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(37,99,235,.12); border-color: #2563eb; }
+        .table-link-card .tl-icon { font-size: 28px; }
+        .table-link-card .tl-text { flex: 1; }
+        .table-link-card .tl-title { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+        .table-link-card .tl-sub { font-size: 12px; color: #0369a1; opacity: .85; }
+        .table-link-card .tl-arrow { font-size: 22px; font-weight: 700; color: #2563eb; }
+        
+        @media (max-width: 768px) {
+            .container { padding: 12px; }
+            .header { padding: 20px; }
+            .header h1 { font-size: 22px; }
+            .stock-technical { grid-template-columns: repeat(3, 1fr); }
+            .stock-price-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+            .table-link-card { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="topbar">
+            <a class="back-link" href="index.html">← 打分汇总</a>
+        </div>
+        <div class="header">
+            <h1>📊 股票池打分报告</h1>
+            <div class="meta">
+                <span>调研基地_2026-12-30</span> · <span>📅 数据截至 2026-12-30 收盘</span> · <span>⏱ 生成于 2026-12-31 02:06:36</span> · <span>共 389 只个股</span>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="section-title">🏆 Top 3 个股详细分析</div>
+            
+        <div class="top-stock-card">
+            <div class="stock-header">
+                <div class="stock-rank">TOP 1</div>
+                <div class="stock-basic">
+                    <div class="stock-name">盛龙股份</div>
+                    <div class="stock-code">001257</div>
+                </div>
+                <div class="stock-theme">战略金属：钨出口管控涨停、钼价看8000、力勤收购坦桑尼亚镍矿与能源金属底部</div>
+            </div>
+            <div class="stock-price-row">
+                <div class="price-main">
+                    <span class="price-value">18.93</span>
+                    <span class="price-change" style="color:#ef4444">+9.99%</span>
+                </div>
+                <div class="stock-meta">
+                    <span class="meta-item">34754548965.81</span>
+                    <span class="meta-item">PE 0.5</span>
+                    <span class="meta-item">PB 115628.0</span>
+                </div>
+            </div>
+            <div class="stock-scores">
+                <div class="score-bar"><div class="score-fill" style="width:82.6%;background:#ef4444"></div><span class="score-label">ROE 8.3</span></div><div class="score-bar"><div class="score-fill" style="width:55.3%;background:#f59e0b"></div><span class="score-label">扣非净利增长 5.5</span></div><div class="score-bar"><div class="score-fill" style="width:85.0%;background:#ef4444"></div><span class="score-label">毛利率 8.5</span></div><div class="score-bar"><div class="score-fill" style="width:89.9%;background:#f59e0b"></div><span class="score-label">资产负债率↓ 9.0</span></div><div class="score-bar"><div class="score-fill" style="width:71.2%;background:#ef4444"></div><span class="score-label">PE(TTM) 7.1</span></div><div class="score-bar"><div class="score-fill" style="width:96.6%;background:#f59e0b"></div><span class="score-label">量比 9.7</span></div><div class="score-bar"><div class="score-fill" style="width:89.2%;background:#ef4444"></div><span class="score-label">RSI 8.9</span></div><div class="score-bar"><div class="score-fill" style="width:89.4%;background:#f59e0b"></div><span class="score-label">乖离率 8.9</span></div>
+            </div>
+            <div class="stock-financials"><span class="fin-item"><span class="fin-label">PE(TTM)</span><span class="fin-value">0.5</span></span><span class="fin-item"><span class="fin-label">PB</span><span class="fin-value">115628.0</span></span></div>
+            <div class="stock-technical">
+                <div class="tech-item"><span class="tech-label">当前价</span><span class="tech-value">18.93</span></div>
+                <div class="tech-item"><span class="tech-label">MA5</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA10</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA20</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">量比</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">位置</span><span class="tech-value">0%</span></div>
+            </div>
+            <div class="tech-diagnosis">
+                <div class="diagnosis-title">技术面诊断</div>
+                <div class="diagnosis-items">
+                    <span class="diagnosis-tag">短期均线支撑有效</span><span class="diagnosis-tag">量能萎缩至 0.0 倍</span><span class="diagnosis-tag">处于近期低位区域</span>
+                </div>
+            </div>
+            <div class="analysis-text">**盛龙股份（001257）** 属于 **战略金属：钨出口管控涨停、钼价看8000、力勤收购坦桑尼亚镍矿与能源金属底部** 主题，八指标排名积分 **65.9/80**（评级：A+）。 T-1 涨跌幅 +9.99%。
+
+**八指标池内排名积分（第一名 10 分 / 最后一名 0 分）：**
+- ROE：原始值 +14.22（%） · 积分 8.3/10 · 池内第 68.5 名，居前
+- 扣非净利增长：原始值 +26.33（%） · 积分 5.5/10 · 池内第 174.0 名，中位
+- 毛利率：原始值 +51.24（%） · 积分 8.5/10 · 池内第 58.0 名，居前
+- 资产负债率↓↓：原始值 +18.90（%） · 积分 9.0/10 · 池内第 40.0 名，居前
+- PE(TTM)：原始值 +31.81（） · 积分 7.1/10 · 池内第 112.0 名，中位
+- 量比：原始值 +2.90（） · 积分 9.7/10 · 池内第 14.0 名，居前
+- RSI：原始值 +69.53（） · 积分 8.9/10 · 池内第 43.0 名，居前
+- 乖离率：原始值 +10.57（%） · 积分 8.9/10 · 池内第 42.0 名，居前
+
+**技术面补充诊断：**短期均线支撑有效；量能萎缩至 0.0 倍；处于近期低位区域
+
+**综合判断：**
+八指标综合居前（65.9/80），财务质量与量价动能配合较好，可列入重点观察；须结合异动与止损纪律。
+
+> 积分仅为池内相对排名，不代表绝对投资价值；缺失指标未参与排名与总分求和。</div>
+            <div class="stock-footer">
+                <div class="final-score">
+                    <span class="score-label">综合总分</span>
+                    <span class="score-value">65.9</span>
+                    <span class="score-grade" style="color:#10b981">A+</span>
+                </div>
+            </div>
+        </div>
+        <div class="top-stock-card">
+            <div class="stock-header">
+                <div class="stock-rank">TOP 2</div>
+                <div class="stock-basic">
+                    <div class="stock-name">华盛锂电</div>
+                    <div class="stock-code">688353</div>
+                </div>
+                <div class="stock-theme">战略金属：钨出口管控涨停、钼价看8000、力勤收购坦桑尼亚镍矿与能源金属底部</div>
+            </div>
+            <div class="stock-price-row">
+                <div class="price-main">
+                    <span class="price-value">64.58</span>
+                    <span class="price-change" style="color:#ef4444">+11.94%</span>
+                </div>
+                <div class="stock-meta">
+                    <span class="meta-item">10300510000.0</span>
+                    <span class="meta-item">PE 0.1</span>
+                    <span class="meta-item">PB 45755.0</span>
+                </div>
+            </div>
+            <div class="stock-scores">
+                <div class="score-bar"><div class="score-fill" style="width:85.3%;background:#ef4444"></div><span class="score-label">ROE 8.5</span></div><div class="score-bar"><div class="score-fill" style="width:93.0%;background:#f59e0b"></div><span class="score-label">扣非净利增长 9.3</span></div><div class="score-bar"><div class="score-fill" style="width:88.9%;background:#ef4444"></div><span class="score-label">毛利率 8.9</span></div><div class="score-bar"><div class="score-fill" style="width:82.7%;background:#f59e0b"></div><span class="score-label">资产负债率↓ 8.3</span></div><div class="score-bar"><div class="score-fill" style="width:45.1%;background:#ef4444"></div><span class="score-label">PE(TTM) 4.5</span></div><div class="score-bar"><div class="score-fill" style="width:97.7%;background:#f59e0b"></div><span class="score-label">量比 9.8</span></div><div class="score-bar"><div class="score-fill" style="width:72.8%;background:#ef4444"></div><span class="score-label">RSI 7.3</span></div><div class="score-bar"><div class="score-fill" style="width:84.8%;background:#f59e0b"></div><span class="score-label">乖离率 8.5</span></div>
+            </div>
+            <div class="stock-financials"><span class="fin-item"><span class="fin-label">PE(TTM)</span><span class="fin-value">0.1</span></span><span class="fin-item"><span class="fin-label">PB</span><span class="fin-value">45755.0</span></span></div>
+            <div class="stock-technical">
+                <div class="tech-item"><span class="tech-label">当前价</span><span class="tech-value">64.58</span></div>
+                <div class="tech-item"><span class="tech-label">MA5</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA10</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA20</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">量比</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">位置</span><span class="tech-value">0%</span></div>
+            </div>
+            <div class="tech-diagnosis">
+                <div class="diagnosis-title">技术面诊断</div>
+                <div class="diagnosis-items">
+                    <span class="diagnosis-tag">短期均线支撑有效</span><span class="diagnosis-tag">量能萎缩至 0.0 倍</span><span class="diagnosis-tag">处于近期低位区域</span>
+                </div>
+            </div>
+            <div class="analysis-text">**华盛锂电（688353）** 属于 **战略金属：钨出口管控涨停、钼价看8000、力勤收购坦桑尼亚镍矿与能源金属底部** 主题，八指标排名积分 **65.0/80**（评级：A+）。 T-1 涨跌幅 +11.94%。
+
+**八指标池内排名积分（第一名 10 分 / 最后一名 0 分）：**
+- ROE：原始值 +15.37（%） · 积分 8.5/10 · 池内第 58.0 名，居前
+- 扣非净利增长：原始值 +588.02（%） · 积分 9.3/10 · 池内第 28.0 名，居前
+- 毛利率：原始值 +56.93（%） · 积分 8.9/10 · 池内第 43.0 名，居前
+- 资产负债率↓↓：原始值 +25.17（%） · 积分 8.3/10 · 池内第 68.0 名，居前
+- PE(TTM)：原始值 +17.82（） · 积分 4.5/10 · 池内第 213.0 名，靠后
+- 量比：原始值 +3.20（） · 积分 9.8/10 · 池内第 10.0 名，居前
+- RSI：原始值 +60.42（） · 积分 7.3/10 · 池内第 106.5 名，中位
+- 乖离率：原始值 +8.14（%） · 积分 8.5/10 · 池内第 60.0 名，居前
+
+**技术面补充诊断：**短期均线支撑有效；量能萎缩至 0.0 倍；处于近期低位区域
+
+**综合判断：**
+八指标综合居前（65.0/80），财务质量与量价动能配合较好，可列入重点观察；须结合异动与止损纪律。
+
+> 积分仅为池内相对排名，不代表绝对投资价值；缺失指标未参与排名与总分求和。</div>
+            <div class="stock-footer">
+                <div class="final-score">
+                    <span class="score-label">综合总分</span>
+                    <span class="score-value">65.0</span>
+                    <span class="score-grade" style="color:#10b981">A+</span>
+                </div>
+            </div>
+        </div>
+        <div class="top-stock-card">
+            <div class="stock-header">
+                <div class="stock-rank">TOP 3</div>
+                <div class="stock-basic">
+                    <div class="stock-name">三未信安</div>
+                    <div class="stock-code">688489</div>
+                </div>
+                <div class="stock-theme">银企直连AI攻击引爆硬加密替代：U盾/加密机50-100亿增量、谷歌Gemini代码失窃与PQC迁移</div>
+            </div>
+            <div class="stock-price-row">
+                <div class="price-main">
+                    <span class="price-value">63.49</span>
+                    <span class="price-change" style="color:#ef4444">+7.98%</span>
+                </div>
+                <div class="stock-meta">
+                    <span class="meta-item">10766541822.050001</span>
+                    <span class="meta-item">PE -0.3</span>
+                    <span class="meta-item">PB 115804.0</span>
+                </div>
+            </div>
+            <div class="stock-scores">
+                <div class="score-bar"><div class="score-fill" style="width:14.9%;background:#ef4444"></div><span class="score-label">ROE 1.5</span></div><div class="score-bar"><div class="score-fill" style="width:75.5%;background:#f59e0b"></div><span class="score-label">扣非净利增长 7.5</span></div><div class="score-bar"><div class="score-fill" style="width:96.3%;background:#ef4444"></div><span class="score-label">毛利率 9.6</span></div><div class="score-bar"><div class="score-fill" style="width:97.4%;background:#f59e0b"></div><span class="score-label">资产负债率↓ 9.7</span></div><div class="score-bar"><div class="score-fill" style="width:99.7%;background:#ef4444"></div><span class="score-label">PE(TTM) 10.0</span></div><div class="score-bar"><div class="score-fill" style="width:62.4%;background:#f59e0b"></div><span class="score-label">量比 6.2</span></div><div class="score-bar"><div class="score-fill" style="width:96.6%;background:#ef4444"></div><span class="score-label">RSI 9.7</span></div><div class="score-bar"><div class="score-fill" style="width:97.9%;background:#f59e0b"></div><span class="score-label">乖离率 9.8</span></div>
+            </div>
+            <div class="stock-financials"><span class="fin-item"><span class="fin-label">PB</span><span class="fin-value">115804.0</span></span></div>
+            <div class="stock-technical">
+                <div class="tech-item"><span class="tech-label">当前价</span><span class="tech-value">63.49</span></div>
+                <div class="tech-item"><span class="tech-label">MA5</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA10</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">MA20</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">量比</span><span class="tech-value">0.00</span></div>
+                <div class="tech-item"><span class="tech-label">位置</span><span class="tech-value">0%</span></div>
+            </div>
+            <div class="tech-diagnosis">
+                <div class="diagnosis-title">技术面诊断</div>
+                <div class="diagnosis-items">
+                    <span class="diagnosis-tag">短期均线支撑有效</span><span class="diagnosis-tag">量能萎缩至 0.0 倍</span><span class="diagnosis-tag">处于近期低位区域</span>
+                </div>
+            </div>
+            <div class="analysis-text">**三未信安（688489）** 属于 **银企直连AI攻击引爆硬加密替代：U盾/加密机50-100亿增量、谷歌Gemini代码失窃与PQC迁移** 主题，八指标排名积分 **64.1/80**（评级：A+）。 T-1 涨跌幅 +7.98%。
+
+**八指标池内排名积分（第一名 10 分 / 最后一名 0 分）：**
+- ROE：原始值 +0.30（%） · 积分 1.5/10 · 池内第 331.0 名，靠后
+- 扣非净利增长：原始值 +92.09（%） · 积分 7.5/10 · 池内第 96.0 名，中位
+- 毛利率：原始值 +75.00（%） · 积分 9.6/10 · 池内第 15.0 名，居前
+- 资产负债率↓↓：原始值 +11.38（%） · 积分 9.7/10 · 池内第 11.0 名，居前
+- PE(TTM)：原始值 +10329.41（） · 积分 10.0/10 · 池内第 2.0 名，居前
+- 量比：原始值 +1.28（） · 积分 6.2/10 · 池内第 147.0 名，中位
+- RSI：原始值 +75.87（） · 积分 9.7/10 · 池内第 14.0 名，居前
+- 乖离率：原始值 +25.83（%） · 积分 9.8/10 · 池内第 9.0 名，居前
+
+**技术面补充诊断：**短期均线支撑有效；量能萎缩至 0.0 倍；处于近期低位区域
+
+**综合判断：**
+八指标综合居前（64.1/80），财务质量与量价动能配合较好，可列入重点观察；须结合异动与止损纪律。
+
+> 积分仅为池内相对排名，不代表绝对投资价值；缺失指标未参与排名与总分求和。</div>
+            <div class="stock-footer">
+                <div class="final-score">
+                    <span class="score-label">综合总分</span>
+                    <span class="score-value">64.1</span>
+                    <span class="score-grade" style="color:#10b981">A+</span>
+                </div>
+            </div>
+        </div>
+        </div>
+        
+        
+<style>
+.dd-sec{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin:18px 0}
+.dd-sec .dd-h{font-size:17px;font-weight:600;color:#0f172a;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid #e5e7eb}
+.dd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.dd-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px}
+.dd-card h3{font-size:15px;margin:0 0 8px;color:#1e293b}
+.dd-card .dd-rank{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:#f59e0b;color:#fff;font-size:12px;font-weight:700;margin-right:6px}
+.dd-kv{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:12.5px;margin:6px 0}
+.dd-kv div{display:flex;justify-content:space-between;border-bottom:1px dashed #eef2f7;padding:2px 0}
+.dd-kv b{color:#0f172a}.dd-kv span{color:#64748b}
+.dd-bar{display:inline-block;width:120px;height:8px;background:#e2e8f0;border-radius:5px;overflow:hidden;vertical-align:middle;margin-right:6px}
+.dd-bar span{display:block;height:100%}
+.dd-pos{color:#dc2626}.dd-neg{color:#16a34a}
+.dd-tag{display:inline-block;background:#e0e7ff;color:#4338ca;border-radius:6px;padding:2px 8px;font-size:11px;margin:2px 2px 2px 0}
+.dd-warn{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412}
+.dd-good{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}
+.dd-bad{background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+.dd-note{font-size:12px;color:#64748b;margin-top:8px;line-height:1.7}
+.dd-verdict{font-size:18px;font-weight:700;padding:8px 12px;border-radius:10px;text-align:center;margin:10px 0}
+.dd-table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+.dd-table th,.dd-table td{border:1px solid #e5e7eb;padding:6px 8px;text-align:left}
+.dd-table th{background:#f1f5f9;color:#64748b}
+.dd-file{margin-top:12px;padding:10px 12px;border:1px dashed #cbd5e1;border-radius:8px;background:#f8fafc;font-size:12.5px;line-height:1.85}
+.dd-file>.dd-file-h{display:block;font-weight:600;color:#0f172a;margin-bottom:6px}
+.dd-file-miss{margin-top:10px;font-size:12px;color:#94a3b8;font-style:italic}
+</style><div class="dd-sec"><div class="dd-h">🔬 Top3 单只深研（交易分析团队 · 三维+异动）</div><div class="dd-note" style="margin-bottom:10px">数据截至 2026-12-30 收盘 ｜ 框架：基本面35%/新闻面20%/资金面35%/技术面10% + A股异常波动偏离值排雷。量化打分为八指标池内排名积分（满分80）与三维深研方向相反时，须结合使用，不可只看打分追入。</div><div class="dd-note" style="margin:-4px 0 10px;padding:8px 10px;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;color:#9a3412">⚠ 数据完整度（自动模式）：本期仅接入「池级量化打分 + 日 K 线 + 技术指标 + 异动偏离」，财务 / 主营结构 / 资金流 / 新闻评级 / PE·市值·目标价 <b>未接入</b>，相关段落一律标「未获取」，三维加权按可用维度重归一。结论仅作技术面观察清单，不构成基本面判断；连接器恢复后请改走全量模式复核。</div><div class="dd-grid">
+<div class="dd-card">
+  <h3><span class="dd-rank">1</span>盛龙股份（SZ001257）</h3>
+  <div class="dd-kv">
+    <div><span>现价</span><b class="dd-pos">18.93</b></div>
+    <div><span>涨跌幅</span><b class="dd-pos">+9.99%</b></div>
+    <div><span>PE/PB</span><b>—/—</b></div>
+    <div><span>总市值</span><b>—</b></div>
+    <div><span>20/60日</span><b class="dd-pos">+15.43%/-7.52%</b></div>
+    <div><span>年初至今</span><b class="dd-pos">—</b></div>
+  </div>
+  <div class="dd-verdict" style="background:#16a34a22;color:#16a34a">综合研判：观望偏多（仅技术面单维口径）　|　可用维度加权 7.00/10（量化原始分 65.92 A+）</div>
+  <div style="font-size:12.5px;line-height:1.9">
+    <div>🔹 基本面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入财务/业务构成接口）</div></div>
+    <div>🔹 新闻面 20% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入新闻/评级接口）</div></div>
+    <div>🔹 资金面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入资金流接口）</div></div>
+    <div>🔹 技术面 10% <span class="dd-bar"><span style="width:70.0%;background:#7c3aed"></span></span><b>7.0</b>/10<div class="dd-note">站上3/3 条均线(+3)；MACD金叉(+2)；RSI6 79 超买；KDJ_J 82 未极端(+1)；距52周高49%(+1)</div></div>
+  </div>
+  <div class="dd-card " style="margin-top:10px">
+    <b>⑥ 异动监控</b>（深证综指 基准，阈值 9.7%）
+    <table class="dd-table"><tr><th>窗口</th><th>个股</th><th>基准</th><th>偏离值</th><th>进度</th><th>等级</th></tr><tr><td>3日</td><td class='dd-pos'>+12.68%</td><td>-0.41%</td><td class='dd-pos'>+13.09%</td><td>135%</td><td>🔴 已触发异动（连续3日）</td></tr><tr><td>10日</td><td class='dd-pos'>+12.61%</td><td>-4.59%</td><td class='dd-pos'>+17.20%</td><td>17%</td><td>⚪ 安全区间</td></tr><tr><td>30日</td><td class='dd-pos'>+12.28%</td><td>-3.64%</td><td class='dd-pos'>+15.92%</td><td>8%</td><td>⚪ 安全区间</td></tr></table>
+    <div class="dd-kv" style="margin-top:8px"><div><span>异动向上天花板</span><b class="dd-pos">—（3日偏离已超阈值，已触发或临近异动）</b></div></div>
+  </div>
+  <div class="dd-kv" style="margin-top:8px">
+    <div><span>建仓参考</span><b class="dd-pos">18.17</b></div>
+    <div><span>止损参考</span><b class="dd-neg">16.9</b></div>
+    <div><span>情绪目标</span><b class="dd-pos">20.82</b></div>
+  </div>
+  <!-- AUTO_GENERATED by top3_deepdive.py · 数据日期 2026-12-30 -->
+<div class="dd-file"><span class="dd-file-h">📁 文件分析总结（自生成 · K 线派生口径 · 数据截至 2026-12-30）</span><div class="dd-note">数据完整度：已接入＝池级量化打分 / 日 K 线 / 技术指标 / 异动偏离；未接入＝财务 · 主营结构 · 资金流 · 新闻评级 · PE/市值/目标价。未接入段落一律标「未获取」，三维加权按可用维度重归一。</div><div><b>① 日期 + 代码/名称：</b>2026-12-30 ｜ 001257 盛龙股份（深市主板，异动基准 深证综指）</div><div><b>② 历史走势回顾：</b>最新收盘 18.93 元；近 187 根日 K 高/低 36.77 / 0.0 元，当前处区间约 51% 分位；近 20 日 +15.43%；近 60 日 -7.52%；区间累计 +142.07%（2026-03-30 → 2026-12-30）。近期催化：—（未获取）（本期未接入新闻/公告源）</div><div><b>③ 业绩情况：</b>—（未获取）（本期未接入财务接口）；池级量化取数（模型派生，非披露财报原文）：ROE +14.22%、扣非净利增长 +26.33%、毛利率 +51.24%、资产负债率 +18.90%</div><div><b>④ 主营结构：</b>—（未获取）（本期未接入业务构成接口）</div><div><b>⑤ 分析：</b>一、池级量化：八指标排名积分 65.92/80（A+），八指标排名积分 65.92/80，「量比」最高 9.7/10、「扣非净利增长」最低 5.5/10（有效 8/8 项）；二、K 线技术：站上3/3 条均线(+3)；MACD金叉(+2)；RSI6 79 超买；KDJ_J 82 未极端(+1)；距52周高49%(+1)；三、资金/基本面/新闻三维：—（未获取）（本期未接入财务/业务构成接口） / —（未获取）（本期未接入资金流接口） / —（未获取）（本期未接入新闻/评级接口）。以上为「八指标排名积分 + K 线」口径的中立拆解，不含财报、公告与产业链调研结论。</div><div><b>⑥ 估值：</b>PE / PB / 总市值 / 目标价：—（未获取）（本期未接入行情估值接口，禁止据 K 线反推估值）。仅提供价格相对位置：52 周区间约 51% 分位（非估值指标）。</div><div><b>⑦ 自己判断：</b>综合研判「观望偏多（仅技术面单维口径）」、可用维度加权 7.0/10，异动排雷：3 日异动 🔴 已触发异动（连续3日）；10 日异动 ⚪ 安全区间；池内标记「T-1涨停」。结论仅基于 K 线派生技术面与池级量化打分，未验证业绩、估值与资金真实性；数据完整度不足，宜作技术面观察清单而非基本面建仓依据，须自行补充财报/估值/公告核验。</div></div>
+</div>
+<div class="dd-card">
+  <h3><span class="dd-rank">3</span>三未信安（SH688489）</h3>
+  <div class="dd-kv">
+    <div><span>现价</span><b class="dd-pos">63.49</b></div>
+    <div><span>涨跌幅</span><b class="dd-pos">+7.98%</b></div>
+    <div><span>PE/PB</span><b>—/—</b></div>
+    <div><span>总市值</span><b>—</b></div>
+    <div><span>20/60日</span><b class="dd-pos">+84.30%/+131.72%</b></div>
+    <div><span>年初至今</span><b class="dd-pos">+104.15%</b></div>
+  </div>
+  <div class="dd-verdict" style="background:#16a34a22;color:#16a34a">综合研判：观望偏多（仅技术面单维口径）　|　可用维度加权 7.00/10（量化原始分 64.07 A+）</div>
+  <div style="font-size:12.5px;line-height:1.9">
+    <div>🔹 基本面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入财务/业务构成接口）</div></div>
+    <div>🔹 新闻面 20% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入新闻/评级接口）</div></div>
+    <div>🔹 资金面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入资金流接口）</div></div>
+    <div>🔹 技术面 10% <span class="dd-bar"><span style="width:70.0%;background:#7c3aed"></span></span><b>7.0</b>/10<div class="dd-note">站上3/3 条均线(+3)；MACD金叉(+2)；RSI6 81 超买；KDJ_J 74 未极端(+1)；距52周高13%(+1)</div></div>
+  </div>
+  <div class="dd-card " style="margin-top:10px">
+    <b>⑥ 异动监控</b>（上证指数 基准，阈值 19.7%）
+    <table class="dd-table"><tr><th>窗口</th><th>个股</th><th>基准</th><th>偏离值</th><th>进度</th><th>等级</th></tr><tr><td>3日</td><td class='dd-pos'>+12.47%</td><td>+0.73%</td><td class='dd-pos'>+11.75%</td><td>60%</td><td>🟢 轻度偏离</td></tr><tr><td>10日</td><td class='dd-pos'>+46.59%</td><td>-1.06%</td><td class='dd-pos'>+47.66%</td><td>48%</td><td>⚪ 安全区间</td></tr><tr><td>30日</td><td class='dd-pos'>+190.57%</td><td>-0.12%</td><td class='dd-pos'>+190.69%</td><td>95%</td><td>🟠 临近严重异动(+200%线)</td></tr></table>
+    <div class="dd-kv" style="margin-top:8px"><div><span>异动向上天花板</span><b class="dd-pos">68.54（较现价+8.0%）</b></div></div>
+  </div>
+  <div class="dd-kv" style="margin-top:8px">
+    <div><span>建仓参考</span><b class="dd-pos">60.95</b></div>
+    <div><span>止损参考</span><b class="dd-neg">56.68</b></div>
+    <div><span>情绪目标</span><b class="dd-pos">69.84</b></div>
+  </div>
+  <!-- AUTO_GENERATED by top3_deepdive.py · 数据日期 2026-12-30 -->
+<div class="dd-file"><span class="dd-file-h">📁 文件分析总结（自生成 · K 线派生口径 · 数据截至 2026-12-30）</span><div class="dd-note">数据完整度：已接入＝池级量化打分 / 日 K 线 / 技术指标 / 异动偏离；未接入＝财务 · 主营结构 · 资金流 · 新闻评级 · PE/市值/目标价。未接入段落一律标「未获取」，三维加权按可用维度重归一。</div><div><b>① 日期 + 代码/名称：</b>2026-12-30 ｜ 688489 三未信安（科创板，异动基准 上证指数）</div><div><b>② 历史走势回顾：</b>最新收盘 63.49 元；近 249 根日 K 高/低 70.0 / 19.12 元，当前处区间约 87% 分位；近 20 日 +84.30%；近 60 日 +131.72%；年初至今 +104.15%；区间累计 +117.80%（2025-12-22 → 2026-12-30）。近期催化：—（未获取）（本期未接入新闻/公告源）</div><div><b>③ 业绩情况：</b>—（未获取）（本期未接入财务接口）；池级量化取数（模型派生，非披露财报原文）：ROE +0.30%、扣非净利增长 +92.09%、毛利率 +75.00%、资产负债率 +11.38%</div><div><b>④ 主营结构：</b>—（未获取）（本期未接入业务构成接口）</div><div><b>⑤ 分析：</b>一、池级量化：八指标排名积分 64.07/80（A+），八指标排名积分 64.07/80，「PE(TTM)」最高 10.0/10、「ROE」最低 1.5/10（有效 8/8 项）；二、K 线技术：站上3/3 条均线(+3)；MACD金叉(+2)；RSI6 81 超买；KDJ_J 74 未极端(+1)；距52周高13%(+1)；三、资金/基本面/新闻三维：—（未获取）（本期未接入财务/业务构成接口） / —（未获取）（本期未接入资金流接口） / —（未获取）（本期未接入新闻/评级接口）。以上为「八指标排名积分 + K 线」口径的中立拆解，不含财报、公告与产业链调研结论。</div><div><b>⑥ 估值：</b>PE / PB / 总市值 / 目标价：—（未获取）（本期未接入行情估值接口，禁止据 K 线反推估值）。仅提供价格相对位置：52 周区间约 87% 分位（非估值指标）。</div><div><b>⑦ 自己判断：</b>综合研判「观望偏多（仅技术面单维口径）」、可用维度加权 7.0/10，异动排雷：3 日异动 🟢 轻度偏离；10 日异动 ⚪ 安全区间；价格处 52 周高位，回撤敏感。结论仅基于 K 线派生技术面与池级量化打分，未验证业绩、估值与资金真实性；数据完整度不足，宜作技术面观察清单而非基本面建仓依据，须自行补充财报/估值/公告核验。</div></div>
+</div>
+<div class="dd-card">
+  <h3><span class="dd-rank">2</span>华盛锂电（SH688353）</h3>
+  <div class="dd-kv">
+    <div><span>现价</span><b class="dd-pos">64.58</b></div>
+    <div><span>涨跌幅</span><b class="dd-pos">+11.94%</b></div>
+    <div><span>PE/PB</span><b>—/—</b></div>
+    <div><span>总市值</span><b>—</b></div>
+    <div><span>20/60日</span><b class="dd-pos">+7.12%/-19.56%</b></div>
+    <div><span>年初至今</span><b class="dd-pos">-43.06%</b></div>
+  </div>
+  <div class="dd-verdict" style="background:#16a34a22;color:#16a34a">综合研判：观望偏多（仅技术面单维口径）　|　可用维度加权 6.00/10（量化原始分 65.03 A+）</div>
+  <div style="font-size:12.5px;line-height:1.9">
+    <div>🔹 基本面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入财务/业务构成接口）</div></div>
+    <div>🔹 新闻面 20% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入新闻/评级接口）</div></div>
+    <div>🔹 资金面 35% <b>—（未获取）</b><div class="dd-note">—（未获取）（本期未接入资金流接口）</div></div>
+    <div>🔹 技术面 10% <span class="dd-bar"><span style="width:60.0%;background:#7c3aed"></span></span><b>6.0</b>/10<div class="dd-note">站上2/3 条均线(+2)；MACD金叉(+2)；RSI6 71 超买；KDJ_J 72 未极端(+1)；距52周高83%(+1)</div></div>
+  </div>
+  <div class="dd-card " style="margin-top:10px">
+    <b>⑥ 异动监控</b>（上证指数 基准，阈值 19.7%）
+    <table class="dd-table"><tr><th>窗口</th><th>个股</th><th>基准</th><th>偏离值</th><th>进度</th><th>等级</th></tr><tr><td>3日</td><td class='dd-pos'>+10.36%</td><td>+0.73%</td><td class='dd-pos'>+9.63%</td><td>49%</td><td>🟢 轻度偏离</td></tr><tr><td>10日</td><td class='dd-pos'>+6.11%</td><td>-1.06%</td><td class='dd-pos'>+7.18%</td><td>7%</td><td>⚪ 安全区间</td></tr><tr><td>30日</td><td class='dd-pos'>+6.92%</td><td>-0.12%</td><td class='dd-pos'>+7.04%</td><td>4%</td><td>⚪ 安全区间</td></tr></table>
+    <div class="dd-kv" style="margin-top:8px"><div><span>异动向上天花板</span><b class="dd-pos">71.08（较现价+10.1%）</b></div></div>
+  </div>
+  <div class="dd-kv" style="margin-top:8px">
+    <div><span>建仓参考</span><b class="dd-pos">62.0</b></div>
+    <div><span>止损参考</span><b class="dd-neg">57.66</b></div>
+    <div><span>情绪目标</span><b class="dd-pos">71.04</b></div>
+  </div>
+  <!-- AUTO_GENERATED by top3_deepdive.py · 数据日期 2026-12-30 -->
+<div class="dd-file"><span class="dd-file-h">📁 文件分析总结（自生成 · K 线派生口径 · 数据截至 2026-12-30）</span><div class="dd-note">数据完整度：已接入＝池级量化打分 / 日 K 线 / 技术指标 / 异动偏离；未接入＝财务 · 主营结构 · 资金流 · 新闻评级 · PE/市值/目标价。未接入段落一律标「未获取」，三维加权按可用维度重归一。</div><div><b>① 日期 + 代码/名称：</b>2026-12-30 ｜ 688353 华盛锂电（科创板，异动基准 上证指数）</div><div><b>② 历史走势回顾：</b>最新收盘 64.58 元；近 249 根日 K 高/低 139.71 / 49.12 元，当前处区间约 17% 分位；近 20 日 +7.12%；近 60 日 -19.56%；年初至今 -43.06%；区间累计 -30.74%（2025-12-22 → 2026-12-30）。近期催化：—（未获取）（本期未接入新闻/公告源）</div><div><b>③ 业绩情况：</b>—（未获取）（本期未接入财务接口）；池级量化取数（模型派生，非披露财报原文）：ROE +15.37%、扣非净利增长 +588.02%、毛利率 +56.93%、资产负债率 +25.17%</div><div><b>④ 主营结构：</b>—（未获取）（本期未接入业务构成接口）</div><div><b>⑤ 分析：</b>一、池级量化：八指标排名积分 65.03/80（A+），八指标排名积分 65.03/80，「量比」最高 9.8/10、「PE(TTM)」最低 4.5/10（有效 8/8 项）；二、K 线技术：站上2/3 条均线(+2)；MACD金叉(+2)；RSI6 71 超买；KDJ_J 72 未极端(+1)；距52周高83%(+1)；三、资金/基本面/新闻三维：—（未获取）（本期未接入财务/业务构成接口） / —（未获取）（本期未接入资金流接口） / —（未获取）（本期未接入新闻/评级接口）。以上为「八指标排名积分 + K 线」口径的中立拆解，不含财报、公告与产业链调研结论。</div><div><b>⑥ 估值：</b>PE / PB / 总市值 / 目标价：—（未获取）（本期未接入行情估值接口，禁止据 K 线反推估值）。仅提供价格相对位置：52 周区间约 17% 分位（非估值指标）。</div><div><b>⑦ 自己判断：</b>综合研判「观望偏多（仅技术面单维口径）」、可用维度加权 6.0/10，异动排雷：3 日异动 🟢 轻度偏离；10 日异动 ⚪ 安全区间。结论仅基于 K 线派生技术面与池级量化打分，未验证业绩、估值与资金真实性；数据完整度不足，宜作技术面观察清单而非基本面建仓依据，须自行补充财报/估值/公告核验。</div></div>
+</div></div></div>
+        
+        <div class="section">
+            <div class="section-title">📈 全池打分结果表格</div>
+            <a class="table-link-card" href="2026-12-30_打分表格.html">
+                <div class="tl-icon">📋</div>
+                <div class="tl-text">
+                    <div class="tl-title">查看完整打分结果表格</div>
+                    <div class="tl-sub">共 389 只个股 · 排名 / 代码 / 名称 / 主题 / 总分 / 评级 / 八指标排名积分明细（满分80） — 独立子页面，支持代码·名称·主题搜索</div>
+                </div>
+                <div class="tl-arrow">→</div>
+            </a>
+        </div>
+        
+        <div class="section" style="text-align:center;color:#94a3b8;font-size:12px;padding:20px;">
+            <p>免责声明：本报告仅供参考，不构成投资建议。数据来自东方财富，可能存在延迟。</p>
+        </div>
+    </div>
+    <script src="../assets/navbar.js"></script>
+</body>
+</html>

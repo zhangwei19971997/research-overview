@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T17:41:30",
+ "generated_at": "2026-12-31T02:09:19",
  "source_pool": "data/roundtable_pool.json",
- "pool_periods": 106,
+ "pool_periods": 107,
  "pool_window": {
   "from": "2026-08-04",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "config": {
   "init_capital": 0,
@@ -3536,18 +3536,18 @@
    "buy": "入池第2个交易日开盘价",
    "sell": "入池第4个交易日收盘价",
    "stats": {
-    "trades": 310,
-    "wins": 125,
+    "trades": 312,
+    "wins": 127,
     "losses": 185,
-    "win_rate": 40.3,
+    "win_rate": 40.7,
     "pl_ratio": 1.15,
-    "avg_win": 778.72,
+    "avg_win": 781.22,
     "avg_loss": 677.74,
-    "total_pnl": -28041.0,
-    "deployed": 3100000.0,
-    "total_return_pct": -0.9,
+    "total_pnl": -26166.0,
+    "deployed": 3120000.0,
+    "total_return_pct": -0.84,
     "max_drawdown_amt": 47570.0,
-    "max_drawdown_pct": 1.53,
+    "max_drawdown_pct": 1.52,
     "max_drawdown_at": "2026-11-23",
     "best_trade": 6422.0,
     "worst_trade": -2483.0
@@ -3764,7 +3764,7 @@
     -28249.0,
     -28808.0,
     -27555.0,
-    -28041.0
+    -26166.0
    ],
    "benchmark": {
     "name": "中证800",
@@ -3881,7 +3881,7 @@
      -1501.22
     ],
     "total_return_pct": -0.05,
-    "excess_return_pct": -0.85
+    "excess_return_pct": -0.79
    },
    "daily": [
     {
@@ -4504,9 +4504,9 @@
     },
     {
      "date": "2026-12-25",
-     "day_pnl": -486.0,
-     "cum_pnl": -28041.0,
-     "n": 1
+     "day_pnl": 1389.0,
+     "cum_pnl": -26166.0,
+     "n": 3
     }
    ],
    "trades": [
@@ -6983,12 +6983,28 @@
      "cum_pnl": -27555.0
     },
     {
+     "code": "300454",
+     "name": "深信服",
+     "entry_date": "2026-12-25",
+     "ret_pct": 6.65,
+     "pnl": 665.0,
+     "cum_pnl": -26890.0
+    },
+    {
+     "code": "300768",
+     "name": "迪普科技",
+     "entry_date": "2026-12-25",
+     "ret_pct": 12.1,
+     "pnl": 1210.0,
+     "cum_pnl": -25680.0
+    },
+    {
      "code": "300921",
      "name": "南凌科技",
      "entry_date": "2026-12-25",
      "ret_pct": -4.86,
      "pnl": -486.0,
-     "cum_pnl": -28041.0
+     "cum_pnl": -26166.0
     }
    ]
   },
