@@ -1,0 +1,1127 @@
+{
+  "meta": {
+    "strategy": "趋势打分 · 八指标排名积分 Top5 收束",
+    "source_file": "C:/Users/Administrator/.workbuddy/sites/research-overview/data/trend/2026-12-24.json",
+    "source_as_of": "2026-12-24",
+    "as_of": "2026-12-24",
+    "generated_at": "2026-12-30 16:14:39",
+    "base_pool_size": 15,
+    "hard_pass_size": 15,
+    "top": 5,
+    "selected_size": 5,
+    "underfilled": false,
+    "score_source": "rank8_metrics",
+    "scoring_rule": "每项在硬过滤候选池内排名，第一名10分、最后一名0分，并列取均值；总分满分80",
+    "financial_report_as_of": "2026-09-30",
+    "metric_directions": {
+      "roe": "higher_better",
+      "deduct_np_yoy": "higher_better",
+      "gross_margin": "higher_better",
+      "debt_ratio": "lower_better",
+      "pe_ttm": "higher_better",
+      "vol_ratio": "higher_better",
+      "rsi12": "higher_better",
+      "bias18": "higher_better"
+    },
+    "metric_coverage": {
+      "roe": 15,
+      "deduct_np_yoy": 15,
+      "gross_margin": 15,
+      "debt_ratio": 15,
+      "pe_ttm": 15,
+      "vol_ratio": 15,
+      "rsi12": 15,
+      "bias18": 15,
+      "roe_ranked": 15,
+      "deduct_np_yoy_ranked": 15,
+      "gross_margin_ranked": 15,
+      "debt_ratio_ranked": 15,
+      "pe_ttm_ranked": 15,
+      "vol_ratio_ranked": 15,
+      "rsi12_ranked": 15,
+      "bias18_ranked": 15
+    },
+    "kline_source": "东方财富 push2his → 新浪日K 兜底",
+    "kline_coverage": 15,
+    "liquidity_checked": 0,
+    "liquidity_skipped": 15,
+    "data_gaps": [
+      "amount_missing_in_sina_fallback"
+    ],
+    "prior_source": "C:/Users/Administrator/.workbuddy/sites/research-overview\\data\\roundtable_pool.json",
+    "funnel": {
+      "base_pool": 15,
+      "hard_pass": 15,
+      "after_liquidity": 15,
+      "hard_rejected": 0,
+      "portfolio_rejected": 10,
+      "selected": 5
+    },
+    "constraints": {
+      "max_per_group": 2,
+      "corr_threshold": 0.8,
+      "max_5d_chg": 25.0,
+      "min_amount": 200000000.0,
+      "prior_penalty": 0.0
+    }
+  },
+  "score_table": {
+    "rule": "池内排名积分：第一名 10.00，最后一名 0.00，并列取均值",
+    "max_per_metric": 10.0,
+    "max_total": 80.0,
+    "pool_size": 15,
+    "metrics": [
+      {
+        "key": "roe",
+        "label": "ROE",
+        "desc": "加权净资产收益率（%）",
+        "higher_better": true,
+        "source": "东财F10 ROEJQ"
+      },
+      {
+        "key": "deduct_np_yoy",
+        "label": "扣非净利增长",
+        "desc": "扣非归母净利润同比（%）",
+        "higher_better": true,
+        "source": "东财F10 KCFJCXSYJLRTZ"
+      },
+      {
+        "key": "gross_margin",
+        "label": "毛利率",
+        "desc": "销售毛利率（%）",
+        "higher_better": true,
+        "source": "东财F10 XSMLL"
+      },
+      {
+        "key": "debt_ratio",
+        "label": "资产负债率",
+        "desc": "资产负债率（%，负向）",
+        "higher_better": false,
+        "source": "东财F10 ZCFZL"
+      },
+      {
+        "key": "pe_ttm",
+        "label": "PE(TTM)",
+        "desc": "滚动市盈率（倍）",
+        "higher_better": true,
+        "source": "腾讯行情PE(TTM)折算T-1"
+      },
+      {
+        "key": "vol_ratio",
+        "label": "量比",
+        "desc": "T-1量 / 前5日均量",
+        "higher_better": true,
+        "source": "前复权日K自算"
+      },
+      {
+        "key": "rsi12",
+        "label": "RSI",
+        "desc": "12日RSI（Wilder）",
+        "higher_better": true,
+        "source": "前复权日K自算"
+      },
+      {
+        "key": "bias18",
+        "label": "乖离率",
+        "desc": "18日乖离率（%）",
+        "higher_better": true,
+        "source": "母池bias18 / 日K自算"
+      }
+    ],
+    "rows": [
+      {
+        "score_rank": 1,
+        "code": "688265.SH",
+        "name": "南模生物",
+        "group": "医药/生物",
+        "total": 57.15,
+        "scores": {
+          "roe": 4.29,
+          "deduct_np_yoy": 2.14,
+          "gross_margin": 8.57,
+          "debt_ratio": 7.86,
+          "pe_ttm": 8.57,
+          "vol_ratio": 9.29,
+          "rsi12": 6.43,
+          "bias18": 10.0
+        },
+        "ranks": {
+          "roe": 9.0,
+          "deduct_np_yoy": 12.0,
+          "gross_margin": 3.0,
+          "debt_ratio": 4.0,
+          "pe_ttm": 3.0,
+          "vol_ratio": 2.0,
+          "rsi12": 6.0,
+          "bias18": 1.0
+        },
+        "values": {
+          "roe": 0.45,
+          "deduct_np_yoy": -189.167151468041,
+          "gross_margin": 53.2632789369,
+          "debt_ratio": 15.7794358482,
+          "pe_ttm": 299.08,
+          "vol_ratio": 2.494,
+          "rsi12": 64.12,
+          "bias18": 18.39
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 2,
+        "code": "000408.SZ",
+        "name": "藏格矿业",
+        "group": "汽车/智驾",
+        "total": 54.29,
+        "scores": {
+          "roe": 10.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 9.29,
+          "debt_ratio": 9.29,
+          "pe_ttm": 3.57,
+          "vol_ratio": 7.14,
+          "rsi12": 5.0,
+          "bias18": 0.0
+        },
+        "ranks": {
+          "roe": 1.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 2.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 10.0,
+          "vol_ratio": 5.0,
+          "rsi12": 8.0,
+          "bias18": 15.0
+        },
+        "values": {
+          "roe": 34.65,
+          "deduct_np_yoy": 125.830163069146,
+          "gross_margin": 67.4880859696,
+          "debt_ratio": 7.5240683077,
+          "pe_ttm": 14.07,
+          "vol_ratio": 2.048,
+          "rsi12": 61.35,
+          "bias18": 3.75
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 3,
+        "code": "301261.SZ",
+        "name": "恒工精密",
+        "group": "机器人",
+        "total": 54.29,
+        "scores": {
+          "roe": 8.57,
+          "deduct_np_yoy": 9.29,
+          "gross_margin": 4.29,
+          "debt_ratio": 1.43,
+          "pe_ttm": 5.71,
+          "vol_ratio": 6.43,
+          "rsi12": 10.0,
+          "bias18": 8.57
+        },
+        "ranks": {
+          "roe": 3.0,
+          "deduct_np_yoy": 2.0,
+          "gross_margin": 9.0,
+          "debt_ratio": 13.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 6.0,
+          "rsi12": 1.0,
+          "bias18": 3.0
+        },
+        "values": {
+          "roe": 8.3,
+          "deduct_np_yoy": 106.856127873315,
+          "gross_margin": 22.4852321744,
+          "debt_ratio": 37.3796624589,
+          "pe_ttm": 64.41,
+          "vol_ratio": 1.979,
+          "rsi12": 68.86,
+          "bias18": 14.39
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 4,
+        "code": "301550.SZ",
+        "name": "斯菱智驱",
+        "group": "机器人",
+        "total": 54.27,
+        "scores": {
+          "roe": 6.43,
+          "deduct_np_yoy": 5.71,
+          "gross_margin": 5.71,
+          "debt_ratio": 5.71,
+          "pe_ttm": 9.29,
+          "vol_ratio": 8.57,
+          "rsi12": 7.14,
+          "bias18": 5.71
+        },
+        "ranks": {
+          "roe": 6.0,
+          "deduct_np_yoy": 7.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 7.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 5.0,
+          "bias18": 7.0
+        },
+        "values": {
+          "roe": 6.16,
+          "deduct_np_yoy": -16.17441343959,
+          "gross_margin": 32.4940922596,
+          "debt_ratio": 28.5770509098,
+          "pe_ttm": 317.78,
+          "vol_ratio": 2.323,
+          "rsi12": 64.44,
+          "bias18": 12.22
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 5,
+        "code": "002292.SZ",
+        "name": "奥飞娱乐",
+        "group": "机器人",
+        "total": 52.86,
+        "scores": {
+          "roe": 7.14,
+          "deduct_np_yoy": 8.57,
+          "gross_margin": 7.86,
+          "debt_ratio": 5.0,
+          "pe_ttm": 5.0,
+          "vol_ratio": 2.86,
+          "rsi12": 9.29,
+          "bias18": 7.14
+        },
+        "ranks": {
+          "roe": 5.0,
+          "deduct_np_yoy": 3.0,
+          "gross_margin": 4.0,
+          "debt_ratio": 8.0,
+          "pe_ttm": 8.0,
+          "vol_ratio": 11.0,
+          "rsi12": 2.0,
+          "bias18": 5.0
+        },
+        "values": {
+          "roe": 6.19,
+          "deduct_np_yoy": 16.373781544154,
+          "gross_margin": 49.5385924999,
+          "debt_ratio": 30.010042347,
+          "pe_ttm": 60.95,
+          "vol_ratio": 1.013,
+          "rsi12": 67.24,
+          "bias18": 13.72
+        },
+        "selected": false,
+        "reject_reason": "group_cap:机器人"
+      },
+      {
+        "score_rank": 6,
+        "code": "603297.SH",
+        "name": "永新光学",
+        "group": "机器人",
+        "total": 50.73,
+        "scores": {
+          "roe": 7.86,
+          "deduct_np_yoy": 7.14,
+          "gross_margin": 6.43,
+          "debt_ratio": 4.29,
+          "pe_ttm": 4.29,
+          "vol_ratio": 7.86,
+          "rsi12": 8.57,
+          "bias18": 4.29
+        },
+        "ranks": {
+          "roe": 4.0,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 6.0,
+          "debt_ratio": 9.0,
+          "pe_ttm": 9.0,
+          "vol_ratio": 4.0,
+          "rsi12": 3.0,
+          "bias18": 9.0
+        },
+        "values": {
+          "roe": 7.23,
+          "deduct_np_yoy": 2.255408788707,
+          "gross_margin": 35.9165329313,
+          "debt_ratio": 30.0369449619,
+          "pe_ttm": 56.53,
+          "vol_ratio": 2.066,
+          "rsi12": 66.87,
+          "bias18": 11.79
+        },
+        "selected": false,
+        "reject_reason": "group_cap:机器人"
+      },
+      {
+        "score_rank": 7,
+        "code": "300829.SZ",
+        "name": "金丹科技",
+        "group": "机器人",
+        "total": 40.0,
+        "scores": {
+          "roe": 5.71,
+          "deduct_np_yoy": 5.0,
+          "gross_margin": 2.86,
+          "debt_ratio": 2.86,
+          "pe_ttm": 7.14,
+          "vol_ratio": 3.57,
+          "rsi12": 7.86,
+          "bias18": 5.0
+        },
+        "ranks": {
+          "roe": 7.0,
+          "deduct_np_yoy": 8.0,
+          "gross_margin": 11.0,
+          "debt_ratio": 11.0,
+          "pe_ttm": 5.0,
+          "vol_ratio": 10.0,
+          "rsi12": 4.0,
+          "bias18": 8.0
+        },
+        "values": {
+          "roe": 3.48,
+          "deduct_np_yoy": -47.932722593958,
+          "gross_margin": 17.5962578725,
+          "debt_ratio": 33.9104698433,
+          "pe_ttm": 131.44,
+          "vol_ratio": 1.179,
+          "rsi12": 65.36,
+          "bias18": 12.17
+        },
+        "selected": false,
+        "reject_reason": "group_cap:机器人"
+      },
+      {
+        "score_rank": 8,
+        "code": "688137.SH",
+        "name": "近岸蛋白",
+        "group": "机器人",
+        "total": 37.85,
+        "scores": {
+          "roe": 0.71,
+          "deduct_np_yoy": 4.29,
+          "gross_margin": 10.0,
+          "debt_ratio": 10.0,
+          "pe_ttm": 0.71,
+          "vol_ratio": 2.14,
+          "rsi12": 2.14,
+          "bias18": 7.86
+        },
+        "ranks": {
+          "roe": 14.0,
+          "deduct_np_yoy": 9.0,
+          "gross_margin": 1.0,
+          "debt_ratio": 1.0,
+          "pe_ttm": 14.0,
+          "vol_ratio": 12.0,
+          "rsi12": 12.0,
+          "bias18": 4.0
+        },
+        "values": {
+          "roe": -2.39,
+          "deduct_np_yoy": -49.347475449993,
+          "gross_margin": 69.8504381871,
+          "debt_ratio": 6.578223644,
+          "pe_ttm": -89.32,
+          "vol_ratio": 0.997,
+          "rsi12": 58.79,
+          "bias18": 14.13
+        },
+        "selected": false,
+        "reject_reason": "group_cap:机器人"
+      },
+      {
+        "score_rank": 9,
+        "code": "002172.SZ",
+        "name": "澳洋健康",
+        "group": "其他",
+        "total": 37.15,
+        "scores": {
+          "roe": 9.29,
+          "deduct_np_yoy": 6.43,
+          "gross_margin": 0.71,
+          "debt_ratio": 0.0,
+          "pe_ttm": 6.43,
+          "vol_ratio": 5.0,
+          "rsi12": 2.86,
+          "bias18": 6.43
+        },
+        "ranks": {
+          "roe": 2.0,
+          "deduct_np_yoy": 6.0,
+          "gross_margin": 14.0,
+          "debt_ratio": 15.0,
+          "pe_ttm": 6.0,
+          "vol_ratio": 8.0,
+          "rsi12": 11.0,
+          "bias18": 6.0
+        },
+        "values": {
+          "roe": 19.26,
+          "deduct_np_yoy": -13.749298998722,
+          "gross_margin": 12.170187962,
+          "debt_ratio": 89.3054660675,
+          "pe_ttm": 105.76,
+          "vol_ratio": 1.273,
+          "rsi12": 58.85,
+          "bias18": 12.53
+        },
+        "selected": true,
+        "reject_reason": null
+      },
+      {
+        "score_rank": 10,
+        "code": "001326.SZ",
+        "name": "联域股份",
+        "group": "机器人",
+        "total": 32.86,
+        "scores": {
+          "roe": 5.0,
+          "deduct_np_yoy": 7.86,
+          "gross_margin": 3.57,
+          "debt_ratio": 2.14,
+          "pe_ttm": 7.86,
+          "vol_ratio": 4.29,
+          "rsi12": 0.0,
+          "bias18": 2.14
+        },
+        "ranks": {
+          "roe": 8.0,
+          "deduct_np_yoy": 4.0,
+          "gross_margin": 10.0,
+          "debt_ratio": 12.0,
+          "pe_ttm": 4.0,
+          "vol_ratio": 9.0,
+          "rsi12": 15.0,
+          "bias18": 12.0
+        },
+        "values": {
+          "roe": 1.9,
+          "deduct_np_yoy": 11.065525630882,
+          "gross_margin": 20.5153301259,
+          "debt_ratio": 34.6122997025,
+          "pe_ttm": 160.31,
+          "vol_ratio": 1.216,
+          "rsi12": 55.71,
+          "bias18": 8.61
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      },
+      {
+        "score_rank": 11,
+        "code": "301231.SZ",
+        "name": "荣信文化",
+        "group": "机器人",
+        "total": 29.28,
+        "scores": {
+          "roe": 1.43,
+          "deduct_np_yoy": 2.86,
+          "gross_margin": 7.14,
+          "debt_ratio": 8.57,
+          "pe_ttm": 1.43,
+          "vol_ratio": 0.71,
+          "rsi12": 3.57,
+          "bias18": 3.57
+        },
+        "ranks": {
+          "roe": 13.0,
+          "deduct_np_yoy": 11.0,
+          "gross_margin": 5.0,
+          "debt_ratio": 3.0,
+          "pe_ttm": 13.0,
+          "vol_ratio": 14.0,
+          "rsi12": 10.0,
+          "bias18": 10.0
+        },
+        "values": {
+          "roe": -1.87,
+          "deduct_np_yoy": -112.837068274219,
+          "gross_margin": 48.1817235471,
+          "debt_ratio": 13.1355223323,
+          "pe_ttm": -85.45,
+          "vol_ratio": 0.622,
+          "rsi12": 59.03,
+          "bias18": 11.15
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      },
+      {
+        "score_rank": 12,
+        "code": "603221.SH",
+        "name": "爱丽家居",
+        "group": "机器人",
+        "total": 25.72,
+        "scores": {
+          "roe": 0.0,
+          "deduct_np_yoy": 1.43,
+          "gross_margin": 0.0,
+          "debt_ratio": 7.14,
+          "pe_ttm": 2.14,
+          "vol_ratio": 1.43,
+          "rsi12": 4.29,
+          "bias18": 9.29
+        },
+        "ranks": {
+          "roe": 15.0,
+          "deduct_np_yoy": 13.0,
+          "gross_margin": 15.0,
+          "debt_ratio": 5.0,
+          "pe_ttm": 12.0,
+          "vol_ratio": 13.0,
+          "rsi12": 9.0,
+          "bias18": 2.0
+        },
+        "values": {
+          "roe": -4.73,
+          "deduct_np_yoy": -476.973367016936,
+          "gross_margin": 5.1868513435,
+          "debt_ratio": 27.624224757,
+          "pe_ttm": -53.22,
+          "vol_ratio": 0.656,
+          "rsi12": 60.54,
+          "bias18": 14.47
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      },
+      {
+        "score_rank": 13,
+        "code": "002389.SZ",
+        "name": "航天彩虹",
+        "group": "机器人",
+        "total": 24.99,
+        "scores": {
+          "roe": 3.57,
+          "deduct_np_yoy": 0.71,
+          "gross_margin": 5.0,
+          "debt_ratio": 3.57,
+          "pe_ttm": 10.0,
+          "vol_ratio": 0.0,
+          "rsi12": 0.71,
+          "bias18": 1.43
+        },
+        "ranks": {
+          "roe": 10.0,
+          "deduct_np_yoy": 14.0,
+          "gross_margin": 8.0,
+          "debt_ratio": 10.0,
+          "pe_ttm": 1.0,
+          "vol_ratio": 15.0,
+          "rsi12": 14.0,
+          "bias18": 13.0
+        },
+        "values": {
+          "roe": -0.02,
+          "deduct_np_yoy": -1411.4369037256,
+          "gross_margin": 22.7053457889,
+          "debt_ratio": 32.3509339311,
+          "pe_ttm": 862.4,
+          "vol_ratio": 0.424,
+          "rsi12": 56.95,
+          "bias18": 5.66
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      },
+      {
+        "score_rank": 14,
+        "code": "002021.SZ",
+        "name": "中捷资源",
+        "group": "机器人",
+        "total": 24.99,
+        "scores": {
+          "roe": 2.14,
+          "deduct_np_yoy": 0.0,
+          "gross_margin": 2.14,
+          "debt_ratio": 6.43,
+          "pe_ttm": 0.0,
+          "vol_ratio": 5.71,
+          "rsi12": 5.71,
+          "bias18": 2.86
+        },
+        "ranks": {
+          "roe": 12.0,
+          "deduct_np_yoy": 15.0,
+          "gross_margin": 12.0,
+          "debt_ratio": 6.0,
+          "pe_ttm": 15.0,
+          "vol_ratio": 7.0,
+          "rsi12": 7.0,
+          "bias18": 11.0
+        },
+        "values": {
+          "roe": -1.15,
+          "deduct_np_yoy": -3683.44269504751,
+          "gross_margin": 17.2453179957,
+          "debt_ratio": 28.2335511498,
+          "pe_ttm": -234.01,
+          "vol_ratio": 1.618,
+          "rsi12": 61.71,
+          "bias18": 9.03
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      },
+      {
+        "score_rank": 15,
+        "code": "600579.SH",
+        "name": "中化装备",
+        "group": "机器人",
+        "total": 23.57,
+        "scores": {
+          "roe": 2.86,
+          "deduct_np_yoy": 3.57,
+          "gross_margin": 1.43,
+          "debt_ratio": 0.71,
+          "pe_ttm": 2.86,
+          "vol_ratio": 10.0,
+          "rsi12": 1.43,
+          "bias18": 0.71
+        },
+        "ranks": {
+          "roe": 11.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 13.0,
+          "debt_ratio": 14.0,
+          "pe_ttm": 11.0,
+          "vol_ratio": 1.0,
+          "rsi12": 13.0,
+          "bias18": 14.0
+        },
+        "values": {
+          "roe": -0.7,
+          "deduct_np_yoy": -71.472285398726,
+          "gross_margin": 17.2035187843,
+          "debt_ratio": 67.7343180368,
+          "pe_ttm": -23.3,
+          "vol_ratio": 6.726,
+          "rsi12": 58.46,
+          "bias18": 5.62
+        },
+        "selected": false,
+        "reject_reason": "rank_cut"
+      }
+    ]
+  },
+  "stocks": [
+    {
+      "code": "688265.SH",
+      "name": "南模生物",
+      "theme": "GPT-Ada点燃Physical-RSI，宇树G1-D部署态与垂类应用落地",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 47.56,
+      "ma6": 41.497,
+      "ma18": 40.174,
+      "ma18_prev": 39.928,
+      "ma18_delta": 0.2461,
+      "bias6": 14.61,
+      "bias18": 18.39,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "688265",
+      "group": "医药/生物",
+      "last_bar_date": "2026-12-24",
+      "amount_20d_avg": null,
+      "ret_5d": 18.51,
+      "metrics": {
+        "value": {
+          "roe": 0.45,
+          "deduct_np_yoy": -189.167151468041,
+          "gross_margin": 53.2632789369,
+          "debt_ratio": 15.7794358482,
+          "pe_ttm": 299.08,
+          "vol_ratio": 2.494,
+          "rsi12": 64.12,
+          "bias18": 18.39
+        },
+        "score": {
+          "roe": 4.29,
+          "deduct_np_yoy": 2.14,
+          "gross_margin": 8.57,
+          "debt_ratio": 7.86,
+          "pe_ttm": 8.57,
+          "vol_ratio": 9.29,
+          "rsi12": 6.43,
+          "bias18": 10.0
+        },
+        "rank": {
+          "roe": 9.0,
+          "deduct_np_yoy": 12.0,
+          "gross_margin": 3.0,
+          "debt_ratio": 4.0,
+          "pe_ttm": 3.0,
+          "vol_ratio": 2.0,
+          "rsi12": 6.0,
+          "bias18": 1.0
+        }
+      },
+      "score": 57.15,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（41.50）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 1
+    },
+    {
+      "code": "000408.SZ",
+      "name": "藏格矿业",
+      "theme": "Optimus周产爬坡与T链核心零部件平台化",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 64.64,
+      "ma6": 62.82,
+      "ma18": 62.303,
+      "ma18_prev": 62.212,
+      "ma18_delta": 0.0911,
+      "bias6": 2.9,
+      "bias18": 3.75,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "000408",
+      "group": "汽车/智驾",
+      "last_bar_date": "2026-12-24",
+      "amount_20d_avg": null,
+      "ret_5d": 3.86,
+      "metrics": {
+        "value": {
+          "roe": 34.65,
+          "deduct_np_yoy": 125.830163069146,
+          "gross_margin": 67.4880859696,
+          "debt_ratio": 7.5240683077,
+          "pe_ttm": 14.07,
+          "vol_ratio": 2.048,
+          "rsi12": 61.35,
+          "bias18": 3.75
+        },
+        "score": {
+          "roe": 10.0,
+          "deduct_np_yoy": 10.0,
+          "gross_margin": 9.29,
+          "debt_ratio": 9.29,
+          "pe_ttm": 3.57,
+          "vol_ratio": 7.14,
+          "rsi12": 5.0,
+          "bias18": 0.0
+        },
+        "rank": {
+          "roe": 1.0,
+          "deduct_np_yoy": 1.0,
+          "gross_margin": 2.0,
+          "debt_ratio": 2.0,
+          "pe_ttm": 10.0,
+          "vol_ratio": 5.0,
+          "rsi12": 8.0,
+          "bias18": 15.0
+        }
+      },
+      "score": 54.29,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（62.82）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 2
+    },
+    {
+      "code": "301261.SZ",
+      "name": "恒工精密",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 88.2,
+      "ma6": 77.79,
+      "ma18": 77.103,
+      "ma18_prev": 76.764,
+      "ma18_delta": 0.3389,
+      "bias6": 13.38,
+      "bias18": 14.39,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "301261",
+      "group": "机器人",
+      "last_bar_date": "2026-12-24",
+      "amount_20d_avg": null,
+      "ret_5d": 13.34,
+      "metrics": {
+        "value": {
+          "roe": 8.3,
+          "deduct_np_yoy": 106.856127873315,
+          "gross_margin": 22.4852321744,
+          "debt_ratio": 37.3796624589,
+          "pe_ttm": 64.41,
+          "vol_ratio": 1.979,
+          "rsi12": 68.86,
+          "bias18": 14.39
+        },
+        "score": {
+          "roe": 8.57,
+          "deduct_np_yoy": 9.29,
+          "gross_margin": 4.29,
+          "debt_ratio": 1.43,
+          "pe_ttm": 5.71,
+          "vol_ratio": 6.43,
+          "rsi12": 10.0,
+          "bias18": 8.57
+        },
+        "rank": {
+          "roe": 3.0,
+          "deduct_np_yoy": 2.0,
+          "gross_margin": 9.0,
+          "debt_ratio": 13.0,
+          "pe_ttm": 7.0,
+          "vol_ratio": 6.0,
+          "rsi12": 1.0,
+          "bias18": 3.0
+        }
+      },
+      "score": 54.29,
+      "score_source": "rank8_metrics",
+      "prior_stat": {
+        "n": 3,
+        "win_rate": 0.667,
+        "pl_ratio": 1.98
+      },
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（77.79）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 3
+    },
+    {
+      "code": "301550.SZ",
+      "name": "斯菱智驱",
+      "theme": "谐波减速器新单涨价20%、产能瓶颈与T链定价权重估",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 138.92,
+      "ma6": 124.393,
+      "ma18": 123.797,
+      "ma18_prev": 123.312,
+      "ma18_delta": 0.4844,
+      "bias6": 11.68,
+      "bias18": 12.22,
+      "cross_date": "2026-12-24",
+      "cross_days_ago": 0,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "301550",
+      "group": "机器人",
+      "last_bar_date": "2026-12-24",
+      "amount_20d_avg": null,
+      "ret_5d": 9.91,
+      "metrics": {
+        "value": {
+          "roe": 6.16,
+          "deduct_np_yoy": -16.17441343959,
+          "gross_margin": 32.4940922596,
+          "debt_ratio": 28.5770509098,
+          "pe_ttm": 317.78,
+          "vol_ratio": 2.323,
+          "rsi12": 64.44,
+          "bias18": 12.22
+        },
+        "score": {
+          "roe": 6.43,
+          "deduct_np_yoy": 5.71,
+          "gross_margin": 5.71,
+          "debt_ratio": 5.71,
+          "pe_ttm": 9.29,
+          "vol_ratio": 8.57,
+          "rsi12": 7.14,
+          "bias18": 5.71
+        },
+        "rank": {
+          "roe": 6.0,
+          "deduct_np_yoy": 7.0,
+          "gross_margin": 7.0,
+          "debt_ratio": 7.0,
+          "pe_ttm": 2.0,
+          "vol_ratio": 3.0,
+          "rsi12": 5.0,
+          "bias18": 7.0
+        }
+      },
+      "score": 54.27,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（124.39）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 4
+    },
+    {
+      "code": "002172.SZ",
+      "name": "澳洋健康",
+      "theme": "GPT-Ada点燃Physical-RSI，宇树G1-D部署态与垂类应用落地",
+      "source_date": "2026-12-24",
+      "flags": {
+        "ma18_up": true,
+        "ma6_above_ma18": true,
+        "close_above_ma18": true,
+        "golden_cross_5d": true
+      },
+      "as_of": "2026-12-24",
+      "close": 5.34,
+      "ma6": 4.902,
+      "ma18": 4.746,
+      "ma18_prev": 4.744,
+      "ma18_delta": 0.0011,
+      "bias6": 8.94,
+      "bias18": 12.53,
+      "cross_date": "2026-12-23",
+      "cross_days_ago": 1,
+      "bars_used": 60,
+      "data_source": "sina",
+      "bare": "002172",
+      "group": "其他",
+      "last_bar_date": "2026-12-24",
+      "amount_20d_avg": null,
+      "ret_5d": 18.14,
+      "metrics": {
+        "value": {
+          "roe": 19.26,
+          "deduct_np_yoy": -13.749298998722,
+          "gross_margin": 12.170187962,
+          "debt_ratio": 89.3054660675,
+          "pe_ttm": 105.76,
+          "vol_ratio": 1.273,
+          "rsi12": 58.85,
+          "bias18": 12.53
+        },
+        "score": {
+          "roe": 9.29,
+          "deduct_np_yoy": 6.43,
+          "gross_margin": 0.71,
+          "debt_ratio": 0.0,
+          "pe_ttm": 6.43,
+          "vol_ratio": 5.0,
+          "rsi12": 2.86,
+          "bias18": 6.43
+        },
+        "rank": {
+          "roe": 2.0,
+          "deduct_np_yoy": 6.0,
+          "gross_margin": 14.0,
+          "debt_ratio": 15.0,
+          "pe_ttm": 6.0,
+          "vol_ratio": 8.0,
+          "rsi12": 11.0,
+          "bias18": 6.0
+        }
+      },
+      "score": 37.15,
+      "score_source": "rank8_metrics",
+      "prior_stat": null,
+      "corr_with_selected": null,
+      "watch_condition": "站稳 MA6（4.90）且金叉后未死叉、量能不缩",
+      "invalidation": "收盘跌破 MA6 或 MA6 下穿 MA18",
+      "rank": 5
+    }
+  ],
+  "rejected": [
+    {
+      "code": "002292.SZ",
+      "name": "奥飞娱乐",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "603297.SH",
+      "name": "永新光学",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "300829.SZ",
+      "name": "金丹科技",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "688137.SH",
+      "name": "近岸蛋白",
+      "stage": "portfolio",
+      "reason": "group_cap:机器人"
+    },
+    {
+      "code": "001326.SZ",
+      "name": "联域股份",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "301231.SZ",
+      "name": "荣信文化",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "603221.SH",
+      "name": "爱丽家居",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002389.SZ",
+      "name": "航天彩虹",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "002021.SZ",
+      "name": "中捷资源",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    },
+    {
+      "code": "600579.SH",
+      "name": "中化装备",
+      "stage": "portfolio",
+      "reason": "rank_cut"
+    }
+  ]
+}
