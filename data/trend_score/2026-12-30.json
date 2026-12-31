@@ -4,7 +4,7 @@
     "source_file": "C:/Users/Administrator/.workbuddy/sites/research-overview/data/jianghu_trend.json",
     "source_as_of": "2026-12-30",
     "as_of": "2026-12-30",
-    "generated_at": "2026-12-31 13:48:17",
+    "generated_at": "2026-12-31 15:02:22",
     "base_pool_size": 22,
     "hard_pass_size": 22,
     "top": 5,
@@ -160,7 +160,7 @@
           "deduct_np_yoy": 108.720560305,
           "gross_margin": 95.3786305958,
           "debt_ratio": 19.0575337876,
-          "pe_ttm": 11.16,
+          "pe_ttm": 11.15,
           "vol_ratio": 0.843,
           "rsi12": 48.94,
           "bias18": 0.0
@@ -199,7 +199,7 @@
           "deduct_np_yoy": 929.17013193814,
           "gross_margin": 29.4285326956,
           "debt_ratio": 38.2164809435,
-          "pe_ttm": 10.78,
+          "pe_ttm": 10.79,
           "vol_ratio": 2.756,
           "rsi12": 58.45,
           "bias18": 5.56
@@ -238,7 +238,7 @@
           "deduct_np_yoy": 293.179662331948,
           "gross_margin": 44.7281451058,
           "debt_ratio": 42.9951697418,
-          "pe_ttm": 9.37,
+          "pe_ttm": 9.38,
           "vol_ratio": 2.474,
           "rsi12": 68.69,
           "bias18": 10.4
@@ -511,7 +511,7 @@
           "deduct_np_yoy": 34.467233245261,
           "gross_margin": null,
           "debt_ratio": 84.1027882755,
-          "pe_ttm": 10.58,
+          "pe_ttm": 10.59,
           "vol_ratio": 1.185,
           "rsi12": 56.71,
           "bias18": 0.98
@@ -628,7 +628,7 @@
           "deduct_np_yoy": 937.512092236992,
           "gross_margin": 16.9199917346,
           "debt_ratio": 57.0573384119,
-          "pe_ttm": 17.96,
+          "pe_ttm": 17.95,
           "vol_ratio": 2.651,
           "rsi12": 69.8,
           "bias18": 15.49
@@ -667,7 +667,7 @@
           "deduct_np_yoy": -52.694153275201,
           "gross_margin": 17.9775122219,
           "debt_ratio": 62.2219413209,
-          "pe_ttm": 20.74,
+          "pe_ttm": 20.75,
           "vol_ratio": 1.788,
           "rsi12": 49.19,
           "bias18": 1.02
@@ -745,7 +745,7 @@
           "deduct_np_yoy": -16.17441343959,
           "gross_margin": 32.4940922596,
           "debt_ratio": 28.5770509098,
-          "pe_ttm": 311.44,
+          "pe_ttm": 311.43,
           "vol_ratio": 0.901,
           "rsi12": 60.14,
           "bias18": 7.62
@@ -823,7 +823,7 @@
           "deduct_np_yoy": -4.208381746701,
           "gross_margin": null,
           "debt_ratio": 91.3395465716,
-          "pe_ttm": 5.81,
+          "pe_ttm": 5.82,
           "vol_ratio": 1.885,
           "rsi12": 73.72,
           "bias18": 5.1
@@ -862,7 +862,7 @@
           "deduct_np_yoy": -29.800107764053,
           "gross_margin": 21.6707689348,
           "debt_ratio": 55.0804878691,
-          "pe_ttm": 20.98,
+          "pe_ttm": 20.99,
           "vol_ratio": 2.437,
           "rsi12": 60.23,
           "bias18": 5.79
@@ -901,7 +901,7 @@
           "deduct_np_yoy": 6253.22824602047,
           "gross_margin": 17.9662894978,
           "debt_ratio": 44.2893360054,
-          "pe_ttm": -97.14,
+          "pe_ttm": -97.13,
           "vol_ratio": 1.646,
           "rsi12": 66.9,
           "bias18": 14.27
@@ -1024,7 +1024,7 @@
           "deduct_np_yoy": 108.720560305,
           "gross_margin": 95.3786305958,
           "debt_ratio": 19.0575337876,
-          "pe_ttm": 11.16,
+          "pe_ttm": 11.15,
           "vol_ratio": 0.843,
           "rsi12": 48.94,
           "bias18": 0.0
@@ -1092,7 +1092,7 @@
           "deduct_np_yoy": 929.17013193814,
           "gross_margin": 29.4285326956,
           "debt_ratio": 38.2164809435,
-          "pe_ttm": 10.78,
+          "pe_ttm": 10.79,
           "vol_ratio": 2.756,
           "rsi12": 58.45,
           "bias18": 5.56
@@ -1160,7 +1160,7 @@
           "deduct_np_yoy": 293.179662331948,
           "gross_margin": 44.7281451058,
           "debt_ratio": 42.9951697418,
-          "pe_ttm": 9.37,
+          "pe_ttm": 9.38,
           "vol_ratio": 2.474,
           "rsi12": 68.69,
           "bias18": 10.4
@@ -1438,5 +1438,950 @@
       "stage": "portfolio",
       "reason": "rank_cut"
     }
-  ]
+  ],
+  "history_summary": {
+    "order": "date_desc",
+    "sort_rule": "按日期倒序（最新一期在最上）；每期一行，期内入选标的按名次升序",
+    "periods": 21,
+    "rows": [
+      {
+        "date": "2026-12-30",
+        "as_of": "2026-12-30",
+        "base_pool_size": 22,
+        "selected_size": 5,
+        "compression_rate": 22.7,
+        "top": [
+          {
+            "rank": 1,
+            "code": "002558.SZ",
+            "name": "巨人网络",
+            "group": "算力/AI",
+            "score": 62.86
+          },
+          {
+            "rank": 2,
+            "code": "002709.SZ",
+            "name": "天赐材料",
+            "group": "新能源/光伏锂电",
+            "score": 62.07
+          },
+          {
+            "rank": 3,
+            "code": "601872.SH",
+            "name": "招商轮船",
+            "group": "航运/物流",
+            "score": 56.59
+          },
+          {
+            "rank": 4,
+            "code": "688308.SH",
+            "name": "欧科亿",
+            "group": "机器人",
+            "score": 52.13
+          },
+          {
+            "rank": 5,
+            "code": "300750.SZ",
+            "name": "宁德时代",
+            "group": "其他",
+            "score": 46.12
+          }
+        ],
+        "current": true
+      },
+      {
+        "date": "2026-12-29",
+        "as_of": "2026-12-29",
+        "base_pool_size": 14,
+        "selected_size": 4,
+        "compression_rate": 28.6,
+        "top": [
+          {
+            "rank": 1,
+            "code": "603969.SH",
+            "name": "银龙股份",
+            "group": "其他",
+            "score": 55.32
+          },
+          {
+            "rank": 2,
+            "code": "688308.SH",
+            "name": "欧科亿",
+            "group": "算力/AI",
+            "score": 52.3
+          },
+          {
+            "rank": 3,
+            "code": "300996.SZ",
+            "name": "普联软件",
+            "group": "其他",
+            "score": 51.11
+          },
+          {
+            "rank": 4,
+            "code": "301261.SZ",
+            "name": "恒工精密",
+            "group": "算力/AI",
+            "score": 50.42
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-28",
+        "as_of": "2026-12-28",
+        "base_pool_size": 32,
+        "selected_size": 5,
+        "compression_rate": 15.6,
+        "top": [
+          {
+            "rank": 1,
+            "code": "301261.SZ",
+            "name": "恒工精密",
+            "group": "机器人",
+            "score": 56.45
+          },
+          {
+            "rank": 2,
+            "code": "603969.SH",
+            "name": "银龙股份",
+            "group": "机器人",
+            "score": 54.84
+          },
+          {
+            "rank": 3,
+            "code": "002292.SZ",
+            "name": "奥飞娱乐",
+            "group": "算力/AI",
+            "score": 50.65
+          },
+          {
+            "rank": 4,
+            "code": "600392.SH",
+            "name": "盛和资源",
+            "group": "算力/AI",
+            "score": 50.48
+          },
+          {
+            "rank": 5,
+            "code": "600111.SH",
+            "name": "北方稀土",
+            "group": "半导体/芯片",
+            "score": 46.45
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-25",
+        "as_of": "2026-12-25",
+        "base_pool_size": 24,
+        "selected_size": 5,
+        "compression_rate": 20.8,
+        "top": [
+          {
+            "rank": 1,
+            "code": "301261.SZ",
+            "name": "恒工精密",
+            "group": "机器人",
+            "score": 57.39
+          },
+          {
+            "rank": 2,
+            "code": "002292.SZ",
+            "name": "奥飞娱乐",
+            "group": "机器人",
+            "score": 56.89
+          },
+          {
+            "rank": 3,
+            "code": "301550.SZ",
+            "name": "斯菱智驱",
+            "group": "算力/AI",
+            "score": 56.28
+          },
+          {
+            "rank": 4,
+            "code": "600111.SH",
+            "name": "北方稀土",
+            "group": "有色/贵金属",
+            "score": 53.22
+          },
+          {
+            "rank": 5,
+            "code": "603259.SH",
+            "name": "药明康德",
+            "group": "医药/生物",
+            "score": 46.25
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-24",
+        "as_of": "2026-12-24",
+        "base_pool_size": 15,
+        "selected_size": 5,
+        "compression_rate": 33.3,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688265.SH",
+            "name": "南模生物",
+            "group": "医药/生物",
+            "score": 57.15
+          },
+          {
+            "rank": 2,
+            "code": "000408.SZ",
+            "name": "藏格矿业",
+            "group": "汽车/智驾",
+            "score": 54.29
+          },
+          {
+            "rank": 3,
+            "code": "301261.SZ",
+            "name": "恒工精密",
+            "group": "机器人",
+            "score": 54.29
+          },
+          {
+            "rank": 4,
+            "code": "301550.SZ",
+            "name": "斯菱智驱",
+            "group": "机器人",
+            "score": 54.27
+          },
+          {
+            "rank": 5,
+            "code": "002172.SZ",
+            "name": "澳洋健康",
+            "group": "其他",
+            "score": 37.15
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-23",
+        "as_of": "2026-12-23",
+        "base_pool_size": 13,
+        "selected_size": 5,
+        "compression_rate": 38.5,
+        "top": [
+          {
+            "rank": 1,
+            "code": "301575.SZ",
+            "name": "艾芬达",
+            "group": "消费/食品",
+            "score": 53.86
+          },
+          {
+            "rank": 2,
+            "code": "603259.SH",
+            "name": "药明康德",
+            "group": "半导体/芯片",
+            "score": 53.34
+          },
+          {
+            "rank": 3,
+            "code": "002969.SZ",
+            "name": "嘉美包装",
+            "group": "算力/AI",
+            "score": 50.99
+          },
+          {
+            "rank": 4,
+            "code": "002292.SZ",
+            "name": "奥飞娱乐",
+            "group": "消费/食品",
+            "score": 49.93
+          },
+          {
+            "rank": 5,
+            "code": "601088.SH",
+            "name": "中国神华",
+            "group": "半导体/芯片",
+            "score": 48.52
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-22",
+        "as_of": "2026-12-22",
+        "base_pool_size": 25,
+        "selected_size": 5,
+        "compression_rate": 20.0,
+        "top": [
+          {
+            "rank": 1,
+            "code": "301080.SZ",
+            "name": "百普赛斯",
+            "group": "算力/AI",
+            "score": 60.63
+          },
+          {
+            "rank": 2,
+            "code": "688073.SH",
+            "name": "毕得医药",
+            "group": "算力/AI",
+            "score": 59.07
+          },
+          {
+            "rank": 3,
+            "code": "002662.SZ",
+            "name": "峰璟股份",
+            "group": "半导体/芯片",
+            "score": 45.06
+          },
+          {
+            "rank": 4,
+            "code": "688608.SH",
+            "name": "恒玄科技",
+            "group": "半导体/芯片",
+            "score": 44.31
+          },
+          {
+            "rank": 5,
+            "code": "301575.SZ",
+            "name": "艾芬达",
+            "group": "其他",
+            "score": 39.4
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-21",
+        "as_of": "2026-12-21",
+        "base_pool_size": 77,
+        "selected_size": 5,
+        "compression_rate": 6.5,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688073.SH",
+            "name": "毕得医药",
+            "group": "算力/AI",
+            "score": 64.86
+          },
+          {
+            "rank": 2,
+            "code": "301047.SZ",
+            "name": "义翘神州",
+            "group": "算力/AI",
+            "score": 63.74
+          },
+          {
+            "rank": 3,
+            "code": "603039.SH",
+            "name": "泛微网络",
+            "group": "机器人",
+            "score": 59.34
+          },
+          {
+            "rank": 4,
+            "code": "300307.SZ",
+            "name": "慈星股份",
+            "group": "机器人",
+            "score": 58.78
+          },
+          {
+            "rank": 5,
+            "code": "300775.SZ",
+            "name": "三角防务",
+            "group": "军工/低空",
+            "score": 51.13
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-18",
+        "as_of": "2026-12-18",
+        "base_pool_size": 63,
+        "selected_size": 5,
+        "compression_rate": 7.9,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688049.SH",
+            "name": "炬芯科技",
+            "group": "半导体/芯片",
+            "score": 66.11
+          },
+          {
+            "rank": 2,
+            "code": "603091.SH",
+            "name": "众鑫股份",
+            "group": "其他",
+            "score": 63.06
+          },
+          {
+            "rank": 3,
+            "code": "688046.SH",
+            "name": "药康生物",
+            "group": "医药/生物",
+            "score": 61.22
+          },
+          {
+            "rank": 4,
+            "code": "300394.SZ",
+            "name": "天孚通信",
+            "group": "其他",
+            "score": 54.36
+          },
+          {
+            "rank": 5,
+            "code": "601330.SH",
+            "name": "绿色动力环保",
+            "group": "金融",
+            "score": 53.56
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-17",
+        "as_of": "2026-12-17",
+        "base_pool_size": 73,
+        "selected_size": 5,
+        "compression_rate": 6.8,
+        "top": [
+          {
+            "rank": 1,
+            "code": "300885.SZ",
+            "name": "海昌新材",
+            "group": "其他",
+            "score": 62.91
+          },
+          {
+            "rank": 2,
+            "code": "603135.SH",
+            "name": "中重科技",
+            "group": "其他",
+            "score": 58.61
+          },
+          {
+            "rank": 3,
+            "code": "301536.SZ",
+            "name": "星宸科技",
+            "group": "算力/AI",
+            "score": 50.42
+          },
+          {
+            "rank": 4,
+            "code": "603337.SH",
+            "name": "杰克科技",
+            "group": "算力/AI",
+            "score": 49.58
+          },
+          {
+            "rank": 5,
+            "code": "688105.SH",
+            "name": "诺唯赞",
+            "group": "医药/生物",
+            "score": 48.33
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-16",
+        "as_of": "2026-12-16",
+        "base_pool_size": 74,
+        "selected_size": 5,
+        "compression_rate": 6.8,
+        "top": [
+          {
+            "rank": 1,
+            "code": "002058.SZ",
+            "name": "紫竹高科",
+            "group": "新能源/光伏锂电",
+            "score": 58.57
+          },
+          {
+            "rank": 2,
+            "code": "603730.SH",
+            "name": "岱美股份",
+            "group": "算力/AI",
+            "score": 57.35
+          },
+          {
+            "rank": 3,
+            "code": "601001.SH",
+            "name": "晋控煤业",
+            "group": "其他",
+            "score": 57.24
+          },
+          {
+            "rank": 4,
+            "code": "601101.SH",
+            "name": "昊华能源",
+            "group": "其他",
+            "score": 56.57
+          },
+          {
+            "rank": 5,
+            "code": "002364.SZ",
+            "name": "中恒电气",
+            "group": "算力/AI",
+            "score": 54.87
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-15",
+        "as_of": "2026-12-15",
+        "base_pool_size": 79,
+        "selected_size": 5,
+        "compression_rate": 6.3,
+        "top": [
+          {
+            "rank": 1,
+            "code": "002432.SZ",
+            "name": "九安医疗",
+            "group": "消费/食品",
+            "score": 60.9
+          },
+          {
+            "rank": 2,
+            "code": "603998.SH",
+            "name": "方盛制药",
+            "group": "医药/生物",
+            "score": 60.38
+          },
+          {
+            "rank": 3,
+            "code": "603135.SH",
+            "name": "中重科技",
+            "group": "消费/食品",
+            "score": 57.3
+          },
+          {
+            "rank": 4,
+            "code": "603379.SH",
+            "name": "三美股份",
+            "group": "航运/物流",
+            "score": 56.42
+          },
+          {
+            "rank": 5,
+            "code": "603307.SH",
+            "name": "美湖股份",
+            "group": "算力/AI",
+            "score": 55.77
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-14",
+        "as_of": "2026-12-14",
+        "base_pool_size": 93,
+        "selected_size": 5,
+        "compression_rate": 5.4,
+        "top": [
+          {
+            "rank": 1,
+            "code": "603091.SH",
+            "name": "众鑫股份",
+            "group": "消费/食品",
+            "score": 62.7
+          },
+          {
+            "rank": 2,
+            "code": "605099.SH",
+            "name": "共创草坪",
+            "group": "算力/AI",
+            "score": 56.51
+          },
+          {
+            "rank": 3,
+            "code": "603379.SH",
+            "name": "三美股份",
+            "group": "化工/材料",
+            "score": 56.47
+          },
+          {
+            "rank": 4,
+            "code": "300146.SZ",
+            "name": "汤臣倍健",
+            "group": "消费/食品",
+            "score": 55.93
+          },
+          {
+            "rank": 5,
+            "code": "600566.SH",
+            "name": "济川药业",
+            "group": "其他",
+            "score": 53.93
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-11",
+        "as_of": "2026-12-11",
+        "base_pool_size": 94,
+        "selected_size": 5,
+        "compression_rate": 5.3,
+        "top": [
+          {
+            "rank": 1,
+            "code": "300146.SZ",
+            "name": "汤臣倍健",
+            "group": "其他",
+            "score": 63.11
+          },
+          {
+            "rank": 2,
+            "code": "600315.SH",
+            "name": "上海家化",
+            "group": "算力/AI",
+            "score": 58.92
+          },
+          {
+            "rank": 3,
+            "code": "002956.SZ",
+            "name": "西麦食品",
+            "group": "消费/食品",
+            "score": 58.8
+          },
+          {
+            "rank": 4,
+            "code": "603027.SH",
+            "name": "千禾味业",
+            "group": "化工/材料",
+            "score": 57.3
+          },
+          {
+            "rank": 5,
+            "code": "603193.SH",
+            "name": "润本股份",
+            "group": "其他",
+            "score": 56.23
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-10",
+        "as_of": "2026-12-10",
+        "base_pool_size": 64,
+        "selected_size": 5,
+        "compression_rate": 7.8,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688796.SH",
+            "name": "百奥赛图",
+            "group": "其他",
+            "score": 62.22
+          },
+          {
+            "rank": 2,
+            "code": "003010.SZ",
+            "name": "若羽臣",
+            "group": "消费/食品",
+            "score": 59.84
+          },
+          {
+            "rank": 3,
+            "code": "688785.SH",
+            "name": "恒运昌",
+            "group": "半导体/芯片",
+            "score": 56.97
+          },
+          {
+            "rank": 4,
+            "code": "603061.SH",
+            "name": "金海通",
+            "group": "半导体/芯片",
+            "score": 55.09
+          },
+          {
+            "rank": 5,
+            "code": "600315.SH",
+            "name": "上海家化",
+            "group": "消费/食品",
+            "score": 54.42
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-09",
+        "as_of": "2026-12-09",
+        "base_pool_size": 62,
+        "selected_size": 5,
+        "compression_rate": 8.1,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688041.SH",
+            "name": "海光信息",
+            "group": "算力/AI",
+            "score": 59.3
+          },
+          {
+            "rank": 2,
+            "code": "688279.SH",
+            "name": "峰岹科技",
+            "group": "机器人",
+            "score": 56.31
+          },
+          {
+            "rank": 3,
+            "code": "000506.SZ",
+            "name": "招金黄金",
+            "group": "机器人",
+            "score": 56.22
+          },
+          {
+            "rank": 4,
+            "code": "002033.SZ",
+            "name": "丽江股份",
+            "group": "消费/食品",
+            "score": 53.58
+          },
+          {
+            "rank": 5,
+            "code": "603025.SH",
+            "name": "大豪科技",
+            "group": "算力/AI",
+            "score": 47.86
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-08",
+        "as_of": "2026-12-08",
+        "base_pool_size": 90,
+        "selected_size": 5,
+        "compression_rate": 5.6,
+        "top": [
+          {
+            "rank": 1,
+            "code": "003010.SZ",
+            "name": "若羽臣",
+            "group": "地产/建筑",
+            "score": 60.22
+          },
+          {
+            "rank": 2,
+            "code": "600315.SH",
+            "name": "上海家化",
+            "group": "地产/建筑",
+            "score": 56.85
+          },
+          {
+            "rank": 3,
+            "code": "000975.SZ",
+            "name": "山金国际",
+            "group": "其他",
+            "score": 55.61
+          },
+          {
+            "rank": 4,
+            "code": "000506.SZ",
+            "name": "招金黄金",
+            "group": "有色/贵金属",
+            "score": 55.51
+          },
+          {
+            "rank": 5,
+            "code": "603868.SH",
+            "name": "飞科电器",
+            "group": "军工/低空",
+            "score": 53.14
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-04",
+        "as_of": "2026-12-04",
+        "base_pool_size": 84,
+        "selected_size": 5,
+        "compression_rate": 6.0,
+        "top": [
+          {
+            "rank": 1,
+            "code": "688337.SH",
+            "name": "普源精电",
+            "group": "算力/AI",
+            "score": 61.93
+          },
+          {
+            "rank": 2,
+            "code": "688498.SH",
+            "name": "源杰科技",
+            "group": "算力/AI",
+            "score": 56.98
+          },
+          {
+            "rank": 3,
+            "code": "002222.SZ",
+            "name": "福晶科技",
+            "group": "半导体/芯片",
+            "score": 54.56
+          },
+          {
+            "rank": 4,
+            "code": "688630.SH",
+            "name": "芯碁微装",
+            "group": "半导体/芯片",
+            "score": 53.32
+          },
+          {
+            "rank": 5,
+            "code": "603198.SH",
+            "name": "迎驾贡酒",
+            "group": "消费/食品",
+            "score": 47.49
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-03",
+        "as_of": "2026-12-03",
+        "base_pool_size": 168,
+        "selected_size": 5,
+        "compression_rate": 3.0,
+        "top": [
+          {
+            "rank": 1,
+            "code": "601360.SH",
+            "name": "三六零",
+            "group": "算力/AI",
+            "score": 53.95
+          },
+          {
+            "rank": 2,
+            "code": "688331.SH",
+            "name": "荣昌生物",
+            "group": "医药/生物",
+            "score": 52.59
+          },
+          {
+            "rank": 3,
+            "code": "300394.SZ",
+            "name": "天孚通信",
+            "group": "算力/AI",
+            "score": 50.37
+          },
+          {
+            "rank": 4,
+            "code": "002246.SZ",
+            "name": "北化股份",
+            "group": "化工/材料",
+            "score": 47.23
+          },
+          {
+            "rank": 5,
+            "code": "000792.SZ",
+            "name": "盐湖股份",
+            "group": "新能源/光伏锂电",
+            "score": 44.37
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-02",
+        "as_of": "2026-12-02",
+        "base_pool_size": 119,
+        "selected_size": 5,
+        "compression_rate": 4.2,
+        "top": [
+          {
+            "rank": 1,
+            "code": "301446.SZ",
+            "name": "福事特",
+            "group": "其他",
+            "score": 49.99
+          },
+          {
+            "rank": 2,
+            "code": "603893.SH",
+            "name": "瑞芯微",
+            "group": "算力/AI",
+            "score": 48.81
+          },
+          {
+            "rank": 3,
+            "code": "603711.SH",
+            "name": "香飘飘",
+            "group": "消费/食品",
+            "score": 48.47
+          },
+          {
+            "rank": 4,
+            "code": "300394.SZ",
+            "name": "天孚通信",
+            "group": "其他",
+            "score": 47.54
+          },
+          {
+            "rank": 5,
+            "code": "600722.SH",
+            "name": "沧州金牛化工",
+            "group": "化工/材料",
+            "score": 43.78
+          }
+        ],
+        "current": false
+      },
+      {
+        "date": "2026-12-01",
+        "as_of": "2026-12-01",
+        "base_pool_size": 71,
+        "selected_size": 5,
+        "compression_rate": 7.0,
+        "top": [
+          {
+            "rank": 1,
+            "code": "300604.SZ",
+            "name": "长川科技",
+            "group": "半导体/芯片",
+            "score": 55.13
+          },
+          {
+            "rank": 2,
+            "code": "603893.SH",
+            "name": "瑞芯微",
+            "group": "机器人",
+            "score": 54.28
+          },
+          {
+            "rank": 3,
+            "code": "688809.SH",
+            "name": "强一股份",
+            "group": "半导体/芯片",
+            "score": 52.45
+          },
+          {
+            "rank": 4,
+            "code": "300408.SZ",
+            "name": "三环集团",
+            "group": "算力/AI",
+            "score": 52.13
+          },
+          {
+            "rank": 5,
+            "code": "002653.SZ",
+            "name": "海思科",
+            "group": "医药/生物",
+            "score": 48.58
+          }
+        ],
+        "current": false
+      }
+    ]
+  }
 }
