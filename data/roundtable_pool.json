@@ -2317,9 +2317,9 @@
    "win_day4": true,
    "win_day6": true,
    "win_day21": null,
-   "cumulative_return_pct": 20.59,
-   "peak_return_pct": 20.61,
-   "post_entry_comment": "入池后强势上攻：入池日（2026-12-10）基准，截至 2026-12-31 累计 +20.6%，区间最高 +20.6%。"
+   "cumulative_return_pct": 11.21,
+   "peak_return_pct": 15.58,
+   "post_entry_comment": "入池后稳步走强：入池日（2026-12-10）基准，截至 2026-12-30 累计 +11.2%，区间最高 +15.6%，区间内曾冲高至 +15.6%（2026-12-25）。"
   },
   {
    "code": "688785",
@@ -2929,24 +2929,24 @@
    "entry_score": 54.56,
    "entry_date": "2026-12-04",
    "entry_theme": "半导体/芯片",
-   "base_open": 57.46,
-   "day2_open": 57.46,
-   "day3_close": 53.13,
-   "day4_close": 55.75,
-   "day6_close": 54.47,
+   "base_open": 57.56,
+   "day2_open": 57.56,
+   "day3_close": 53.23,
+   "day4_close": 55.85,
+   "day6_close": 54.57,
    "day21_close": null,
-   "ret_day2": -10.02,
-   "ret_day3": -7.54,
-   "ret_day4": -2.98,
-   "ret_day6": -5.2,
+   "ret_day2": -10.01,
+   "ret_day3": -7.52,
+   "ret_day4": -2.97,
+   "ret_day6": -5.19,
    "ret_day21": null,
    "win_day2": false,
    "win_day4": false,
    "win_day6": false,
    "win_day21": null,
-   "cumulative_return_pct": -11.12,
-   "peak_return_pct": 6.01,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-12-04）基准，截至 2026-12-30 累计 -11.1%，区间最高 +6.0%，区间内曾冲高至 +6.0%（2026-12-04）。"
+   "cumulative_return_pct": -11.28,
+   "peak_return_pct": 5.99,
+   "post_entry_comment": "入池后明显回撤：入池日（2026-12-04）基准，截至 2026-12-30 累计 -11.3%，区间最高 +6.0%，区间内曾冲高至 +6.0%（2026-12-04）。"
   },
   {
    "code": "688331",
@@ -2967,19 +2967,19 @@
    "day3_close": 95.0,
    "day4_close": 98.38,
    "day6_close": 100.38,
-   "day21_close": 89.06,
+   "day21_close": null,
    "ret_day2": -2.05,
    "ret_day3": -4.21,
    "ret_day4": -0.81,
    "ret_day6": 1.21,
-   "ret_day21": -10.2,
+   "ret_day21": null,
    "win_day2": false,
    "win_day4": false,
    "win_day6": true,
-   "win_day21": false,
-   "cumulative_return_pct": -10.76,
+   "win_day21": null,
+   "cumulative_return_pct": -12.28,
    "peak_return_pct": 3.87,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-12-03）基准，截至 2026-12-31 累计 -10.8%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-12-03）。"
+   "post_entry_comment": "入池后深度回调：入池日（2026-12-03）基准，截至 2026-12-30 累计 -12.3%，区间最高 +3.9%，区间内曾冲高至 +3.9%（2026-12-03）。"
   },
   {
    "code": "601360",
@@ -3439,9 +3439,9 @@
    "win_day4": false,
    "win_day6": false,
    "win_day21": false,
-   "cumulative_return_pct": -6.15,
-   "peak_return_pct": 3.67,
-   "post_entry_comment": "入池后明显回撤：入池日（2026-12-01）基准，截至 2026-12-30 累计 -6.2%，区间最高 +3.7%，区间内曾冲高至 +3.7%（2026-12-01）。"
+   "cumulative_return_pct": -6.97,
+   "peak_return_pct": 3.63,
+   "post_entry_comment": "入池后明显回撤：入池日（2026-12-01）基准，截至 2026-12-30 累计 -7.0%，区间最高 +3.6%，区间内曾冲高至 +3.6%（2026-12-01）。"
   }
  ],
  "win_rates": {
@@ -3478,12 +3478,12 @@
   "day21": {
    "label": "入池第21交易日胜率",
    "wins": 0,
-   "total": 11,
+   "total": 10,
    "pct": 0.0,
    "pl_ratio": null,
    "avg_win_pct": null,
-   "avg_loss_pct": 14.64,
-   "samples": 11
+   "avg_loss_pct": 15.08,
+   "samples": 10
   },
   "basis": "入池第2个交易日开盘价（day2_open）",
   "day_count": "交易日（入池日记为第1个，第2个=T+1；非自然日）",
